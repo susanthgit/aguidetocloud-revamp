@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:15:43.216035+00:00",
+  "generated_at": "2026-12-01T06:44:45.688300+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -16,6 +16,19 @@
       }
     },
     {
+      "service": "Microsoft 365 suite",
+      "short_name": "M365 Suite",
+      "icon": "📦",
+      "total_incidents": 15,
+      "active_incidents": 3,
+      "avg_duration_minutes": 2789,
+      "last_incident": "2026-11-30T16:05:24+00:00",
+      "classifications": {
+        "advisory": 10,
+        "incident": 5
+      }
+    },
+    {
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
@@ -26,19 +39,6 @@
       "classifications": {
         "advisory": 7,
         "incident": 8
-      }
-    },
-    {
-      "service": "Microsoft 365 suite",
-      "short_name": "M365 Suite",
-      "icon": "📦",
-      "total_incidents": 14,
-      "active_incidents": 3,
-      "avg_duration_minutes": 2994,
-      "last_incident": "2026-11-22T00:00:00+00:00",
-      "classifications": {
-        "advisory": 10,
-        "incident": 4
       }
     },
     {
@@ -80,19 +80,6 @@
       }
     },
     {
-      "service": "SharePoint Online",
-      "short_name": "SharePoint",
-      "icon": "📄",
-      "total_incidents": 5,
-      "active_incidents": 0,
-      "avg_duration_minutes": 5281,
-      "last_incident": "2026-11-02T09:07:00+00:00",
-      "classifications": {
-        "advisory": 2,
-        "incident": 3
-      }
-    },
-    {
       "service": "Power BI",
       "short_name": "Power BI",
       "icon": "📊",
@@ -124,6 +111,19 @@
       "active_incidents": 0,
       "avg_duration_minutes": 1976,
       "last_incident": "2026-11-12T04:57:00+00:00",
+      "classifications": {
+        "advisory": 2,
+        "incident": 2
+      }
+    },
+    {
+      "service": "SharePoint Online",
+      "short_name": "SharePoint",
+      "icon": "📄",
+      "total_incidents": 4,
+      "active_incidents": 0,
+      "avg_duration_minutes": 6537,
+      "last_incident": "2026-11-02T09:07:00+00:00",
       "classifications": {
         "advisory": 2,
         "incident": 2
@@ -220,12 +220,12 @@
   "monthly": [
     {
       "month": "2026-11",
-      "incident_count": 33,
+      "incident_count": 35,
       "services_affected": 11
     },
     {
       "month": "2026-10",
-      "incident_count": 67,
+      "incident_count": 65,
       "services_affected": 13
     },
     {
