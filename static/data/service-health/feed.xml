@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:44:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:42:28 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Microsoft 365 suite] Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal</title>
@@ -17,13 +17,13 @@
       <pubDate>Mon, 30 Nov 2026 16:05:24 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft 365 suite] Some admins may be unable to access the Microsoft 365 admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1574146</link>
-      <description>[Microsoft 365 suite] Admins may be unable to access the Microsoft 365 admin center.</description>
-      <category>Microsoft 365 suite</category>
-      <category>falsePositive</category>
-      <guid isPermaLink="false">MO1574146</guid>
-      <pubDate>Mon, 30 Nov 2026 15:02:25 +0000</pubDate>
+      <title>[Microsoft Intune] Admins may be unable to create enrollment profiles for Android Open-Source Project (AOSP) devices in Microsoft Intune</title>
+      <link>https://www.aguidetocloud.com/service-health/#IT1575659</link>
+      <description>[Microsoft Intune] Admins may be unable to create enrollment profiles for AOSP devices in Microsoft Intune.</description>
+      <category>Microsoft Intune</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">IT1575659</guid>
+      <pubDate>Fri, 27 Nov 2026 07:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 suite] Admins may notice delays with certain reports in the Microsoft 365 and Microsoft Teams admin centers</title>
