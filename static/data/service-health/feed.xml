@@ -5,8 +5,26 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:49:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:55:36 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Purview] Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview</title>
+      <link>https://www.aguidetocloud.com/service-health/#MP1579270</link>
+      <description>[Microsoft Purview] Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.</description>
+      <category>Microsoft Purview</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">MP1579270</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 Copilot Chat] Some users may have received an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork</title>
+      <link>https://www.aguidetocloud.com/service-health/#CW1579105</link>
+      <description>[Microsoft 365 Copilot Chat] Users may have received an error when submitting prompts in Copilot Chat and Cowork.</description>
+      <category>Microsoft 365 Copilot Chat</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CW1579105</guid>
+      <pubDate>Thu, 03 Dec 2026 19:11:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft Teams] Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1578723</link>
@@ -438,24 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">PB1528889</guid>
       <pubDate>Tue, 27 Oct 2026 17:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Some users may be unable to load chat history or previously pinned chats, and can't pin chats in Microsoft 365 Copilot</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1527498</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users may have been unable to load chat history or previously pinned chats, and couldn't pin chats in Copilot.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>postIncidentReviewPublished</category>
-      <guid isPermaLink="false">CP1527498</guid>
-      <pubDate>Tue, 27 Oct 2026 15:58:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Exchange Online] Some users may see intermittent failures when accessing Exchange Online through Representational State Transfer (REST)</title>
-      <link>https://www.aguidetocloud.com/service-health/#EX1527500</link>
-      <description>[Exchange Online] Users may have experienced intermittent errors or failures when accessing Exchange Online through REST.</description>
-      <category>Exchange Online</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">EX1527500</guid>
-      <pubDate>Tue, 27 Oct 2026 15:56:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

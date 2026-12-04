@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:49:24.899995+00:00",
+  "generated_at": "2026-12-04T16:55:36.115230+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -58,12 +58,12 @@
       "service": "Microsoft 365 Copilot Chat",
       "short_name": "Copilot Chat",
       "icon": "💭",
-      "total_incidents": 6,
+      "total_incidents": 7,
       "active_incidents": 0,
-      "avg_duration_minutes": 5233,
-      "last_incident": "2026-11-17T23:41:01.970000+00:00",
+      "avg_duration_minutes": 4639,
+      "last_incident": "2026-12-03T19:11:00+00:00",
       "classifications": {
-        "advisory": 2,
+        "advisory": 3,
         "incident": 4
       }
     },
@@ -121,25 +121,37 @@
       "service": "Power BI",
       "short_name": "Power BI",
       "icon": "📊",
-      "total_incidents": 4,
+      "total_incidents": 3,
       "active_incidents": 0,
-      "avg_duration_minutes": 1898,
+      "avg_duration_minutes": 1101,
       "last_incident": "2026-10-27T17:20:00+00:00",
       "classifications": {
-        "advisory": 4
+        "advisory": 3
       }
     },
     {
       "service": "Microsoft Viva",
       "short_name": "Viva",
       "icon": "🌱",
-      "total_incidents": 4,
+      "total_incidents": 3,
       "active_incidents": 0,
-      "avg_duration_minutes": 683,
+      "avg_duration_minutes": 751,
       "last_incident": "2026-10-26T14:45:04.210000+00:00",
       "classifications": {
         "incident": 1,
-        "advisory": 3
+        "advisory": 2
+      }
+    },
+    {
+      "service": "Microsoft Purview",
+      "short_name": "Purview",
+      "icon": "🔍",
+      "total_incidents": 2,
+      "active_incidents": 2,
+      "avg_duration_minutes": 0,
+      "last_incident": "2026-12-04T09:00:00+00:00",
+      "classifications": {
+        "advisory": 2
       }
     },
     {
@@ -181,18 +193,6 @@
       }
     },
     {
-      "service": "Microsoft Purview",
-      "short_name": "Purview",
-      "icon": "🔍",
-      "total_incidents": 1,
-      "active_incidents": 1,
-      "avg_duration_minutes": 0,
-      "last_incident": "2026-10-14T16:14:28.423000+00:00",
-      "classifications": {
-        "advisory": 1
-      }
-    },
-    {
       "service": "Power Apps",
       "short_name": "Power Apps",
       "icon": "⚡",
@@ -220,8 +220,8 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 2,
-      "services_affected": 1
+      "incident_count": 4,
+      "services_affected": 3
     },
     {
       "month": "2026-11",
@@ -230,7 +230,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 62,
+      "incident_count": 60,
       "services_affected": 13
     },
     {
