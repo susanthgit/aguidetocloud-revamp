@@ -5,8 +5,17 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:00:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:49:25 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Teams] Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1578723</link>
+      <description>[Microsoft Teams] Users may be intermittently unable to join Microsoft Teams meetings through specific connection methods.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">TM1578723</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft Teams] Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1577123</link>
@@ -33,6 +42,15 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">IT1575659</guid>
       <pubDate>Fri, 27 Nov 2026 07:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Copilot (Microsoft 365)] Users without access may be able to view all Agents in Microsoft 365 Copilot</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1578697</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users without access may have been able to view all Agents in Copilot.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CP1578697</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 suite] Admins may notice delays with certain reports in the Microsoft 365 and Microsoft Teams admin centers</title>
@@ -102,7 +120,7 @@
       <link>https://www.aguidetocloud.com/service-health/#CR1551339</link>
       <description>[Dynamics 365 Apps] Field Service mobile app users experienced intermittent sign-in failures.</description>
       <category>Dynamics 365 Apps</category>
-      <category>serviceRestored</category>
+      <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">CR1551339</guid>
       <pubDate>Thu, 12 Nov 2026 17:30:00 +0000</pubDate>
     </item>
@@ -190,7 +208,7 @@
     <item>
       <title>[Microsoft Teams] Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1567135</link>
-      <description>[Microsoft Teams] Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners.</description>
+      <description>[Microsoft Teams] Users may not see some contact names shown on inbound Microsoft Teams call banners.</description>
       <category>Microsoft Teams</category>
       <category>serviceDegradation</category>
       <guid isPermaLink="false">TM1567135</guid>
@@ -300,7 +318,7 @@
       <link>https://www.aguidetocloud.com/service-health/#CP1561240</link>
       <description>[Microsoft Copilot (Microsoft 365)] Admins may not have seen published Copilot agents in the Teams admin center.</description>
       <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">CP1561240</guid>
       <pubDate>Tue, 03 Nov 2026 09:28:00 +0000</pubDate>
     </item>
@@ -438,24 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">EX1527500</guid>
       <pubDate>Tue, 27 Oct 2026 15:56:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to open the SharePoint and Microsoft OneDrive file picker in Agent Builder within Microsoft Copilot</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1528420</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users were unable to open the SharePoint and Microsoft OneDrive file picker in Agent Builder within Microsoft Copilot.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">CP1528420</guid>
-      <pubDate>Tue, 27 Oct 2026 02:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams] Users may be unable to open Microsoft 365 Copilot in Microsoft Teams meetings on the iOS app</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1561667</link>
-      <description>[Microsoft Teams] Users may have been unable to open Copilot in Microsoft Teams meetings on the iOS app.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">TM1561667</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

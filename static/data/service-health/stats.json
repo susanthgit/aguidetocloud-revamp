@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-03T07:00:57.989946+00:00",
+  "generated_at": "2026-12-04T06:49:24.899995+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 19,
-      "active_incidents": 2,
+      "total_incidents": 20,
+      "active_incidents": 3,
       "avg_duration_minutes": 9526,
-      "last_incident": "2026-12-02T20:12:32.003000+00:00",
+      "last_incident": "2026-12-03T08:00:00+00:00",
       "classifications": {
         "advisory": 13,
-        "incident": 6
+        "incident": 7
       }
     },
     {
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
-      "total_incidents": 15,
-      "active_incidents": 1,
-      "avg_duration_minutes": 8680,
-      "last_incident": "2026-11-17T23:26:59.090000+00:00",
+      "total_incidents": 16,
+      "active_incidents": 0,
+      "avg_duration_minutes": 8813,
+      "last_incident": "2026-11-26T12:00:00+00:00",
       "classifications": {
-        "advisory": 7,
+        "advisory": 8,
         "incident": 8
       }
     },
@@ -68,18 +68,6 @@
       }
     },
     {
-      "service": "Microsoft Defender XDR",
-      "short_name": "Defender",
-      "icon": "🛡️",
-      "total_incidents": 6,
-      "active_incidents": 0,
-      "avg_duration_minutes": 6677,
-      "last_incident": "2026-10-26T16:54:00+00:00",
-      "classifications": {
-        "advisory": 6
-      }
-    },
-    {
       "service": "Microsoft Intune",
       "short_name": "Intune",
       "icon": "📱",
@@ -92,13 +80,13 @@
       }
     },
     {
-      "service": "Power BI",
-      "short_name": "Power BI",
-      "icon": "📊",
+      "service": "Microsoft Defender XDR",
+      "short_name": "Defender",
+      "icon": "🛡️",
       "total_incidents": 5,
       "active_incidents": 0,
-      "avg_duration_minutes": 1541,
-      "last_incident": "2026-10-27T17:20:00+00:00",
+      "avg_duration_minutes": 7447,
+      "last_incident": "2026-10-26T16:54:00+00:00",
       "classifications": {
         "advisory": 5
       }
@@ -127,6 +115,18 @@
       "classifications": {
         "advisory": 2,
         "incident": 2
+      }
+    },
+    {
+      "service": "Power BI",
+      "short_name": "Power BI",
+      "icon": "📊",
+      "total_incidents": 4,
+      "active_incidents": 0,
+      "avg_duration_minutes": 1898,
+      "last_incident": "2026-10-27T17:20:00+00:00",
+      "classifications": {
+        "advisory": 4
       }
     },
     {
@@ -220,17 +220,17 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 1,
+      "incident_count": 2,
       "services_affected": 1
     },
     {
       "month": "2026-11",
-      "incident_count": 35,
+      "incident_count": 36,
       "services_affected": 11
     },
     {
       "month": "2026-10",
-      "incident_count": 64,
+      "incident_count": 62,
       "services_affected": 13
     },
     {
