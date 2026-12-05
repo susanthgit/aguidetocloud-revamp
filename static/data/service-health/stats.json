@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:55:36.115230+00:00",
+  "generated_at": "2026-12-05T00:53:15.621526+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -7,12 +7,12 @@
       "short_name": "Teams",
       "icon": "💬",
       "total_incidents": 20,
-      "active_incidents": 3,
-      "avg_duration_minutes": 9526,
+      "active_incidents": 2,
+      "avg_duration_minutes": 10924,
       "last_incident": "2026-12-03T08:00:00+00:00",
       "classifications": {
-        "advisory": 13,
-        "incident": 7
+        "incident": 7,
+        "advisory": 13
       }
     },
     {
@@ -20,9 +20,9 @@
       "short_name": "Copilot",
       "icon": "🤖",
       "total_incidents": 16,
-      "active_incidents": 0,
-      "avg_duration_minutes": 8813,
-      "last_incident": "2026-11-26T12:00:00+00:00",
+      "active_incidents": 1,
+      "avg_duration_minutes": 8727,
+      "last_incident": "2026-12-04T20:34:46.350000+00:00",
       "classifications": {
         "advisory": 8,
         "incident": 8
@@ -68,15 +68,16 @@
       }
     },
     {
-      "service": "Microsoft Intune",
-      "short_name": "Intune",
-      "icon": "📱",
+      "service": "Microsoft 365 apps",
+      "short_name": "M365 Apps",
+      "icon": "💼",
       "total_incidents": 5,
       "active_incidents": 1,
-      "avg_duration_minutes": 4466,
-      "last_incident": "2026-11-27T07:30:00+00:00",
+      "avg_duration_minutes": 1976,
+      "last_incident": "2026-12-04T23:15:04.937000+00:00",
       "classifications": {
-        "advisory": 5
+        "advisory": 3,
+        "incident": 2
       }
     },
     {
@@ -92,16 +93,15 @@
       }
     },
     {
-      "service": "Microsoft 365 apps",
-      "short_name": "M365 Apps",
-      "icon": "💼",
+      "service": "Microsoft Intune",
+      "short_name": "Intune",
+      "icon": "📱",
       "total_incidents": 4,
-      "active_incidents": 0,
-      "avg_duration_minutes": 1976,
-      "last_incident": "2026-11-12T04:57:00+00:00",
+      "active_incidents": 1,
+      "avg_duration_minutes": 2624,
+      "last_incident": "2026-11-27T07:30:00+00:00",
       "classifications": {
-        "advisory": 2,
-        "incident": 2
+        "advisory": 4
       }
     },
     {
@@ -220,8 +220,8 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 4,
-      "services_affected": 3
+      "incident_count": 6,
+      "services_affected": 5
     },
     {
       "month": "2026-11",
@@ -230,8 +230,8 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 60,
-      "services_affected": 13
+      "incident_count": 58,
+      "services_affected": 12
     },
     {
       "month": "2026-09",
