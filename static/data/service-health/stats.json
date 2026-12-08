@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T15:06:14.060469+00:00",
+  "generated_at": "2026-12-08T04:58:42.750902+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 20,
-      "active_incidents": 2,
-      "avg_duration_minutes": 10924,
+      "total_incidents": 18,
+      "active_incidents": 1,
+      "avg_duration_minutes": 8252,
       "last_incident": "2026-12-03T08:00:00+00:00",
       "classifications": {
-        "incident": 7,
-        "advisory": 13
+        "advisory": 12,
+        "incident": 6
       }
     },
     {
@@ -32,12 +32,12 @@
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
       "icon": "📦",
-      "total_incidents": 13,
+      "total_incidents": 14,
       "active_incidents": 3,
-      "avg_duration_minutes": 3226,
-      "last_incident": "2026-11-30T16:05:24+00:00",
+      "avg_duration_minutes": 3402,
+      "last_incident": "2026-12-03T23:02:00+00:00",
       "classifications": {
-        "advisory": 10,
+        "advisory": 11,
         "incident": 3
       }
     },
@@ -68,6 +68,18 @@
       }
     },
     {
+      "service": "Microsoft Intune",
+      "short_name": "Intune",
+      "icon": "📱",
+      "total_incidents": 5,
+      "active_incidents": 2,
+      "avg_duration_minutes": 2624,
+      "last_incident": "2026-12-07T22:37:55.447000+00:00",
+      "classifications": {
+        "advisory": 5
+      }
+    },
+    {
       "service": "Microsoft 365 apps",
       "short_name": "M365 Apps",
       "icon": "💼",
@@ -90,18 +102,6 @@
       "last_incident": "2026-10-26T16:54:00+00:00",
       "classifications": {
         "advisory": 5
-      }
-    },
-    {
-      "service": "Microsoft Intune",
-      "short_name": "Intune",
-      "icon": "📱",
-      "total_incidents": 4,
-      "active_incidents": 1,
-      "avg_duration_minutes": 2624,
-      "last_incident": "2026-11-27T07:30:00+00:00",
-      "classifications": {
-        "advisory": 4
       }
     },
     {
@@ -220,8 +220,8 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 6,
-      "services_affected": 5
+      "incident_count": 8,
+      "services_affected": 7
     },
     {
       "month": "2026-11",
@@ -230,7 +230,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 58,
+      "incident_count": 56,
       "services_affected": 12
     },
     {

@@ -5,8 +5,17 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:06:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:58:43 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Intune] Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices</title>
+      <link>https://www.aguidetocloud.com/service-health/#IT1583188</link>
+      <description>[Microsoft Intune] Users' Microsoft Intune MAM apps may crash if launched on Android 18 Beta 1 devices.</description>
+      <category>Microsoft Intune</category>
+      <category>investigating</category>
+      <guid isPermaLink="false">IT1583188</guid>
+      <pubDate>Mon, 07 Dec 2026 22:37:55 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft 365 apps] Some users' devices may have received Microsoft 365 apps updates beyond the designated version 2608</title>
       <link>https://www.aguidetocloud.com/service-health/#OP1579886</link>
@@ -35,6 +44,15 @@
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Microsoft 365 suite] Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels </title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1583035</link>
+      <description>[Microsoft 365 suite] Users may have seen a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels.</description>
+      <category>Microsoft 365 suite</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">MO1583035</guid>
+      <pubDate>Thu, 03 Dec 2026 23:02:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Microsoft 365 Copilot Chat] Some users may have received an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork</title>
       <link>https://www.aguidetocloud.com/service-health/#CW1579105</link>
       <description>[Microsoft 365 Copilot Chat] Users may have received an error when submitting prompts in Copilot Chat and Cowork.</description>
@@ -46,9 +64,9 @@
     <item>
       <title>[Microsoft Teams] Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1578723</link>
-      <description>[Microsoft Teams] Users may be intermittently unable to join Microsoft Teams meetings through specific connection methods.</description>
+      <description>[Microsoft Teams] Users may have been intermittently unable to join Microsoft Teams meetings through specific connection methods.</description>
       <category>Microsoft Teams</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">TM1578723</guid>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
     </item>
@@ -438,24 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">OD1530155</guid>
       <pubDate>Wed, 28 Oct 2026 18:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Exchange Online] Users may not be able to open email file attachments or see the "Open" option in the new Outlook desktop app</title>
-      <link>https://www.aguidetocloud.com/service-health/#EX1528992</link>
-      <description>[Exchange Online] Users may not have been able to open email file attachments or see the "Open" option in the new Outlook desktop app.</description>
-      <category>Exchange Online</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">EX1528992</guid>
-      <pubDate>Wed, 28 Oct 2026 16:24:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams] Admins may be unable to access Best Practices content in the Microsoft Teams admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1528936</link>
-      <description>[Microsoft Teams] Admins may have been unable to access Best Practices content in the Microsoft Teams admin center.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">TM1528936</guid>
-      <pubDate>Wed, 28 Oct 2026 15:00:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
