@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:09:12.736755+00:00",
+  "generated_at": "2026-12-09T03:40:04.606210+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -21,8 +21,8 @@
       "icon": "🤖",
       "total_incidents": 16,
       "active_incidents": 1,
-      "avg_duration_minutes": 8727,
-      "last_incident": "2026-12-04T20:34:46.350000+00:00",
+      "avg_duration_minutes": 6278,
+      "last_incident": "2026-12-08T20:27:09.800000+00:00",
       "classifications": {
         "advisory": 8,
         "incident": 8
@@ -72,8 +72,8 @@
       "short_name": "Intune",
       "icon": "📱",
       "total_incidents": 5,
-      "active_incidents": 2,
-      "avg_duration_minutes": 2624,
+      "active_incidents": 1,
+      "avg_duration_minutes": 12048,
       "last_incident": "2026-12-07T22:37:55.447000+00:00",
       "classifications": {
         "advisory": 5
@@ -86,7 +86,7 @@
       "total_incidents": 5,
       "active_incidents": 1,
       "avg_duration_minutes": 1976,
-      "last_incident": "2026-12-04T23:15:04.937000+00:00",
+      "last_incident": "2026-11-12T04:57:00+00:00",
       "classifications": {
         "advisory": 3,
         "incident": 2
@@ -221,7 +221,7 @@
     {
       "month": "2026-12",
       "incident_count": 8,
-      "services_affected": 7
+      "services_affected": 6
     },
     {
       "month": "2026-11",

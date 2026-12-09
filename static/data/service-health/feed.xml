@@ -5,32 +5,32 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:09:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:40:05 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Copilot (Microsoft 365)] Some users' agents created in the Microsoft 365 Copilot Agent Builder may not be publishable</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1584528</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users' agents created in the Copilot Agent Builder may not be publishable</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">CP1584528</guid>
+      <pubDate>Tue, 08 Dec 2026 20:27:09 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft Intune] Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices</title>
       <link>https://www.aguidetocloud.com/service-health/#IT1583188</link>
       <description>[Microsoft Intune] Users' Microsoft Intune MAM apps may crash if launched on Android 18 Beta 1 devices.</description>
       <category>Microsoft Intune</category>
-      <category>investigating</category>
+      <category>serviceDegradation</category>
       <guid isPermaLink="false">IT1583188</guid>
       <pubDate>Mon, 07 Dec 2026 22:37:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 apps] Some users' devices may have received Microsoft 365 apps updates beyond the designated version 2608</title>
-      <link>https://www.aguidetocloud.com/service-health/#OP1579886</link>
-      <description>[Microsoft 365 apps] Users' devices may have received Microsoft 365 apps updates beyond the designated version 2608.</description>
-      <category>Microsoft 365 apps</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">OP1579886</guid>
-      <pubDate>Fri, 04 Dec 2026 23:15:04 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Copilot (Microsoft 365)] Users may see slower-than-expected responses when prompting Microsoft 365 Copilot about stored files</title>
       <link>https://www.aguidetocloud.com/service-health/#CP1579782</link>
       <description>[Microsoft Copilot (Microsoft 365)] Users may have seen slower-than-expected responses when prompting Copilot about stored files.</description>
       <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">CP1579782</guid>
       <pubDate>Fri, 04 Dec 2026 20:34:46 +0000</pubDate>
     </item>
@@ -233,15 +233,6 @@
       <pubDate>Thu, 12 Nov 2026 01:27:26 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Intune] Some users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune</title>
-      <link>https://www.aguidetocloud.com/service-health/#IT1549049</link>
-      <description>[Microsoft Intune] Users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune.</description>
-      <category>Microsoft Intune</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">IT1549049</guid>
-      <pubDate>Wed, 11 Nov 2026 16:34:41 +0000</pubDate>
-    </item>
-    <item>
       <title>[Microsoft 365 Copilot Chat] Some users may intermittently receive no response when submitting queries in Microsoft 365 Copilot Chat</title>
       <link>https://www.aguidetocloud.com/service-health/#CW1548957</link>
       <description>[Microsoft 365 Copilot Chat] Users may have intermittently received no response when submitting queries in Copilot Chat.</description>
@@ -267,6 +258,15 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">TM1567135</guid>
       <pubDate>Tue, 10 Nov 2026 20:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Intune] Some users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune</title>
+      <link>https://www.aguidetocloud.com/service-health/#IT1549049</link>
+      <description>[Microsoft Intune] Users may have seen delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune.</description>
+      <category>Microsoft Intune</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">IT1549049</guid>
+      <pubDate>Tue, 10 Nov 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 suite] Admins may not be receiving new Microsoft Copilot low latency adoption reports from the Microsoft 365 admin center</title>
