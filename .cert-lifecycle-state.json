@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-08T12:49:35.332Z",
+  "lastRun": "2026-12-09T14:13:47.787Z",
   "certs": {
     "ab-900": {
       "hash": "a669d15506f52877",
@@ -10,7 +10,7 @@
       "skills": [
         "Identify the core features and objects of Microsoft 365 services"
       ],
-      "lastSeenOK": "2026-12-08T12:44:49.461Z",
+      "lastSeenOK": "2026-12-09T14:09:02.066Z",
       "consecutive404": 0
     },
     "ai-901": {
@@ -23,7 +23,7 @@
         "Identify AI concepts and capabilities|40-45%",
         "Implement AI solutions by using Microsoft Foundry|55-60%"
       ],
-      "lastSeenOK": "2026-12-08T12:44:54.724Z",
+      "lastSeenOK": "2026-12-09T14:09:07.151Z",
       "consecutive404": 0
     },
     "az-900": {
@@ -37,13 +37,13 @@
         "Describe Azure management and governance",
         "Describe cloud concepts"
       ],
-      "lastSeenOK": "2026-12-08T12:45:00.252Z",
+      "lastSeenOK": "2026-12-09T14:09:12.666Z",
       "consecutive404": 0
     },
     "dp-800": {
-      "consecutive404": 184,
+      "consecutive404": 185,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:45:05.456Z"
+      "lastFailAt": "2026-12-09T14:09:17.822Z"
     },
     "dp-900": {
       "hash": "415d31d0b0df72d0",
@@ -57,7 +57,7 @@
         "Describe core data concepts",
         "Identify considerations for relational data on Azure"
       ],
-      "lastSeenOK": "2026-12-08T12:45:11.014Z",
+      "lastSeenOK": "2026-12-09T14:09:23.172Z",
       "consecutive404": 0
     },
     "ms-700": {
@@ -72,7 +72,7 @@
         "Manage teams, channels, chats, and apps",
         "Monitor, report on, and troubleshoot Teams"
       ],
-      "lastSeenOK": "2026-12-08T12:45:16.660Z",
+      "lastSeenOK": "2026-12-09T14:09:28.608Z",
       "consecutive404": 0
     },
     "sc-900": {
@@ -87,7 +87,7 @@
         "Describe the capabilities of Microsoft security solutions",
         "Describe the concepts of security, compliance, and identity"
       ],
-      "lastSeenOK": "2026-12-08T12:45:22.210Z",
+      "lastSeenOK": "2026-12-09T14:09:33.774Z",
       "consecutive404": 0
     },
     "dp-300": {
@@ -103,7 +103,7 @@
         "Plan and configure a high availability and disaster recovery (HA/DR) environment",
         "Plan and implement data platform resources"
       ],
-      "lastSeenOK": "2026-12-08T12:45:27.838Z",
+      "lastSeenOK": "2026-12-09T14:09:41.287Z",
       "consecutive404": 0
     },
     "pl-900": {
@@ -118,7 +118,7 @@
         "Develop tailored business solutions.",
         "Manage the Microsoft Power Platform environment"
       ],
-      "lastSeenOK": "2026-12-08T12:45:33.501Z",
+      "lastSeenOK": "2026-12-09T14:09:46.960Z",
       "consecutive404": 0
     },
     "ab-730": {
@@ -131,13 +131,13 @@
         "Manage business content and collaboration by using Microsoft 365 Copilot",
         "Manage prompts and chats by using Microsoft 365 Copilot"
       ],
-      "lastSeenOK": "2026-12-08T12:45:39.091Z",
+      "lastSeenOK": "2026-12-09T14:09:52.591Z",
       "consecutive404": 0
     },
     "ab-620": {
-      "consecutive404": 184,
+      "consecutive404": 185,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:45:44.273Z"
+      "lastFailAt": "2026-12-09T14:09:57.709Z"
     },
     "ab-731": {
       "hash": "b09ecbc059749cdc",
@@ -150,7 +150,7 @@
         "Identify benefits, capabilities, and opportunities for Microsoft’s AI apps and services",
         "Identify the business value of generative AI solutions"
       ],
-      "lastSeenOK": "2026-12-08T12:45:54.791Z",
+      "lastSeenOK": "2026-12-09T14:10:08.213Z",
       "consecutive404": 0
     },
     "ai-103": {
@@ -166,7 +166,7 @@
         "Implement text analysis solutions",
         "Plan and manage an Azure AI solution"
       ],
-      "lastSeenOK": "2026-12-08T12:46:17.024Z",
+      "lastSeenOK": "2026-12-09T14:10:30.215Z",
       "consecutive404": 0
     },
     "az-120": {
@@ -181,7 +181,7 @@
         "Maintain SAP workloads on Azure",
         "Migrate SAP workloads to Azure"
       ],
-      "lastSeenOK": "2026-12-08T12:46:22.743Z",
+      "lastSeenOK": "2026-12-09T14:10:35.578Z",
       "consecutive404": 0
     },
     "ai-200": {
@@ -195,7 +195,7 @@
         "Develop containerized solutions on Azure",
         "Secure, monitor, troubleshoot Azure solutions"
       ],
-      "lastSeenOK": "2026-12-08T12:46:28.076Z",
+      "lastSeenOK": "2026-12-09T14:10:40.970Z",
       "consecutive404": 0
     },
     "ai-300": {
@@ -210,7 +210,7 @@
         "Implement generative AI quality assurance and observability",
         "Implement machine learning model lifecycle and operations"
       ],
-      "lastSeenOK": "2026-12-08T12:46:33.923Z",
+      "lastSeenOK": "2026-12-09T14:10:46.876Z",
       "consecutive404": 0
     },
     "az-104": {
@@ -226,7 +226,7 @@
         "Manage Azure identities and governance",
         "Monitor and maintain Azure resources"
       ],
-      "lastSeenOK": "2026-12-08T12:46:39.253Z",
+      "lastSeenOK": "2026-12-09T14:10:52.245Z",
       "consecutive404": 0
     },
     "az-140": {
@@ -241,7 +241,7 @@
         "Plan and implement identity and security",
         "Plan and implement user environments and apps"
       ],
-      "lastSeenOK": "2026-12-08T12:46:44.570Z",
+      "lastSeenOK": "2026-12-09T14:10:57.645Z",
       "consecutive404": 0
     },
     "az-700": {
@@ -257,7 +257,7 @@
         "Design and implement private access to Azure services",
         "Design, implement, and manage connectivity services"
       ],
-      "lastSeenOK": "2026-12-08T12:46:49.873Z",
+      "lastSeenOK": "2026-12-09T14:11:03.037Z",
       "consecutive404": 0
     },
     "dp-600": {
@@ -271,7 +271,7 @@
         "Maintain a data analytics solution",
         "Secure and maintain analytics assets"
       ],
-      "lastSeenOK": "2026-12-08T12:46:55.082Z",
+      "lastSeenOK": "2026-12-09T14:11:08.717Z",
       "consecutive404": 0
     },
     "dp-700": {
@@ -284,13 +284,13 @@
         "Implement and manage an analytics solution",
         "Monitor and optimize an analytics solution"
       ],
-      "lastSeenOK": "2026-12-08T12:47:00.378Z",
+      "lastSeenOK": "2026-12-09T14:11:14.019Z",
       "consecutive404": 0
     },
     "dp-750": {
-      "consecutive404": 184,
+      "consecutive404": 185,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:47:05.492Z"
+      "lastFailAt": "2026-12-09T14:11:19.180Z"
     },
     "md-102": {
       "hash": "043276f964bf5de7",
@@ -302,7 +302,7 @@
         "Manage and maintain devices",
         "Manage and secure applications"
       ],
-      "lastSeenOK": "2026-12-08T12:47:11.464Z",
+      "lastSeenOK": "2026-12-09T14:11:24.487Z",
       "consecutive404": 0
     },
     "pl-300": {
@@ -314,7 +314,7 @@
       "skills": [
         "Manage and secure Power BI"
       ],
-      "lastSeenOK": "2026-12-08T12:47:17.071Z",
+      "lastSeenOK": "2026-12-09T14:11:30.004Z",
       "consecutive404": 0
     },
     "pl-400": {
@@ -329,7 +329,7 @@
         "Create and configure Power Apps (10—15%)",
         "Develop integrations (5—10%)"
       ],
-      "lastSeenOK": "2026-12-08T12:47:22.419Z",
+      "lastSeenOK": "2026-12-09T14:11:35.291Z",
       "consecutive404": 0
     },
     "sc-200": {
@@ -341,7 +341,7 @@
       "skills": [
         "Manage a security operations environment"
       ],
-      "lastSeenOK": "2026-12-08T12:47:27.998Z",
+      "lastSeenOK": "2026-12-09T14:11:40.815Z",
       "consecutive404": 0
     },
     "sc-300": {
@@ -356,13 +356,13 @@
         "Plan and implement identity governance",
         "Plan and implement workload identities"
       ],
-      "lastSeenOK": "2026-12-08T12:47:33.746Z",
+      "lastSeenOK": "2026-12-09T14:11:46.412Z",
       "consecutive404": 0
     },
     "sc-500": {
-      "consecutive404": 184,
+      "consecutive404": 185,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:47:38.891Z"
+      "lastFailAt": "2026-12-09T14:11:51.654Z"
     },
     "sc-401": {
       "hash": "9e8e0f1cd3c80676",
@@ -375,7 +375,7 @@
         "Implement information protection",
         "Manage risks, alerts, and activities"
       ],
-      "lastSeenOK": "2026-12-08T12:47:44.165Z",
+      "lastSeenOK": "2026-12-09T14:11:56.922Z",
       "consecutive404": 0
     },
     "ab-100": {
@@ -389,7 +389,7 @@
         "Design AI-powered business solutions|30–35%",
         "Plan AI-powered business solutions|35–40%"
       ],
-      "lastSeenOK": "2026-12-08T12:47:49.244Z",
+      "lastSeenOK": "2026-12-09T14:12:02.036Z",
       "consecutive404": 0
     },
     "mb-800": {
@@ -402,7 +402,7 @@
         "Configure financials",
         "Configure sales and purchasing"
       ],
-      "lastSeenOK": "2026-12-08T12:47:54.480Z",
+      "lastSeenOK": "2026-12-09T14:12:07.313Z",
       "consecutive404": 0
     },
     "mb-500": {
@@ -424,7 +424,7 @@
         "Monitor performance.",
         "Plan architecture and solution design"
       ],
-      "lastSeenOK": "2026-12-08T12:48:00.071Z",
+      "lastSeenOK": "2026-12-09T14:12:13.023Z",
       "consecutive404": 0
     },
     "az-305": {
@@ -439,7 +439,7 @@
         "Design identity, governance, and monitoring solutions|25–30%",
         "Design infrastructure solutions|30–35%"
       ],
-      "lastSeenOK": "2026-12-08T12:48:05.259Z",
+      "lastSeenOK": "2026-12-09T14:12:18.091Z",
       "consecutive404": 0
     },
     "az-400": {
@@ -455,7 +455,7 @@
         "Develop a security and compliance plan|10–15%",
         "Implement an instrumentation strategy|5–10%"
       ],
-      "lastSeenOK": "2026-12-08T12:48:10.434Z",
+      "lastSeenOK": "2026-12-09T14:12:23.354Z",
       "consecutive404": 0
     },
     "ms-102": {
@@ -471,7 +471,7 @@
         "Manage security and threats by using Microsoft Defender XDR|35–40%",
         "Work with architects and other administrators responsible for workloads, infrastructure, identity, security, compliance, endpoints, and applications."
       ],
-      "lastSeenOK": "2026-12-08T12:48:15.977Z",
+      "lastSeenOK": "2026-12-09T14:12:28.460Z",
       "consecutive404": 0
     },
     "sc-100": {
@@ -486,7 +486,7 @@
         "Design security solutions for infrastructure|25–30%",
         "Design solutions that align with security best practices and priorities|20–25%"
       ],
-      "lastSeenOK": "2026-12-08T12:48:21.124Z",
+      "lastSeenOK": "2026-12-09T14:12:33.691Z",
       "consecutive404": 0
     },
     "dp-420": {
@@ -500,7 +500,7 @@
         "Implement AI and Analytics capabilities in database solutions",
         "Secure, optimize, and deploy database solutions"
       ],
-      "lastSeenOK": "2026-12-08T12:48:26.991Z",
+      "lastSeenOK": "2026-12-09T14:12:39.334Z",
       "consecutive404": 0
     },
     "ms-721": {
@@ -515,7 +515,7 @@
         "Configure and manage Teams meetings, webinars, and town halls",
         "Plan and design collaboration communications systems"
       ],
-      "lastSeenOK": "2026-12-08T12:48:37.530Z",
+      "lastSeenOK": "2026-12-09T14:12:49.937Z",
       "consecutive404": 0
     },
     "az-802": {
@@ -533,7 +533,7 @@
         "Monitor and troubleshoot Windows Server environments|15–20%",
         "Secure Windows Server infrastructure|10–15%"
       ],
-      "lastSeenOK": "2026-12-08T12:48:32.163Z",
+      "lastSeenOK": "2026-12-09T14:12:44.534Z",
       "consecutive404": 0
     },
     "ab-210": {
@@ -549,7 +549,7 @@
         "Develop deals by using intelligent opportunity research",
         "Implement collaboration features."
       ],
-      "lastSeenOK": "2026-12-08T12:46:05.916Z",
+      "lastSeenOK": "2026-12-09T14:10:19.546Z",
       "consecutive404": 0
     },
     "ai-500": {
@@ -564,7 +564,7 @@
         "Evaluate, optimize, and monitor multi-agent solutions|20–25%",
         "Secure, govern, and deploy multi-agent solutions|20–25%"
       ],
-      "lastSeenOK": "2026-12-08T12:48:42.689Z",
+      "lastSeenOK": "2026-12-09T14:12:55.027Z",
       "consecutive404": 0
     },
     "ab-250": {
@@ -581,7 +581,7 @@
         "Implement channels",
         "Manage analytics for the Dynamics 365 Contact Center"
       ],
-      "lastSeenOK": "2026-12-08T12:46:11.519Z",
+      "lastSeenOK": "2026-12-09T14:10:24.893Z",
       "consecutive404": 0
     },
     "mb-820": {
@@ -596,7 +596,7 @@
         "Develop user experiences and logic by using AL",
         "Integrate Business Central with other applications"
       ],
-      "lastSeenOK": "2026-12-08T12:48:48.019Z",
+      "lastSeenOK": "2026-12-09T14:13:00.474Z",
       "consecutive404": 0
     },
     "mb-310": {
@@ -612,7 +612,7 @@
         "Manage budgeting",
         "Manage fixed assets"
       ],
-      "lastSeenOK": "2026-12-08T12:48:53.352Z",
+      "lastSeenOK": "2026-12-09T14:13:05.903Z",
       "consecutive404": 0
     },
     "mb-330": {
@@ -630,7 +630,7 @@
         "Implement product information management",
         "Implement warehouse management and transportation management"
       ],
-      "lastSeenOK": "2026-12-08T12:48:58.864Z",
+      "lastSeenOK": "2026-12-09T14:13:11.303Z",
       "consecutive404": 0
     },
     "mb-230": {
@@ -643,13 +643,13 @@
         "Configure representative experience and routing",
         "Manage cases in Customer Service"
       ],
-      "lastSeenOK": "2026-12-08T12:49:04.083Z",
+      "lastSeenOK": "2026-12-09T14:13:16.598Z",
       "consecutive404": 0
     },
     "ab-410": {
-      "consecutive404": 103,
+      "consecutive404": 104,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:45:49.407Z"
+      "lastFailAt": "2026-12-09T14:10:02.841Z"
     },
     "ab-650": {
       "hash": "5912401b7db0a605",
@@ -661,7 +661,7 @@
         "Configure and manage Microsoft 365 tenants and workloads",
         "Manage and secure AI services in Microsoft 365"
       ],
-      "lastSeenOK": "2026-12-08T12:46:00.374Z",
+      "lastSeenOK": "2026-12-09T14:10:13.879Z",
       "consecutive404": 0
     },
     "62-193": {
@@ -673,7 +673,7 @@
       "skills": [
         "Use ICT to be an effective educator"
       ],
-      "lastSeenOK": "2026-12-08T12:49:09.543Z",
+      "lastSeenOK": "2026-12-09T14:13:21.913Z",
       "consecutive404": 0
     },
     "ab-400": {
@@ -688,18 +688,18 @@
         "Develop integrations",
         "Implement Power Apps improvements"
       ],
-      "lastSeenOK": "2026-12-08T12:49:14.763Z",
+      "lastSeenOK": "2026-12-09T14:13:27.182Z",
       "consecutive404": 0
     },
     "mo-240": {
-      "consecutive404": 40,
+      "consecutive404": 41,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:49:19.880Z"
+      "lastFailAt": "2026-12-09T14:13:32.283Z"
     },
     "mo-220": {
-      "consecutive404": 39,
+      "consecutive404": 40,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:49:25.124Z"
+      "lastFailAt": "2026-12-09T14:13:37.453Z"
     },
     "az-401": {
       "hash": "59002818111bf681",
@@ -714,13 +714,13 @@
         "Design and implement processes and communications|15–20%",
         "Implement an instrumentation strategy|15–20%"
       ],
-      "lastSeenOK": "2026-12-08T12:49:30.189Z",
+      "lastSeenOK": "2026-12-09T14:13:42.615Z",
       "consecutive404": 0
     },
     "ab-330": {
-      "consecutive404": 39,
+      "consecutive404": 40,
       "lastFailStatus": 404,
-      "lastFailAt": "2026-12-08T12:49:35.332Z"
+      "lastFailAt": "2026-12-09T14:13:47.787Z"
     }
   }
 }
