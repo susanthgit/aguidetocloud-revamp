@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T03:40:04.606210+00:00",
+  "generated_at": "2026-12-09T17:51:11.584065+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 18,
-      "active_incidents": 1,
+      "total_incidents": 19,
+      "active_incidents": 2,
       "avg_duration_minutes": 8252,
-      "last_incident": "2026-12-03T08:00:00+00:00",
+      "last_incident": "2026-12-09T17:02:46.443000+00:00",
       "classifications": {
-        "advisory": 12,
+        "advisory": 13,
         "incident": 6
       }
     },
@@ -19,13 +19,13 @@
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
-      "total_incidents": 16,
-      "active_incidents": 1,
-      "avg_duration_minutes": 6278,
-      "last_incident": "2026-12-08T20:27:09.800000+00:00",
+      "total_incidents": 15,
+      "active_incidents": 0,
+      "avg_duration_minutes": 7077,
+      "last_incident": "2026-12-04T20:34:46.350000+00:00",
       "classifications": {
         "advisory": 8,
-        "incident": 8
+        "incident": 7
       }
     },
     {
@@ -80,6 +80,18 @@
       }
     },
     {
+      "service": "Microsoft Defender XDR",
+      "short_name": "Defender",
+      "icon": "🛡️",
+      "total_incidents": 5,
+      "active_incidents": 1,
+      "avg_duration_minutes": 9280,
+      "last_incident": "2026-12-04T18:44:00+00:00",
+      "classifications": {
+        "advisory": 5
+      }
+    },
+    {
       "service": "Microsoft 365 apps",
       "short_name": "M365 Apps",
       "icon": "💼",
@@ -90,18 +102,6 @@
       "classifications": {
         "advisory": 3,
         "incident": 2
-      }
-    },
-    {
-      "service": "Microsoft Defender XDR",
-      "short_name": "Defender",
-      "icon": "🛡️",
-      "total_incidents": 5,
-      "active_incidents": 0,
-      "avg_duration_minutes": 7447,
-      "last_incident": "2026-10-26T16:54:00+00:00",
-      "classifications": {
-        "advisory": 5
       }
     },
     {
@@ -220,17 +220,17 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 8,
-      "services_affected": 6
+      "incident_count": 9,
+      "services_affected": 7
     },
     {
       "month": "2026-11",
-      "incident_count": 36,
+      "incident_count": 37,
       "services_affected": 11
     },
     {
       "month": "2026-10",
-      "incident_count": 56,
+      "incident_count": 54,
       "services_affected": 12
     },
     {

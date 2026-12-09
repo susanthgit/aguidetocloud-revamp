@@ -5,16 +5,16 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:40:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:51:15 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Some users' agents created in the Microsoft 365 Copilot Agent Builder may not be publishable</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1584528</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users' agents created in the Copilot Agent Builder may not be publishable</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
+      <title>[Microsoft Teams] Some users may experience delays when creating Teams using any Microsoft Teams connection method</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1585662</link>
+      <description>[Microsoft Teams] Users may experience delays when creating Teams using any Microsoft Teams connection method.</description>
+      <category>Microsoft Teams</category>
       <category>serviceDegradation</category>
-      <guid isPermaLink="false">CP1584528</guid>
-      <pubDate>Tue, 08 Dec 2026 20:27:09 +0000</pubDate>
+      <guid isPermaLink="false">TM1585662</guid>
+      <pubDate>Wed, 09 Dec 2026 17:02:46 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Intune] Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices</title>
@@ -33,6 +33,15 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">CP1579782</guid>
       <pubDate>Fri, 04 Dec 2026 20:34:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Defender XDR] Some users may notice high CPU usage on their device from Microsoft Defender Antivirus</title>
+      <link>https://www.aguidetocloud.com/service-health/#DZ1585653</link>
+      <description>[Microsoft Defender XDR] Users may notice high CPU usage on their device from Defender Antivirus.</description>
+      <category>Microsoft Defender XDR</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">DZ1585653</guid>
+      <pubDate>Fri, 04 Dec 2026 18:44:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Purview] Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview</title>
@@ -78,6 +87,15 @@
       <category>serviceDegradation</category>
       <guid isPermaLink="false">TM1577123</guid>
       <pubDate>Wed, 02 Dec 2026 20:12:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Copilot (Microsoft 365)] Some users' agents created in the Microsoft 365 Copilot Agent Builder may not be publishable</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1584528</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users' agents created in the Copilot Agent Builder may have not been publishable.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CP1584528</guid>
+      <pubDate>Mon, 30 Nov 2026 20:20:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 suite] Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal</title>
@@ -438,24 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">MO1532211</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Exchange Online] External users’ replies to encrypted email messages may not be delivered in Exchange Online</title>
-      <link>https://www.aguidetocloud.com/service-health/#EX1532233</link>
-      <description>[Exchange Online] External users’ replies to encrypted email messages may not have been delivered in Exchange Online.</description>
-      <category>Exchange Online</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">EX1532233</guid>
-      <pubDate>Thu, 29 Oct 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft OneDrive] Admins were unable to complete Microsoft OneDrive or SharePoint site migrations</title>
-      <link>https://www.aguidetocloud.com/service-health/#OD1530155</link>
-      <description>[Microsoft OneDrive] Admins were unable to complete OneDrive or SharePoint site migrations.</description>
-      <category>Microsoft OneDrive</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">OD1530155</guid>
-      <pubDate>Wed, 28 Oct 2026 18:29:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
