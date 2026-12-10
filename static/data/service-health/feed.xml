@@ -5,25 +5,25 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:51:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:33:31 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Microsoft Teams] Some users may experience delays when creating Teams using any Microsoft Teams connection method</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1585662</link>
       <description>[Microsoft Teams] Users may experience delays when creating Teams using any Microsoft Teams connection method.</description>
       <category>Microsoft Teams</category>
-      <category>serviceDegradation</category>
+      <category>falsePositive</category>
       <guid isPermaLink="false">TM1585662</guid>
       <pubDate>Wed, 09 Dec 2026 17:02:46 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Intune] Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices</title>
-      <link>https://www.aguidetocloud.com/service-health/#IT1583188</link>
-      <description>[Microsoft Intune] Users' Microsoft Intune MAM apps may crash if launched on Android 18 Beta 1 devices.</description>
-      <category>Microsoft Intune</category>
+      <title>[SharePoint Online] Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites</title>
+      <link>https://www.aguidetocloud.com/service-health/#SP1585383</link>
+      <description>[SharePoint Online] Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites.</description>
+      <category>SharePoint Online</category>
       <category>serviceDegradation</category>
-      <guid isPermaLink="false">IT1583188</guid>
-      <pubDate>Mon, 07 Dec 2026 22:37:55 +0000</pubDate>
+      <guid isPermaLink="false">SP1585383</guid>
+      <pubDate>Wed, 09 Dec 2026 13:20:20 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Copilot (Microsoft 365)] Users may see slower-than-expected responses when prompting Microsoft 365 Copilot about stored files</title>
@@ -78,6 +78,15 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">TM1578723</guid>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Intune] Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices</title>
+      <link>https://www.aguidetocloud.com/service-health/#IT1583188</link>
+      <description>[Microsoft Intune] Users' Microsoft Intune MAM apps may have crashed if launched on Android 18 Beta 1 devices.</description>
+      <category>Microsoft Intune</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">IT1583188</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Teams] Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams</title>
@@ -447,15 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">EX1531593</guid>
       <pubDate>Fri, 30 Oct 2026 07:52:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Users' Microsoft 365 Apps usage reports may show outdated data in the Microsoft 365 admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1532211</link>
-      <description>[Microsoft 365 suite] Users' Microsoft 365 Apps usage reports may have shown outdated data in the Microsoft 365 admin center.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1532211</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

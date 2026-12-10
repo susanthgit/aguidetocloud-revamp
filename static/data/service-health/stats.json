@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:51:11.584065+00:00",
+  "generated_at": "2026-12-10T07:33:31.205228+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -7,8 +7,8 @@
       "short_name": "Teams",
       "icon": "💬",
       "total_incidents": 19,
-      "active_incidents": 2,
-      "avg_duration_minutes": 8252,
+      "active_incidents": 1,
+      "avg_duration_minutes": 7800,
       "last_incident": "2026-12-09T17:02:46.443000+00:00",
       "classifications": {
         "advisory": 13,
@@ -45,13 +45,13 @@
       "service": "Exchange Online",
       "short_name": "Exchange",
       "icon": "📧",
-      "total_incidents": 12,
+      "total_incidents": 11,
       "active_incidents": 0,
-      "avg_duration_minutes": 5413,
+      "avg_duration_minutes": 5884,
       "last_incident": "2026-11-19T22:47:00+00:00",
       "classifications": {
         "advisory": 5,
-        "incident": 7
+        "incident": 6
       }
     },
     {
@@ -68,15 +68,16 @@
       }
     },
     {
-      "service": "Microsoft Intune",
-      "short_name": "Intune",
-      "icon": "📱",
+      "service": "SharePoint Online",
+      "short_name": "SharePoint",
+      "icon": "📄",
       "total_incidents": 5,
       "active_incidents": 1,
-      "avg_duration_minutes": 12048,
-      "last_incident": "2026-12-07T22:37:55.447000+00:00",
+      "avg_duration_minutes": 6537,
+      "last_incident": "2026-12-09T13:20:20.683000+00:00",
       "classifications": {
-        "advisory": 5
+        "advisory": 3,
+        "incident": 2
       }
     },
     {
@@ -92,28 +93,27 @@
       }
     },
     {
+      "service": "Microsoft Intune",
+      "short_name": "Intune",
+      "icon": "📱",
+      "total_incidents": 5,
+      "active_incidents": 0,
+      "avg_duration_minutes": 11631,
+      "last_incident": "2026-12-03T00:00:00+00:00",
+      "classifications": {
+        "advisory": 5
+      }
+    },
+    {
       "service": "Microsoft 365 apps",
       "short_name": "M365 Apps",
       "icon": "💼",
       "total_incidents": 5,
-      "active_incidents": 1,
-      "avg_duration_minutes": 1976,
+      "active_incidents": 0,
+      "avg_duration_minutes": 17991,
       "last_incident": "2026-11-12T04:57:00+00:00",
       "classifications": {
         "advisory": 3,
-        "incident": 2
-      }
-    },
-    {
-      "service": "SharePoint Online",
-      "short_name": "SharePoint",
-      "icon": "📄",
-      "total_incidents": 4,
-      "active_incidents": 0,
-      "avg_duration_minutes": 6537,
-      "last_incident": "2026-11-02T09:07:00+00:00",
-      "classifications": {
-        "advisory": 2,
         "incident": 2
       }
     },
@@ -220,8 +220,8 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 9,
-      "services_affected": 7
+      "incident_count": 10,
+      "services_affected": 8
     },
     {
       "month": "2026-11",
@@ -230,7 +230,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 54,
+      "incident_count": 53,
       "services_affected": 12
     },
     {
