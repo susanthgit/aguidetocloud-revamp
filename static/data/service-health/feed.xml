@@ -5,8 +5,26 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:28:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:01:24 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Teams] Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1587951</link>
+      <description>[Microsoft Teams] Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">TM1587951</guid>
+      <pubDate>Fri, 11 Dec 2026 11:05:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 suite] Some users may be unable to sign in using Windows Hello after installing a December Windows update</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1587483</link>
+      <description>[Microsoft 365 suite] Users may be unable to sign in using Windows Hello after installing a December Windows update.</description>
+      <category>Microsoft 365 suite</category>
+      <category>falsePositive</category>
+      <guid isPermaLink="false">MO1587483</guid>
+      <pubDate>Fri, 11 Dec 2026 02:51:24 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft Defender XDR] We've detected that Device Control enforcement may impact incorrectly formatted policies in your tenant</title>
       <link>https://www.aguidetocloud.com/service-health/#DZ1587162</link>
@@ -186,6 +204,15 @@
       <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">EX1561765</guid>
       <pubDate>Thu, 19 Nov 2026 20:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 suite] Some users may be unable to sign in using Windows Hello after installing a December Windows update</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1587500</link>
+      <description>[Microsoft 365 suite] Users may be unable to sign in using Windows Hello after installing a December Windows update.</description>
+      <category>Microsoft 365 suite</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">MO1587500</guid>
+      <pubDate>Thu, 19 Nov 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 Copilot Chat] Some users aren't able to upload new skills in Microsoft 365 Copilot Chat</title>
@@ -429,33 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">CP1561240</guid>
       <pubDate>Tue, 03 Nov 2026 09:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams] Users may be unable to download meeting transcripts in docx format from Microsoft Teams</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1537403</link>
-      <description>[Microsoft Teams] Users may have been unable to download meeting transcripts in docx format from Microsoft Teams.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">TM1537403</guid>
-      <pubDate>Mon, 02 Nov 2026 12:42:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SharePoint Online] Admins couldn't download the Migration Manager agent from the SharePoint admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#SP1535405</link>
-      <description>[SharePoint Online] Admins couldn't download the Migration Manager agent from the SharePoint admin center.</description>
-      <category>SharePoint Online</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">SP1535405</guid>
-      <pubDate>Mon, 02 Nov 2026 09:07:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1535688</link>
-      <description>[Microsoft 365 suite] Admins' Copilot and Copilot Chat usage reports were delayed by up to 24 hours in the Microsoft 365 admin center.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1535688</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

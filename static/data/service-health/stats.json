@@ -1,18 +1,31 @@
 {
-  "generated_at": "2026-12-11T01:28:35.311777+00:00",
+  "generated_at": "2026-12-11T18:01:24.008271+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 16,
-      "active_incidents": 1,
+      "total_incidents": 17,
+      "active_incidents": 2,
       "avg_duration_minutes": 8663,
-      "last_incident": "2026-12-03T08:00:00+00:00",
+      "last_incident": "2026-12-11T11:05:49+00:00",
       "classifications": {
-        "advisory": 10,
-        "incident": 6
+        "incident": 7,
+        "advisory": 10
+      }
+    },
+    {
+      "service": "Microsoft 365 suite",
+      "short_name": "M365 Suite",
+      "icon": "📦",
+      "total_incidents": 16,
+      "active_incidents": 2,
+      "avg_duration_minutes": 3163,
+      "last_incident": "2026-12-11T02:51:24.013000+00:00",
+      "classifications": {
+        "incident": 4,
+        "advisory": 12
       }
     },
     {
@@ -29,28 +42,15 @@
       }
     },
     {
-      "service": "Microsoft 365 suite",
-      "short_name": "M365 Suite",
-      "icon": "📦",
-      "total_incidents": 14,
-      "active_incidents": 1,
-      "avg_duration_minutes": 3402,
-      "last_incident": "2026-12-03T23:02:00+00:00",
-      "classifications": {
-        "advisory": 11,
-        "incident": 3
-      }
-    },
-    {
       "service": "Exchange Online",
       "short_name": "Exchange",
       "icon": "📧",
-      "total_incidents": 12,
+      "total_incidents": 11,
       "active_incidents": 0,
-      "avg_duration_minutes": 5405,
+      "avg_duration_minutes": 5871,
       "last_incident": "2026-12-10T15:47:04.107000+00:00",
       "classifications": {
-        "incident": 7,
+        "incident": 6,
         "advisory": 5
       }
     },
@@ -95,26 +95,26 @@
       "service": "SharePoint Online",
       "short_name": "SharePoint",
       "icon": "📄",
-      "total_incidents": 5,
+      "total_incidents": 4,
       "active_incidents": 1,
-      "avg_duration_minutes": 6537,
+      "avg_duration_minutes": 7286,
       "last_incident": "2026-12-09T13:20:20.683000+00:00",
       "classifications": {
         "advisory": 3,
-        "incident": 2
+        "incident": 1
       }
     },
     {
       "service": "Microsoft 365 apps",
       "short_name": "M365 Apps",
       "icon": "💼",
-      "total_incidents": 4,
+      "total_incidents": 3,
       "active_incidents": 0,
-      "avg_duration_minutes": 20655,
+      "avg_duration_minutes": 27473,
       "last_incident": "2026-11-12T04:57:00+00:00",
       "classifications": {
         "advisory": 2,
-        "incident": 2
+        "incident": 1
       }
     },
     {
@@ -220,17 +220,17 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 13,
+      "incident_count": 15,
       "services_affected": 9
     },
     {
       "month": "2026-11",
-      "incident_count": 37,
+      "incident_count": 38,
       "services_affected": 11
     },
     {
       "month": "2026-10",
-      "incident_count": 50,
+      "incident_count": 47,
       "services_affected": 12
     },
     {
