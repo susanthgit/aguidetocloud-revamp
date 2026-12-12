@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:01:24.008271+00:00",
+  "generated_at": "2026-12-12T09:27:11.501658+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -11,21 +11,8 @@
       "avg_duration_minutes": 8663,
       "last_incident": "2026-12-11T11:05:49+00:00",
       "classifications": {
-        "incident": 7,
-        "advisory": 10
-      }
-    },
-    {
-      "service": "Microsoft 365 suite",
-      "short_name": "M365 Suite",
-      "icon": "📦",
-      "total_incidents": 16,
-      "active_incidents": 2,
-      "avg_duration_minutes": 3163,
-      "last_incident": "2026-12-11T02:51:24.013000+00:00",
-      "classifications": {
-        "incident": 4,
-        "advisory": 12
+        "advisory": 11,
+        "incident": 6
       }
     },
     {
@@ -39,6 +26,19 @@
       "classifications": {
         "advisory": 9,
         "incident": 7
+      }
+    },
+    {
+      "service": "Microsoft 365 suite",
+      "short_name": "M365 Suite",
+      "icon": "📦",
+      "total_incidents": 14,
+      "active_incidents": 2,
+      "avg_duration_minutes": 5977,
+      "last_incident": "2026-12-12T07:01:29+00:00",
+      "classifications": {
+        "advisory": 10,
+        "incident": 4
       }
     },
     {
@@ -72,8 +72,8 @@
       "short_name": "Defender",
       "icon": "🛡️",
       "total_incidents": 6,
-      "active_incidents": 1,
-      "avg_duration_minutes": 8883,
+      "active_incidents": 0,
+      "avg_duration_minutes": 7680,
       "last_incident": "2026-12-10T21:49:04.070000+00:00",
       "classifications": {
         "advisory": 6
@@ -84,8 +84,8 @@
       "short_name": "Intune",
       "icon": "📱",
       "total_incidents": 6,
-      "active_incidents": 1,
-      "avg_duration_minutes": 11631,
+      "active_incidents": 0,
+      "avg_duration_minutes": 10044,
       "last_incident": "2026-12-10T16:35:00+00:00",
       "classifications": {
         "advisory": 6
@@ -150,6 +150,18 @@
       "active_incidents": 2,
       "avg_duration_minutes": 0,
       "last_incident": "2026-12-04T09:00:00+00:00",
+      "classifications": {
+        "advisory": 2
+      }
+    },
+    {
+      "service": "Windows 365",
+      "short_name": "Windows 365",
+      "icon": "⚙️",
+      "total_incidents": 2,
+      "active_incidents": 0,
+      "avg_duration_minutes": 203,
+      "last_incident": "2026-12-12T02:11:52.910000+00:00",
       "classifications": {
         "advisory": 2
       }
@@ -220,17 +232,17 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 15,
-      "services_affected": 9
+      "incident_count": 16,
+      "services_affected": 10
     },
     {
       "month": "2026-11",
-      "incident_count": 38,
+      "incident_count": 39,
       "services_affected": 11
     },
     {
       "month": "2026-10",
-      "incident_count": 47,
+      "incident_count": 45,
       "services_affected": 12
     },
     {

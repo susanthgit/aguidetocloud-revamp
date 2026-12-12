@@ -5,8 +5,35 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:01:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:27:12 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft 365 suite] Users may experience issues with some Microsoft 365 Education features within Teams and OneNote</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1589093</link>
+      <description>[Microsoft 365 suite] Users may experience issues with some Microsoft 365 Education features within Teams and OneNote.</description>
+      <category>Microsoft 365 suite</category>
+      <category>investigating</category>
+      <guid isPermaLink="false">MO1589093</guid>
+      <pubDate>Sat, 12 Dec 2026 07:01:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs</title>
+      <link>https://www.aguidetocloud.com/service-health/#WP1588978</link>
+      <description>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs.</description>
+      <category>Windows 365</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">WP1588978</guid>
+      <pubDate>Sat, 12 Dec 2026 02:11:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Windows 365] Some users may experience unexpected disconnections from their Azure Virtual Desktop (AVD) sessions</title>
+      <link>https://www.aguidetocloud.com/service-health/#WP1588785</link>
+      <description>[Windows 365] Users may have experienced unexpected disconnections from their AVD sessions.</description>
+      <category>Windows 365</category>
+      <category>falsePositive</category>
+      <guid isPermaLink="false">WP1588785</guid>
+      <pubDate>Sat, 12 Dec 2026 00:13:08 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft Teams] Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1587951</link>
@@ -17,29 +44,20 @@
       <pubDate>Fri, 11 Dec 2026 11:05:49 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft 365 suite] Some users may be unable to sign in using Windows Hello after installing a December Windows update</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1587483</link>
-      <description>[Microsoft 365 suite] Users may be unable to sign in using Windows Hello after installing a December Windows update.</description>
-      <category>Microsoft 365 suite</category>
-      <category>falsePositive</category>
-      <guid isPermaLink="false">MO1587483</guid>
-      <pubDate>Fri, 11 Dec 2026 02:51:24 +0000</pubDate>
-    </item>
-    <item>
       <title>[Microsoft Defender XDR] We've detected that Device Control enforcement may impact incorrectly formatted policies in your tenant</title>
       <link>https://www.aguidetocloud.com/service-health/#DZ1587162</link>
       <description>[Microsoft Defender XDR] If action isn't taken, policies with incorrectly formatted XML policy root elements will be rejected.</description>
       <category>Microsoft Defender XDR</category>
-      <category>investigating</category>
+      <category>investigationSuspended</category>
       <guid isPermaLink="false">DZ1587162</guid>
       <pubDate>Thu, 10 Dec 2026 21:49:04 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Intune] Users may be unable to see the Microsoft Intune company portal in the Microsoft Store</title>
       <link>https://www.aguidetocloud.com/service-health/#IT1587173</link>
-      <description>[Microsoft Intune] Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.</description>
+      <description>[Microsoft Intune] Users may have been unable to see the Microsoft Intune company portal in the Microsoft Store.</description>
       <category>Microsoft Intune</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">IT1587173</guid>
       <pubDate>Thu, 10 Dec 2026 16:35:00 +0000</pubDate>
     </item>
@@ -134,15 +152,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Teams] Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1577123</link>
-      <description>[Microsoft Teams] Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">TM1577123</guid>
-      <pubDate>Wed, 02 Dec 2026 20:12:32 +0000</pubDate>
-    </item>
-    <item>
       <title>[Microsoft Copilot (Microsoft 365)] Some users' agents created in the Microsoft 365 Copilot Agent Builder may not be publishable</title>
       <link>https://www.aguidetocloud.com/service-health/#CP1584528</link>
       <description>[Microsoft Copilot (Microsoft 365)] Users' agents created in the Copilot Agent Builder may have not been publishable.</description>
@@ -208,9 +217,9 @@
     <item>
       <title>[Microsoft 365 suite] Some users may be unable to sign in using Windows Hello after installing a December Windows update</title>
       <link>https://www.aguidetocloud.com/service-health/#MO1587500</link>
-      <description>[Microsoft 365 suite] Users may be unable to sign in using Windows Hello after installing a December Windows update.</description>
+      <description>[Microsoft 365 suite] Users may have been unable to sign in using Windows Hello after installing a December Windows update.</description>
       <category>Microsoft 365 suite</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">MO1587500</guid>
       <pubDate>Thu, 19 Nov 2026 18:00:00 +0000</pubDate>
     </item>
@@ -447,15 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">TM1536687</guid>
       <pubDate>Tue, 03 Nov 2026 10:58:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Admins may not see published Microsoft 365 Copilot agents in the Teams admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1561240</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Admins may not have seen published Copilot agents in the Teams admin center.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">CP1561240</guid>
-      <pubDate>Tue, 03 Nov 2026 09:28:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
