@@ -5,34 +5,34 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:27:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:58:12 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Planner] Users may experience issues accessing or using Microsoft Planner across multiple Microsoft 365 services</title>
+      <link>https://www.aguidetocloud.com/service-health/#PL1589395</link>
+      <description>[Planner] Users may be unable to access or use some Microsoft Planner features across Microsoft 365 services.</description>
+      <category>Planner</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">PL1589395</guid>
+      <pubDate>Sat, 12 Dec 2026 12:47:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 apps] Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error</title>
+      <link>https://www.aguidetocloud.com/service-health/#OP1589375</link>
+      <description>[Microsoft 365 apps] Users repeatedly received Microsoft 365 sign-in prompts but couldn't view the sign-in page because of script errors.</description>
+      <category>Microsoft 365 apps</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">OP1589375</guid>
+      <pubDate>Sat, 12 Dec 2026 09:45:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft 365 suite] Users may experience issues with some Microsoft 365 Education features within Teams and OneNote</title>
       <link>https://www.aguidetocloud.com/service-health/#MO1589093</link>
       <description>[Microsoft 365 suite] Users may experience issues with some Microsoft 365 Education features within Teams and OneNote.</description>
       <category>Microsoft 365 suite</category>
-      <category>investigating</category>
+      <category>serviceDegradation</category>
       <guid isPermaLink="false">MO1589093</guid>
       <pubDate>Sat, 12 Dec 2026 07:01:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs</title>
-      <link>https://www.aguidetocloud.com/service-health/#WP1588978</link>
-      <description>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs.</description>
-      <category>Windows 365</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">WP1588978</guid>
-      <pubDate>Sat, 12 Dec 2026 02:11:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Windows 365] Some users may experience unexpected disconnections from their Azure Virtual Desktop (AVD) sessions</title>
-      <link>https://www.aguidetocloud.com/service-health/#WP1588785</link>
-      <description>[Windows 365] Users may have experienced unexpected disconnections from their AVD sessions.</description>
-      <category>Windows 365</category>
-      <category>falsePositive</category>
-      <guid isPermaLink="false">WP1588785</guid>
-      <pubDate>Sat, 12 Dec 2026 00:13:08 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Teams] Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs</title>
@@ -42,6 +42,15 @@
       <category>serviceDegradation</category>
       <guid isPermaLink="false">TM1587951</guid>
       <pubDate>Fri, 11 Dec 2026 11:05:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs</title>
+      <link>https://www.aguidetocloud.com/service-health/#WP1588978</link>
+      <description>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs.</description>
+      <category>Windows 365</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">WP1588978</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Defender XDR] We've detected that Device Control enforcement may impact incorrectly formatted policies in your tenant</title>
@@ -447,15 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">OO1537414</guid>
       <pubDate>Tue, 03 Nov 2026 21:24:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams]  Some users may be unable to load their calendar in the Microsoft Teams web app</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1536687</link>
-      <description>[Microsoft Teams] Users may have been unable to load their calendar in the Microsoft Teams web app.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">TM1536687</guid>
-      <pubDate>Tue, 03 Nov 2026 10:58:09 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:27:11.501658+00:00",
+  "generated_at": "2026-12-13T01:58:12.530809+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -110,11 +110,11 @@
       "icon": "💼",
       "total_incidents": 3,
       "active_incidents": 0,
-      "avg_duration_minutes": 27473,
-      "last_incident": "2026-11-12T04:57:00+00:00",
+      "avg_duration_minutes": 283,
+      "last_incident": "2026-12-12T09:45:00+00:00",
       "classifications": {
-        "advisory": 2,
-        "incident": 1
+        "incident": 2,
+        "advisory": 1
       }
     },
     {
@@ -150,18 +150,6 @@
       "active_incidents": 2,
       "avg_duration_minutes": 0,
       "last_incident": "2026-12-04T09:00:00+00:00",
-      "classifications": {
-        "advisory": 2
-      }
-    },
-    {
-      "service": "Windows 365",
-      "short_name": "Windows 365",
-      "icon": "⚙️",
-      "total_incidents": 2,
-      "active_incidents": 0,
-      "avg_duration_minutes": 203,
-      "last_incident": "2026-12-12T02:11:52.910000+00:00",
       "classifications": {
         "advisory": 2
       }
@@ -205,6 +193,30 @@
       }
     },
     {
+      "service": "Planner",
+      "short_name": "Planner",
+      "icon": "📋",
+      "total_incidents": 1,
+      "active_incidents": 1,
+      "avg_duration_minutes": 0,
+      "last_incident": "2026-12-12T12:47:29+00:00",
+      "classifications": {
+        "advisory": 1
+      }
+    },
+    {
+      "service": "Windows 365",
+      "short_name": "Windows 365",
+      "icon": "⚙️",
+      "total_incidents": 1,
+      "active_incidents": 0,
+      "avg_duration_minutes": 1909,
+      "last_incident": "2026-12-11T00:00:00+00:00",
+      "classifications": {
+        "advisory": 1
+      }
+    },
+    {
       "service": "Power Apps",
       "short_name": "Power Apps",
       "icon": "⚡",
@@ -232,8 +244,8 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 16,
-      "services_affected": 10
+      "incident_count": 17,
+      "services_affected": 12
     },
     {
       "month": "2026-11",
@@ -242,7 +254,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 45,
+      "incident_count": 44,
       "services_affected": 12
     },
     {
