@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:58:12.530809+00:00",
+  "generated_at": "2026-12-13T15:53:45.508500+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -32,13 +32,13 @@
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
       "icon": "📦",
-      "total_incidents": 14,
-      "active_incidents": 2,
-      "avg_duration_minutes": 5977,
+      "total_incidents": 13,
+      "active_incidents": 1,
+      "avg_duration_minutes": 6073,
       "last_incident": "2026-12-12T07:01:29+00:00",
       "classifications": {
         "advisory": 10,
-        "incident": 4
+        "incident": 3
       }
     },
     {
@@ -143,6 +143,18 @@
       }
     },
     {
+      "service": "Windows 365",
+      "short_name": "Windows 365",
+      "icon": "⚙️",
+      "total_incidents": 2,
+      "active_incidents": 1,
+      "avg_duration_minutes": 1909,
+      "last_incident": "2026-12-13T05:27:50.420000+00:00",
+      "classifications": {
+        "advisory": 2
+      }
+    },
+    {
       "service": "Microsoft Purview",
       "short_name": "Purview",
       "icon": "🔍",
@@ -205,18 +217,6 @@
       }
     },
     {
-      "service": "Windows 365",
-      "short_name": "Windows 365",
-      "icon": "⚙️",
-      "total_incidents": 1,
-      "active_incidents": 0,
-      "avg_duration_minutes": 1909,
-      "last_incident": "2026-12-11T00:00:00+00:00",
-      "classifications": {
-        "advisory": 1
-      }
-    },
-    {
       "service": "Power Apps",
       "short_name": "Power Apps",
       "icon": "⚡",
@@ -244,7 +244,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 17,
+      "incident_count": 18,
       "services_affected": 12
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 44,
+      "incident_count": 43,
       "services_affected": 12
     },
     {

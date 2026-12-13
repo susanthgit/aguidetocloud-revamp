@@ -5,8 +5,17 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:58:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:53:46 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Windows 365] Some users may encounter unexpected disconnections from their Windows 365 Cloud PCs</title>
+      <link>https://www.aguidetocloud.com/service-health/#WP1590141</link>
+      <description>[Windows 365] Users may encounter unexpected disconnections from their Windows 365 Cloud PCs.</description>
+      <category>Windows 365</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">WP1590141</guid>
+      <pubDate>Sun, 13 Dec 2026 05:27:50 +0000</pubDate>
+    </item>
     <item>
       <title>[Planner] Users may experience issues accessing or using Microsoft Planner across multiple Microsoft 365 services</title>
       <link>https://www.aguidetocloud.com/service-health/#PL1589395</link>
@@ -26,11 +35,11 @@
       <pubDate>Sat, 12 Dec 2026 09:45:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft 365 suite] Users may experience issues with some Microsoft 365 Education features within Teams and OneNote</title>
+      <title>[Microsoft 365 suite] Users may have experienced issues with some Microsoft 365 Education features within Teams and OneNote</title>
       <link>https://www.aguidetocloud.com/service-health/#MO1589093</link>
-      <description>[Microsoft 365 suite] Users may experience issues with some Microsoft 365 Education features within Teams and OneNote.</description>
+      <description>[Microsoft 365 suite] Users may experienced issues with some Microsoft 365 Education features within Teams and OneNote.</description>
       <category>Microsoft 365 suite</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">MO1589093</guid>
       <pubDate>Sat, 12 Dec 2026 07:01:29 +0000</pubDate>
     </item>
@@ -447,15 +456,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">EX1542065</guid>
       <pubDate>Wed, 04 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 for the web] Some users may be unable to access Microsoft Word, PowerPoint, or Excel for the web</title>
-      <link>https://www.aguidetocloud.com/service-health/#OO1537414</link>
-      <description>[Microsoft 365 for the web] Users may have been unable to access Microsoft Word, PowerPoint, or Excel for the web.</description>
-      <category>Microsoft 365 for the web</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">OO1537414</guid>
-      <pubDate>Tue, 03 Nov 2026 21:24:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
