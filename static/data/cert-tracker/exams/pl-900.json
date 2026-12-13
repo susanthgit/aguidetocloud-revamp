@@ -10,8 +10,8 @@
   ],
   "category": "Power Platform",
   "status": "active",
-  "updated_at": "2026-11-30 22:40:00+00:00",
-  "skills_date": "July 24, 2026",
+  "updated_at": "2026-12-08 19:32:00+00:00",
+  "skills_date": "December 18, 2026",
   "skills_at_a_glance": [
     {
       "area": "Describe the business value of Microsoft Power Platform",
@@ -42,7 +42,7 @@
         "Describe the value of Microsoft Dataverse to organize business data",
         "Describe the value of connectors to integrate services and data for apps and flows",
         "Describe the value of Microsoft Power Pages to build websites",
-        "Describe the value of generative AI features in Microsoft Power Platform",
+        "Describe the value of Copilot and generative AI features in Microsoft Power Platform",
         "Describe the value of Copilot Studio to create agents"
       ]
     },
@@ -59,20 +59,20 @@
         "Describe the Microsoft Power Platform security model",
         "Describe how Microsoft Power Platform supports data privacy and accessibility guidelines",
         "Describe the monitoring and analytics capabilities of the Microsoft Power Platform",
-        "Describe application lifecycle management (ALM) with Microsoft Power Platform pipelines"
+        "Describe application lifecycle management (ALM) with pipelines in Microsoft Power Platform"
       ]
     },
     "Demonstrate the capabilities of Power Apps (20–25%)": {
       "Describe Power Apps capabilities and use cases": [
         "Describe use cases for and capabilities of canvas apps",
         "Describe use cases for and capabilities of model-driven apps",
-        "Describe use cases for and capabilities of Plan designer",
+        "Describe use cases for and capabilities of plan agents",
         "Describe use cases for and capabilities of code apps"
       ],
       "Describe how to build basic apps by using Power Apps": [
         "Describe how to use AI to create a canvas app",
         "Describe how to use AI to create a model-driven app",
-        "Describe creating AI-powered apps by using the vibe experience"
+        "Describe creating AI-powered apps by using the new vibe experience"
       ]
     },
     "Demonstrate the capabilities of Power Automate (20–25%)": {
@@ -89,15 +89,13 @@
     "Describe features and capabilities of agents in Microsoft Copilot Studio (20–25%)": {
       "Describe how to build agents in Copilot Studio": [
         "Describe use cases for agents",
-        "Describe how to build agent conversation paths by using topics",
         "Describe how to use knowledge sources in agents",
-        "Describe how tools, including MCP servers and agent flows, are used in agents",
+        "Describe how tools, including MCP servers, are used in agents",
         "Describe how to publish agents by using channels"
       ],
       "Describe how to manage agents in Copilot Studio": [
-        "Describe use cases and capabilities for Microsoft Agent 365",
         "Describe how to monitor Copilot Studio agent usage and adoption",
-        "Describe agent evaluations"
+        "Describe agent evaluation"
       ]
     }
   },
