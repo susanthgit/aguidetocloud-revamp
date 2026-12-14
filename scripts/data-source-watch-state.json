@@ -1,8 +1,8 @@
 {
   "am-anthropic": {
-    "hash": "a2127533e9da2476",
+    "hash": "6f7fb0148ce0b911",
     "keywords": {
-      "claude": 856,
+      "claude": 900,
       "haiku": 20,
       "input": 54,
       "opus": 33,
@@ -10,12 +10,12 @@
       "per million tokens": 2,
       "sonnet": 24
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "ai-mapper",
     "url": "https://www.anthropic.com/pricing"
   },
   "am-azure-foundry": {
-    "hash": "b69c718f3f2e3b1f",
+    "hash": "bb97697d982044c7",
     "keywords": {
       "deployment": 6,
       "model": 27,
@@ -23,12 +23,12 @@
       "standard": 0,
       "token": 0
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "ai-mapper",
     "url": "https://azure.microsoft.com/pricing/details/ai-foundry/"
   },
   "am-azure-openai": {
-    "hash": "6b577c8a16b8df2d",
+    "hash": "c75119c9b395fe3c",
     "keywords": {
       "fine-tuning": 4,
       "gpt-4": 96,
@@ -39,27 +39,27 @@
       "output": 286,
       "per 1m tokens": 2
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "ai-mapper",
     "url": "https://azure.microsoft.com/pricing/details/cognitive-services/openai-service/"
   },
   "am-google-ai": {
-    "hash": "bc8560a06269e27f",
+    "hash": "6ae6a23de924917b",
     "keywords": {
-      "context": 63,
-      "flash": 116,
-      "gemini": 362,
-      "input": 117,
-      "output": 121,
-      "per 1m": 95,
-      "pro": 334
+      "context": 64,
+      "flash": 105,
+      "gemini": 378,
+      "input": 124,
+      "output": 132,
+      "per 1m": 98,
+      "pro": 345
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "ai-mapper",
     "url": "https://ai.google.dev/pricing"
   },
   "cc-aws-certs": {
-    "hash": "3392a9f6f2663fec",
+    "hash": "23ec50c5497ab053",
     "keywords": {
       "associate": 77,
       "cloud practitioner": 8,
@@ -68,12 +68,12 @@
       "solutions architect": 11,
       "specialty": 28
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "cert-compass",
     "url": "https://aws.amazon.com/certification/"
   },
   "cc-gcp-certs": {
-    "hash": "0a54efbbd3893435",
+    "hash": "5b1507a47b1ddc56",
     "keywords": {
       "architect": 41,
       "associate": 5,
@@ -81,27 +81,27 @@
       "cloud engineer": 3,
       "professional": 16
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "cert-compass",
     "url": "https://cloud.google.com/learn/certification"
   },
   "fm-cowork-whatsnew": {
-    "hash": "2bd8aed641c892fd",
+    "hash": "01f982fbea2cbf84",
     "keywords": {
       "browser": 15,
       "claude": 9,
       "credits": 0,
       "general availability": 3,
       "image": 12,
-      "model": 61,
-      "plugin": 43
+      "model": 63,
+      "plugin": 45
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "frontier-map",
     "url": "https://learn.microsoft.com/microsoft-365/copilot/cowork/whats-new"
   },
   "fm-frontier-features": {
-    "hash": "9fd7b371e7d24f8b",
+    "hash": "64027e60e3ca1b58",
     "keywords": {
       "agentic": 0,
       "cowork": 18,
@@ -111,12 +111,12 @@
       "researcher": 0,
       "scout": 0
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "frontier-map",
     "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
   },
   "fm-frontier-support": {
-    "hash": "1e4337c247ba2f88",
+    "hash": "524083f7a1c412d6",
     "keywords": {
       "agent": 35,
       "experimental": 2,
@@ -124,15 +124,15 @@
       "general availability": 0,
       "preview": 3
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "frontier-map",
     "url": "https://support.microsoft.com/en-us/Microsoft-365-Copilot/what-is-frontier"
   },
   "mm-model-choice": {
-    "hash": "fe3a281d41cd8894",
+    "hash": "c46d45adee03fe2d",
     "keywords": {
       "anthropic": 15,
-      "claude": 15,
+      "claude": 10,
       "gpt": 0,
       "multi-model": 1,
       "opus": 3,
@@ -140,12 +140,12 @@
       "reasoning": 4,
       "sonnet": 2
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "model-map",
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/24/expanding-model-choice-in-microsoft-365-copilot/"
   },
   "mm-overview": {
-    "hash": "7594b7fdf822d6d3",
+    "hash": "1d743551799720e3",
     "keywords": {
       "claude": 2,
       "gpt": 0,
@@ -154,25 +154,25 @@
       "reasoning": 2,
       "researcher": 0
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "model-map",
     "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-overview"
   },
   "mm-privacy": {
-    "hash": "355e037a04dee35e",
+    "hash": "64973c689bf3e999",
     "keywords": {
-      "anthropic": 6,
+      "anthropic": 4,
       "data processing": 0,
-      "model": 30,
+      "model": 28,
       "openai": 8,
       "sub-processor": 0
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "model-map",
     "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-privacy"
   },
   "mm-studio-models": {
-    "hash": "bd8a904edc92db66",
+    "hash": "c2d107998b19884f",
     "keywords": {
       "anthropic": 2,
       "claude": 5,
@@ -181,7 +181,7 @@
       "gpt-5": 18,
       "model": 171
     },
-    "last_checked": "2026-12-07T12:48:36.010412+00:00",
+    "last_checked": "2026-12-14T18:40:41.735463+00:00",
     "tool": "model-map",
     "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"
   }
