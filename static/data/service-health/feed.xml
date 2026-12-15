@@ -5,41 +5,124 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:21:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:59:11 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[Microsoft 365 suite] Users may be asked to sign-in every time Microsoft Office apps are restarted</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1591178</link>
-      <description>[Microsoft 365 suite] Users are asked to sign-in every time Microsoft Office apps are restarted.</description>
+      <title>[Microsoft 365 suite] Admins may be unable to export multiple usage reports from the Microsoft 365 admin center</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1592114</link>
+      <description>[Microsoft 365 suite] Admins may be unable to export multiple usage reports from the Microsoft 365 admin center. </description>
       <category>Microsoft 365 suite</category>
       <category>serviceDegradation</category>
+      <guid isPermaLink="false">MO1592114</guid>
+      <pubDate>Mon, 14 Dec 2026 18:01:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Azure] Azure incident affecting North Europe, West Europe</title>
+      <link>https://www.aguidetocloud.com/service-health/#AZ-20261201-1</link>
+      <description>[Azure] Between 10:55 and 16:00 UTC on 14 December 2026, a subset of customers using Azure DNS, including Azure Private DNS zones, experienced intermittent DNS resolution failures and timeouts, primarily in the West Europe region. Some DNS queries timed out, while retried queries may have succeeded. Because multiple Azure services rely on DNS name resolution, customers may also have experienced connection failures, or increased latency when accessing dependent services.
+Impacted services included, but w</description>
+      <category>Azure</category>
+      <category>postIncidentReviewPublished</category>
+      <guid isPermaLink="false">AZ-20261201-1</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Exchange Online] Some users may incorrectly see PM.File items when searching in Outlook on the web </title>
+      <link>https://www.aguidetocloud.com/service-health/#EX1591961</link>
+      <description>[Exchange Online] Users may incorrectly see PM.File items when searching in Outlook on the web.</description>
+      <category>Exchange Online</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">EX1591961</guid>
+      <pubDate>Mon, 14 Dec 2026 15:13:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 suite] Some users may be unable to access multiple Microsoft 365 services </title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1591835</link>
+      <description>[Microsoft 365 suite] Users may have been unable to access multiple Microsoft 365 services.</description>
+      <category>Microsoft 365 suite</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">MO1591835</guid>
+      <pubDate>Mon, 14 Dec 2026 11:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Intune] Some users experienced delays receiving policies on their Microsoft Intune devices</title>
+      <link>https://www.aguidetocloud.com/service-health/#IT1591859</link>
+      <description>[Microsoft Intune] Users may have experienced delays receiving policies on their Microsoft Intune devices.</description>
+      <category>Microsoft Intune</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">IT1591859</guid>
+      <pubDate>Mon, 14 Dec 2026 10:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Teams] Some users may be intermittently unable to use the Teams Export APIs</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1591302</link>
+      <description>[Microsoft Teams] Users may be intermittently unable to use the Teams Export APIs.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">TM1591302</guid>
+      <pubDate>Mon, 14 Dec 2026 08:38:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Teams] All users are unable to start or use PowerPoint Live during Microsoft Teams meetings</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1591266</link>
+      <description>[Microsoft Teams] Users are unable to start or use PowerPoint Live during Microsoft Teams meetings.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">TM1591266</guid>
+      <pubDate>Mon, 14 Dec 2026 07:54:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 Copilot Chat] Users may be unable to generate images using Copilot Chat</title>
+      <link>https://www.aguidetocloud.com/service-health/#CW1591177</link>
+      <description>[Microsoft 365 Copilot Chat] Users may be unable to generate images using Copilot Chat and receive an error.</description>
+      <category>Microsoft 365 Copilot Chat</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">CW1591177</guid>
+      <pubDate>Mon, 14 Dec 2026 06:04:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1591178</link>
+      <description>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted.</description>
+      <category>Microsoft 365 suite</category>
+      <category>falsePositive</category>
       <guid isPermaLink="false">MO1591178</guid>
       <pubDate>Mon, 14 Dec 2026 05:46:11 +0000</pubDate>
     </item>
     <item>
+      <title>[Azure] Azure incident — December 1, 2026</title>
+      <link>https://www.aguidetocloud.com/service-health/#AZ-20261201-2</link>
+      <description>[Azure] Between approximately 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure regions experienced failures that resulted in some storage resources becoming unavailable. Affected customers experienced failed storage operations, increased latency, and intermittent availability. Other Azure services that depend on the impacted storage infrastructure, including virtual machines and database services, also experienced disruption.
+The </description>
+      <category>Azure</category>
+      <category>postIncidentReviewPublished</category>
+      <guid isPermaLink="false">AZ-20261201-2</guid>
+      <pubDate>Mon, 14 Dec 2026 04:30:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Microsoft 365 suite] Users may see failures or delays while using features in multiple Microsoft 365 services</title>
       <link>https://www.aguidetocloud.com/service-health/#MO1590653</link>
-      <description>[Microsoft 365 suite] Users may see failures or delays while using features in multiple Microsoft 365 services.</description>
+      <description>[Microsoft 365 suite] Users may have seen failures or delays while using features in multiple Microsoft 365 services.</description>
       <category>Microsoft 365 suite</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">MO1590653</guid>
       <pubDate>Sun, 13 Dec 2026 18:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[Exchange Online] Some users may experience incomplete or delayed syncs when using Outlook mobile sync</title>
       <link>https://www.aguidetocloud.com/service-health/#EX1590603</link>
-      <description>[Exchange Online] Users may experience incomplete or delayed syncs when using Outlook mobile sync.</description>
+      <description>[Exchange Online] Users may have experienced incomplete or delayed syncs when using Outlook mobile sync.</description>
       <category>Exchange Online</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">EX1590603</guid>
       <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Windows 365] Some users may encounter unexpected disconnections from their Windows 365 Cloud PCs</title>
       <link>https://www.aguidetocloud.com/service-health/#WP1590141</link>
-      <description>[Windows 365] Users may encounter unexpected disconnections from their Windows 365 Cloud PCs.</description>
+      <description>[Windows 365] Users may have encountered unexpected disconnections from their Cloud PCs.</description>
       <category>Windows 365</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">WP1590141</guid>
       <pubDate>Sun, 13 Dec 2026 05:27:50 +0000</pubDate>
     </item>
@@ -71,22 +154,31 @@
       <pubDate>Sat, 12 Dec 2026 07:01:29 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Some users prompting Microsoft 365 Copilot Cowork to create a Microsoft PowerPoint file may be given a non-editable file</title>
+      <title>[Microsoft Copilot (Microsoft 365)] Some users prompting Microsoft 365 Copilot Cowork to create Microsoft PowerPoint files may receive blank files</title>
       <link>https://www.aguidetocloud.com/service-health/#CP1590539</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users prompting Copilot Cowork to create a Microsoft PowerPoint file may be given a blank non-editable file.</description>
+      <description>[Microsoft Copilot (Microsoft 365)] Users prompting Copilot Cowork to create PowerPoint files may receive blank files.</description>
       <category>Microsoft Copilot (Microsoft 365)</category>
       <category>serviceDegradation</category>
       <guid isPermaLink="false">CP1590539</guid>
       <pubDate>Sat, 12 Dec 2026 04:46:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Teams] Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1587951</link>
-      <description>[Microsoft Teams] Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.</description>
-      <category>Microsoft Teams</category>
+      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to generate images using Microsoft 365 Copilot or Copilot agents in Office 365 and PowerPoint</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1592609</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users may be unable to generate images using Microsoft 365 Copilot or Copilot agents in Office 365 and PowerPoint.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
       <category>serviceDegradation</category>
-      <guid isPermaLink="false">TM1587951</guid>
-      <pubDate>Fri, 11 Dec 2026 11:05:49 +0000</pubDate>
+      <guid isPermaLink="false">CP1592609</guid>
+      <pubDate>Sat, 12 Dec 2026 01:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1588495</link>
+      <description>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted.</description>
+      <category>Microsoft 365 suite</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">MO1588495</guid>
+      <pubDate>Fri, 11 Dec 2026 19:04:10 +0000</pubDate>
     </item>
     <item>
       <title>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs</title>
@@ -132,6 +224,15 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">CP1586968</guid>
       <pubDate>Thu, 10 Dec 2026 14:11:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Teams] Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1587951</link>
+      <description>[Microsoft Teams] Users may have intermittently been unable to retrieve presence information through Microsoft Graph APIs.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">TM1587951</guid>
+      <pubDate>Thu, 10 Dec 2026 02:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[SharePoint Online] Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites</title>
@@ -357,105 +458,6 @@
       <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">TM1550488</guid>
       <pubDate>Thu, 12 Nov 2026 14:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 apps] Users may have been unable to utilize the Side Pane in Microsoft Word and received an error message</title>
-      <link>https://www.aguidetocloud.com/service-health/#OP1549991</link>
-      <description>[Microsoft 365 apps] Users may have been unable to utilize the Side Pane in Microsoft Word and received an error message.</description>
-      <category>Microsoft 365 apps</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">OP1549991</guid>
-      <pubDate>Thu, 12 Nov 2026 04:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Intune] Users may be unable to install applications on Windows devices through Microsoft Intune</title>
-      <link>https://www.aguidetocloud.com/service-health/#IT1549677</link>
-      <description>[Microsoft Intune] Users may have been unable to install applications on Windows devices through Microsoft Intune.</description>
-      <category>Microsoft Intune</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">IT1549677</guid>
-      <pubDate>Thu, 12 Nov 2026 01:27:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 Copilot Chat] Some users may intermittently receive no response when submitting queries in Microsoft 365 Copilot Chat</title>
-      <link>https://www.aguidetocloud.com/service-health/#CW1548957</link>
-      <description>[Microsoft 365 Copilot Chat] Users may have intermittently received no response when submitting queries in Copilot Chat.</description>
-      <category>Microsoft 365 Copilot Chat</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">CW1548957</guid>
-      <pubDate>Wed, 11 Nov 2026 14:39:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Intune] Users may experience delays installing Volume Purchase Program (VPP) apps in Microsoft Intune for iOS and Mac</title>
-      <link>https://www.aguidetocloud.com/service-health/#IT1549289</link>
-      <description>[Microsoft Intune] Users may have experienced delays installing VPP apps in Microsoft Intune for iOS and Mac.</description>
-      <category>Microsoft Intune</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">IT1549289</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams] Users may not see Public Switched Telephone Network (PSTN) contact names shown on inbound Microsoft Teams call banners</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1567135</link>
-      <description>[Microsoft Teams] Users may not have seen some contact names shown on inbound Microsoft Teams call banners.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">TM1567135</guid>
-      <pubDate>Tue, 10 Nov 2026 20:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Intune] Some users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune</title>
-      <link>https://www.aguidetocloud.com/service-health/#IT1549049</link>
-      <description>[Microsoft Intune] Users may have seen delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune.</description>
-      <category>Microsoft Intune</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">IT1549049</guid>
-      <pubDate>Tue, 10 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Admins may not be receiving new Microsoft Copilot low latency adoption reports from the Microsoft 365 admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1547527</link>
-      <description>[Microsoft 365 suite] Admins may not have received new Microsoft Copilot low latency adoption reports from the Microsoft 365 admin center.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1547527</guid>
-      <pubDate>Tue, 10 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams] Some users may have experienced delays or failures receiving chat messages in Microsoft Teams desktop client </title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1560260</link>
-      <description>[Microsoft Teams] Users may have experienced delays or failures receiving chat messages in Microsoft Teams desktop client. </description>
-      <category>Microsoft Teams</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">TM1560260</guid>
-      <pubDate>Tue, 10 Nov 2026 13:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 for the web] Some users may be unable to upload audio files using the Transcribe feature in Word for the web using some browsers</title>
-      <link>https://www.aguidetocloud.com/service-health/#OO1547737</link>
-      <description>[Microsoft 365 for the web] Users may have been unable to upload audio files using the Transcribe feature in Word for the web using some browsers.</description>
-      <category>Microsoft 365 for the web</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">OO1547737</guid>
-      <pubDate>Tue, 10 Nov 2026 09:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Exchange Online] Some users may be unable to send calendar invitations in Exchange Online </title>
-      <link>https://www.aguidetocloud.com/service-health/#EX1569272</link>
-      <description>[Exchange Online] Users may have been unable to send calendar invitations in Exchange Online.</description>
-      <category>Exchange Online</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">EX1569272</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Exchange Online] Some users may be intermittently unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses</title>
-      <link>https://www.aguidetocloud.com/service-health/#EX1545193</link>
-      <description>[Exchange Online] Users may have been unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses.</description>
-      <category>Exchange Online</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">EX1545193</guid>
-      <pubDate>Fri, 06 Nov 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

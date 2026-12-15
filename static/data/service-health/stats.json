@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-14T06:21:50.140198+00:00",
-  "total_incidents_tracked": 102,
+  "generated_at": "2026-12-15T04:59:10.678338+00:00",
+  "total_incidents_tracked": 104,
   "services": [
     {
-      "service": "Microsoft Copilot (Microsoft 365)",
-      "short_name": "Copilot",
-      "icon": "🤖",
-      "total_incidents": 17,
-      "active_incidents": 1,
-      "avg_duration_minutes": 6648,
-      "last_incident": "2026-12-12T04:46:00+00:00",
+      "service": "Microsoft 365 suite",
+      "short_name": "M365 Suite",
+      "icon": "📦",
+      "total_incidents": 18,
+      "active_incidents": 3,
+      "avg_duration_minutes": 4947,
+      "last_incident": "2026-12-14T18:01:12.230000+00:00",
       "classifications": {
-        "advisory": 10,
-        "incident": 7
+        "advisory": 13,
+        "incident": 5
       }
     },
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 16,
-      "active_incidents": 2,
-      "avg_duration_minutes": 9040,
-      "last_incident": "2026-12-11T11:05:49+00:00",
+      "total_incidents": 17,
+      "active_incidents": 3,
+      "avg_duration_minutes": 9158,
+      "last_incident": "2026-12-14T08:38:38.853000+00:00",
       "classifications": {
-        "advisory": 10,
-        "incident": 6
+        "advisory": 12,
+        "incident": 5
       }
     },
     {
-      "service": "Microsoft 365 suite",
-      "short_name": "M365 Suite",
-      "icon": "📦",
-      "total_incidents": 15,
-      "active_incidents": 3,
-      "avg_duration_minutes": 6073,
-      "last_incident": "2026-12-14T05:46:11.930000+00:00",
+      "service": "Microsoft Copilot (Microsoft 365)",
+      "short_name": "Copilot",
+      "icon": "🤖",
+      "total_incidents": 16,
+      "active_incidents": 2,
+      "avg_duration_minutes": 5859,
+      "last_incident": "2026-12-12T04:46:00+00:00",
       "classifications": {
-        "advisory": 12,
-        "incident": 3
+        "advisory": 11,
+        "incident": 5
       }
     },
     {
       "service": "Exchange Online",
       "short_name": "Exchange",
       "icon": "📧",
-      "total_incidents": 12,
+      "total_incidents": 13,
       "active_incidents": 1,
-      "avg_duration_minutes": 5871,
-      "last_incident": "2026-12-13T17:00:00+00:00",
+      "avg_duration_minutes": 5537,
+      "last_incident": "2026-12-14T15:13:19.613000+00:00",
       "classifications": {
-        "advisory": 6,
+        "advisory": 7,
         "incident": 6
       }
     },
@@ -58,37 +58,25 @@
       "service": "Microsoft Intune",
       "short_name": "Intune",
       "icon": "📱",
-      "total_incidents": 6,
+      "total_incidents": 7,
       "active_incidents": 0,
-      "avg_duration_minutes": 10044,
-      "last_incident": "2026-12-10T16:35:00+00:00",
+      "avg_duration_minutes": 8638,
+      "last_incident": "2026-12-14T10:47:00+00:00",
       "classifications": {
-        "advisory": 6
+        "advisory": 7
       }
     },
     {
       "service": "Microsoft 365 Copilot Chat",
       "short_name": "Copilot Chat",
       "icon": "💭",
-      "total_incidents": 6,
-      "active_incidents": 0,
-      "avg_duration_minutes": 5353,
-      "last_incident": "2026-12-03T19:11:00+00:00",
-      "classifications": {
-        "advisory": 3,
-        "incident": 3
-      }
-    },
-    {
-      "service": "Microsoft Defender XDR",
-      "short_name": "Defender",
-      "icon": "🛡️",
       "total_incidents": 5,
-      "active_incidents": 0,
-      "avg_duration_minutes": 4756,
-      "last_incident": "2026-12-10T21:49:04.070000+00:00",
+      "active_incidents": 1,
+      "avg_duration_minutes": 357,
+      "last_incident": "2026-12-14T06:04:18+00:00",
       "classifications": {
-        "advisory": 5
+        "incident": 2,
+        "advisory": 3
       }
     },
     {
@@ -100,21 +88,32 @@
       "avg_duration_minutes": 7286,
       "last_incident": "2026-12-09T13:20:20.683000+00:00",
       "classifications": {
-        "advisory": 3,
-        "incident": 1
+        "incident": 2,
+        "advisory": 2
       }
     },
     {
-      "service": "Microsoft 365 apps",
-      "short_name": "M365 Apps",
-      "icon": "💼",
-      "total_incidents": 3,
+      "service": "Azure",
+      "short_name": "Azure",
+      "icon": "☁️",
+      "total_incidents": 4,
       "active_incidents": 0,
-      "avg_duration_minutes": 283,
-      "last_incident": "2026-12-12T09:45:00+00:00",
+      "avg_duration_minutes": 94,
+      "last_incident": "2026-12-14T16:00:00+00:00",
       "classifications": {
-        "incident": 2,
-        "advisory": 1
+        "incident": 4
+      }
+    },
+    {
+      "service": "Microsoft Defender XDR",
+      "short_name": "Defender",
+      "icon": "🛡️",
+      "total_incidents": 4,
+      "active_incidents": 0,
+      "avg_duration_minutes": 2548,
+      "last_incident": "2026-12-10T21:49:04.070000+00:00",
+      "classifications": {
+        "advisory": 4
       }
     },
     {
@@ -135,23 +134,24 @@
       "short_name": "Windows 365",
       "icon": "⚙️",
       "total_incidents": 2,
-      "active_incidents": 1,
-      "avg_duration_minutes": 1909,
+      "active_incidents": 0,
+      "avg_duration_minutes": 2071,
       "last_incident": "2026-12-13T05:27:50.420000+00:00",
       "classifications": {
         "advisory": 2
       }
     },
     {
-      "service": "Microsoft Purview",
-      "short_name": "Purview",
-      "icon": "🔍",
+      "service": "Microsoft 365 apps",
+      "short_name": "M365 Apps",
+      "icon": "💼",
       "total_incidents": 2,
-      "active_incidents": 2,
-      "avg_duration_minutes": 0,
-      "last_incident": "2026-12-04T09:00:00+00:00",
+      "active_incidents": 0,
+      "avg_duration_minutes": 340,
+      "last_incident": "2026-12-12T09:45:00+00:00",
       "classifications": {
-        "advisory": 2
+        "incident": 1,
+        "advisory": 1
       }
     },
     {
@@ -181,27 +181,15 @@
       }
     },
     {
-      "service": "Power BI",
-      "short_name": "Power BI",
-      "icon": "📊",
-      "total_incidents": 2,
-      "active_incidents": 0,
-      "avg_duration_minutes": 933,
-      "last_incident": "2026-10-27T17:20:00+00:00",
+      "service": "Microsoft Purview",
+      "short_name": "Purview",
+      "icon": "🔍",
+      "total_incidents": 1,
+      "active_incidents": 1,
+      "avg_duration_minutes": 0,
+      "last_incident": "2026-12-04T09:00:00+00:00",
       "classifications": {
-        "advisory": 2
-      }
-    },
-    {
-      "service": "Azure",
-      "short_name": "Azure",
-      "icon": "☁️",
-      "total_incidents": 2,
-      "active_incidents": 0,
-      "avg_duration_minutes": 188,
-      "last_incident": "2026-09-30T20:30:00+00:00",
-      "classifications": {
-        "incident": 2
+        "advisory": 1
       }
     },
     {
@@ -239,13 +227,25 @@
       "classifications": {
         "incident": 1
       }
+    },
+    {
+      "service": "Power BI",
+      "short_name": "Power BI",
+      "icon": "📊",
+      "total_incidents": 1,
+      "active_incidents": 0,
+      "avg_duration_minutes": 1742,
+      "last_incident": "2026-10-27T17:20:00+00:00",
+      "classifications": {
+        "advisory": 1
+      }
     }
   ],
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 22,
-      "services_affected": 12
+      "incident_count": 33,
+      "services_affected": 13
     },
     {
       "month": "2026-11",
@@ -254,8 +254,8 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 39,
-      "services_affected": 12
+      "incident_count": 30,
+      "services_affected": 10
     },
     {
       "month": "2026-09",
