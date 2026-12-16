@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:13:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:26:59 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Microsoft 365 suite] Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps</title>
@@ -19,9 +19,9 @@
     <item>
       <title>[Microsoft Teams] Some users may be unable to use Jabra PanaCast 50 cameras during Microsoft Teams meetings</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1593875</link>
-      <description>[Microsoft Teams] Users may be unable to use Jabra PanaCast 50 cameras during Microsoft Teams meetings.</description>
+      <description>[Microsoft Teams] Users may have been unable to use Jabra PanaCast 50 cameras during Microsoft Teams meetings.</description>
       <category>Microsoft Teams</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">TM1593875</guid>
       <pubDate>Tue, 15 Dec 2026 11:23:52 +0000</pubDate>
     </item>
@@ -147,9 +147,9 @@ The </description>
     <item>
       <title>[Microsoft Copilot (Microsoft 365)] Some users prompting Microsoft 365 Copilot Cowork to create Microsoft PowerPoint files may receive blank files</title>
       <link>https://www.aguidetocloud.com/service-health/#CP1590539</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users prompting Copilot Cowork to create PowerPoint files may receive blank files.</description>
+      <description>[Microsoft Copilot (Microsoft 365)] Users prompting Copilot Cowork to create PowerPoint files may have received blank files.</description>
       <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">CP1590539</guid>
       <pubDate>Sat, 12 Dec 2026 04:46:00 +0000</pubDate>
     </item>
