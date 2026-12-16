@@ -5,8 +5,26 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:59:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:13:22 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft 365 suite] Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1594722</link>
+      <description>[Microsoft 365 suite] Admins may be unable to change devices from one update channel to another for Microsoft 365 Apps.</description>
+      <category>Microsoft 365 suite</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">MO1594722</guid>
+      <pubDate>Tue, 15 Dec 2026 19:43:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Teams] Some users may be unable to use Jabra PanaCast 50 cameras during Microsoft Teams meetings</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1593875</link>
+      <description>[Microsoft Teams] Users may be unable to use Jabra PanaCast 50 cameras during Microsoft Teams meetings.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">TM1593875</guid>
+      <pubDate>Tue, 15 Dec 2026 11:23:52 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft 365 suite] Admins may be unable to export multiple usage reports from the Microsoft 365 admin center</title>
       <link>https://www.aguidetocloud.com/service-health/#MO1592114</link>
@@ -54,24 +72,6 @@ Impacted services included, but w</description>
       <pubDate>Mon, 14 Dec 2026 10:47:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Teams] Some users may be intermittently unable to use the Teams Export APIs</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1591302</link>
-      <description>[Microsoft Teams] Users may be intermittently unable to use the Teams Export APIs.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">TM1591302</guid>
-      <pubDate>Mon, 14 Dec 2026 08:38:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams] All users are unable to start or use PowerPoint Live during Microsoft Teams meetings</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1591266</link>
-      <description>[Microsoft Teams] Users are unable to start or use PowerPoint Live during Microsoft Teams meetings.</description>
-      <category>Microsoft Teams</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">TM1591266</guid>
-      <pubDate>Mon, 14 Dec 2026 07:54:06 +0000</pubDate>
-    </item>
-    <item>
       <title>[Microsoft 365 Copilot Chat] Users may be unable to generate images using Copilot Chat</title>
       <link>https://www.aguidetocloud.com/service-health/#CW1591177</link>
       <description>[Microsoft 365 Copilot Chat] Users may be unable to generate images using Copilot Chat and receive an error.</description>
@@ -79,15 +79,6 @@ Impacted services included, but w</description>
       <category>serviceDegradation</category>
       <guid isPermaLink="false">CW1591177</guid>
       <pubDate>Mon, 14 Dec 2026 06:04:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1591178</link>
-      <description>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted.</description>
-      <category>Microsoft 365 suite</category>
-      <category>falsePositive</category>
-      <guid isPermaLink="false">MO1591178</guid>
-      <pubDate>Mon, 14 Dec 2026 05:46:11 +0000</pubDate>
     </item>
     <item>
       <title>[Azure] Azure incident — December 1, 2026</title>
@@ -118,6 +109,15 @@ The </description>
       <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Microsoft Teams] Some users may be intermittently unable to use the Teams Export APIs</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1591302</link>
+      <description>[Microsoft Teams] Users may have been intermittently unable to use the Teams Export APIs.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">TM1591302</guid>
+      <pubDate>Sun, 13 Dec 2026 08:30:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Windows 365] Some users may encounter unexpected disconnections from their Windows 365 Cloud PCs</title>
       <link>https://www.aguidetocloud.com/service-health/#WP1590141</link>
       <description>[Windows 365] Users may have encountered unexpected disconnections from their Cloud PCs.</description>
@@ -131,27 +131,18 @@ The </description>
       <link>https://www.aguidetocloud.com/service-health/#PL1589395</link>
       <description>[Planner] Users may have been unable to access or use some Microsoft Planner features across Microsoft 365 services.</description>
       <category>Planner</category>
-      <category>serviceRestored</category>
+      <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">PL1589395</guid>
-      <pubDate>Sat, 12 Dec 2026 12:47:29 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 apps] Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error</title>
       <link>https://www.aguidetocloud.com/service-health/#OP1589375</link>
       <description>[Microsoft 365 apps] Users repeatedly received Microsoft 365 sign-in prompts but couldn't view the sign-in page because of script errors.</description>
       <category>Microsoft 365 apps</category>
-      <category>serviceRestored</category>
+      <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">OP1589375</guid>
       <pubDate>Sat, 12 Dec 2026 09:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Users may have experienced issues with some Microsoft 365 Education features within Teams and OneNote</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1589093</link>
-      <description>[Microsoft 365 suite] Users may experienced issues with some Microsoft 365 Education features within Teams and OneNote.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1589093</guid>
-      <pubDate>Sat, 12 Dec 2026 07:01:29 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Copilot (Microsoft 365)] Some users prompting Microsoft 365 Copilot Cowork to create Microsoft PowerPoint files may receive blank files</title>
@@ -163,12 +154,30 @@ The </description>
       <pubDate>Sat, 12 Dec 2026 04:46:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Microsoft 365 suite] Users may have experienced issues with some Microsoft 365 Education features within Teams and OneNote</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1589093</link>
+      <description>[Microsoft 365 suite] Users may experienced issues with some Microsoft 365 Education features within Teams and OneNote.</description>
+      <category>Microsoft 365 suite</category>
+      <category>postIncidentReviewPublished</category>
+      <guid isPermaLink="false">MO1589093</guid>
+      <pubDate>Sat, 12 Dec 2026 03:50:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to generate images using Microsoft 365 Copilot or Copilot agents in Office 365 and PowerPoint</title>
       <link>https://www.aguidetocloud.com/service-health/#CP1592609</link>
       <description>[Microsoft Copilot (Microsoft 365)] Users may be unable to generate images using Microsoft 365 Copilot or Copilot agents in Office 365 and PowerPoint.</description>
       <category>Microsoft Copilot (Microsoft 365)</category>
       <category>serviceDegradation</category>
       <guid isPermaLink="false">CP1592609</guid>
+      <pubDate>Sat, 12 Dec 2026 01:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Teams] All users are unable to start or use PowerPoint Live during Microsoft Teams meetings</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1591266</link>
+      <description>[Microsoft Teams] Users were unable to start or use PowerPoint Live during Microsoft Teams meetings.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">TM1591266</guid>
       <pubDate>Sat, 12 Dec 2026 01:36:00 +0000</pubDate>
     </item>
     <item>
@@ -449,15 +458,6 @@ The </description>
       <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">MO1550821</guid>
       <pubDate>Thu, 12 Nov 2026 16:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Teams] Some users may be unable to access or use Microsoft Teams functionality</title>
-      <link>https://www.aguidetocloud.com/service-health/#TM1550488</link>
-      <description>[Microsoft Teams] Some users may have experienced issues when accessing or using Microsoft Teams functionality.</description>
-      <category>Microsoft Teams</category>
-      <category>postIncidentReviewPublished</category>
-      <guid isPermaLink="false">TM1550488</guid>
-      <pubDate>Thu, 12 Nov 2026 14:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
