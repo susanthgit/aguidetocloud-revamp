@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:26:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:09:52 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Microsoft 365 suite] Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps</title>
@@ -24,15 +24,6 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">TM1593875</guid>
       <pubDate>Tue, 15 Dec 2026 11:23:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Admins may be unable to export multiple usage reports from the Microsoft 365 admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1592114</link>
-      <description>[Microsoft 365 suite] Admins may be unable to export multiple usage reports from the Microsoft 365 admin center. </description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">MO1592114</guid>
-      <pubDate>Mon, 14 Dec 2026 18:01:12 +0000</pubDate>
     </item>
     <item>
       <title>[Azure] Azure incident affecting North Europe, West Europe</title>
@@ -58,7 +49,7 @@ Impacted services included, but w</description>
       <link>https://www.aguidetocloud.com/service-health/#MO1591835</link>
       <description>[Microsoft 365 suite] Users may have been unable to access multiple Microsoft 365 services.</description>
       <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
+      <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">MO1591835</guid>
       <pubDate>Mon, 14 Dec 2026 11:05:00 +0000</pubDate>
     </item>
@@ -70,15 +61,6 @@ Impacted services included, but w</description>
       <category>serviceRestored</category>
       <guid isPermaLink="false">IT1591859</guid>
       <pubDate>Mon, 14 Dec 2026 10:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 Copilot Chat] Users may be unable to generate images using Copilot Chat</title>
-      <link>https://www.aguidetocloud.com/service-health/#CW1591177</link>
-      <description>[Microsoft 365 Copilot Chat] Users may be unable to generate images using Copilot Chat and receive an error.</description>
-      <category>Microsoft 365 Copilot Chat</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">CW1591177</guid>
-      <pubDate>Mon, 14 Dec 2026 06:04:18 +0000</pubDate>
     </item>
     <item>
       <title>[Azure] Azure incident — December 1, 2026</title>
@@ -165,10 +147,19 @@ The </description>
     <item>
       <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to generate images using Microsoft 365 Copilot or Copilot agents in Office 365 and PowerPoint</title>
       <link>https://www.aguidetocloud.com/service-health/#CP1592609</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users may be unable to generate images using Microsoft 365 Copilot or Copilot agents in Office 365 and PowerPoint.</description>
+      <description>[Microsoft Copilot (Microsoft 365)] Users may have been unable to generate images using Copilot or Copilot agents in Office 365 and PowerPoint.</description>
       <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">CP1592609</guid>
+      <pubDate>Sat, 12 Dec 2026 01:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 Copilot Chat] Users may be unable to generate images using Copilot Chat</title>
+      <link>https://www.aguidetocloud.com/service-health/#CW1591177</link>
+      <description>[Microsoft 365 Copilot Chat] Users may have been unable to generate images using Copilot Chat and received an error.</description>
+      <category>Microsoft 365 Copilot Chat</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CW1591177</guid>
       <pubDate>Sat, 12 Dec 2026 01:36:00 +0000</pubDate>
     </item>
     <item>
@@ -350,6 +341,15 @@ The </description>
       <category>serviceRestored</category>
       <guid isPermaLink="false">CP1578697</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 suite] Admins may be unable to export multiple usage reports from the Microsoft 365 admin center</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1592114</link>
+      <description>[Microsoft 365 suite] Admins may have been unable to export multiple usage reports from the Microsoft 365 admin center. </description>
+      <category>Microsoft 365 suite</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">MO1592114</guid>
+      <pubDate>Tue, 24 Nov 2026 07:25:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 suite] Admins may notice delays with certain reports in the Microsoft 365 and Microsoft Teams admin centers</title>
