@@ -1,0 +1,339 @@
+{
+  "_README": "All current placements are classified; two reused assets retain the provenance limitations recorded below. The user approved Arial Bold as a Mac-only substitution for this December draft.",
+  "slug": "microsoft-365-copilot-december-2026-updates",
+  "images": {
+    "june-27-cowork-visual-creation-annotated.webp": {
+      "disposition": "annotated",
+      "spec": "Reused August issue image: a red box outlines the prompt. The source hash identifies the visually matching unannotated WebP; the original annotation manifest and exact input linkage have not been recovered.",
+      "source_sha256": "145ecbb89ad6c2474c5ed44277bb631bfeaaa7d8f4d1c5cbf27a285fc33356d2",
+      "output_sha256": "fe5d48dafc4b95981b399c26cf438f48e228348d08290301bb2903b29a9b04f3"
+    },
+    "official-cowork-browser-example.webp": {
+      "disposition": "official_derivative",
+      "reason": "Crop of an August issue derivative with its two existing red boxes and numbered markers retained; no new callout was added. The original Microsoft media bytes have not been independently recovered.",
+      "spec": "Crop prior annotated derivative at (520,75) to 850x400; encode WebP quality 95.",
+      "source_sha256": "f41bb344a4fa033d252c81706587ccf813754eb7b1f8a72ef666209d5397c83c",
+      "output_sha256": "3ade08b8d3382de164cd0d7490c453d8575220afef850b12bf55bc7b46820bfe"
+    },
+    "official-sharepoint-rich-report.webp": {
+      "disposition": "official_derivative",
+      "reason": "A crop from Microsoft's SharePoint demonstration frame; no callout was added.",
+      "spec": "Frame at 15 seconds; crop (110,72) to 1770x960, resize to 1500x814, encode WebP quality 92.",
+      "source_sha256": "670bae25727c41a271e0eef0c0034abf946d8ee858ddd0a3b20efac0ed86fe0c",
+      "output_sha256": "2216590e6823224f37e1dc39008cca06b56c28f2c1be7cbcddb28c28554bb720"
+    },
+    "official-salesforce-beta.webp": {
+      "disposition": "official_derivative",
+      "reason": "A crop from Microsoft's Salesforce setup image retaining its original red outline; no duplicate callout was added.",
+      "spec": "Crop (480,190,855,325); encode RGB WebP quality 95; see session image audit section 46.",
+      "source_sha256": "ce8590daa935d87d72645d1fcc29390b926345f11432c42ab64a2c4e57c6d530",
+      "output_sha256": "3ba9f6c758ac8b382bb1349e08bf5b35cb32f9b9904f74456fc6609129e3ade8"
+    },
+    "official-sharepoint-workiq.png": {
+      "disposition": "microsoft_artwork",
+      "reason": "Microsoft's unmodified conceptual architecture artwork, not a product screenshot."
+    },
+    "official-teams-consecutive.webp": {
+      "disposition": "annotated",
+      "spec": "s43-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "c59338a5d659661d99e828340aac9897aea2de0cf3c63362d9dd21d4755495dc",
+      "output_sha256": "647329819ee98a7770cb577188fdc70eb57c387d144d29474984fedba3589ef0",
+      "callout_texts": [
+        "After each speaker"
+      ]
+    },
+    "official-sales-workiq-detail.webp": {
+      "disposition": "official_derivative",
+      "reason": "A focused crop from Microsoft's settings example; no new callout was added.",
+      "spec": "Crop (160,570,480,590); see session image audit section 22.",
+      "source_sha256": "fec99e36f2c4ad80af57736d48ffb122fbd8fb39fe8180be2e5de11124650656",
+      "output_sha256": "9eebd6683437b6ad7ed94ea9c3fb5295a7c20bf2d57f5127386e8f6058d3ec6b"
+    },
+    "official-sales-mcp-detail.webp": {
+      "disposition": "official_derivative",
+      "reason": "A focused crop retaining Microsoft's original red outline; no duplicate callout was added.",
+      "spec": "Crop (160,880,500,910); see session image audit section 22.",
+      "source_sha256": "fec99e36f2c4ad80af57736d48ffb122fbd8fb39fe8180be2e5de11124650656",
+      "output_sha256": "93c3968037bff816ca7935a45fe2fd01eb89707cce821bfc565f75bbab03f49f"
+    },
+    "official-workflow-add-tools.webp": {
+      "disposition": "annotated",
+      "spec": "s32-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "5952c902cb080cbc2d4701efdc9eec955a9d8006be1b0d53cb6fdaefdb4e9066",
+      "output_sha256": "10839981c931a93c1b8ce4e87383e07a9583db8b819a64b6462fa0e9052ad989",
+      "callout_texts": [
+        "Add tools"
+      ]
+    },
+    "official-cowork-auto-tasks.webp": {
+      "disposition": "annotated",
+      "spec": "december-s52-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "4e6afcb9436e296ef46599e07676c653d41e451fd5978418f0ab58ac4e771415",
+      "output_sha256": "2231dad04f213f84d3fec640b0073330d8943e6c8b4602e37c87ebe8e4d3dbab",
+      "callout_texts": [
+        "Background tasks"
+      ]
+    },
+    "official-workspace-next-step.webp": {
+      "disposition": "annotated",
+      "spec": "december-s51-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "67bb529203f864884f7209b3da158ef9c81a67ccac535ed3ec90babcb3a0c96a",
+      "output_sha256": "6165e63bfa8018c5282efbd4e77c7804c342e130c4479c6845e606523c1bae4a",
+      "callout_texts": [
+        "Suggested next step"
+      ]
+    },
+    "official-call-delegation-insights.webp": {
+      "disposition": "annotated",
+      "spec": "december-s53-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "ccdf24a67375ddfdb3de4a89b64a7eb7c1049b657f0f8ca3d3925b15ad326a75",
+      "output_sha256": "7fdde8db4712cfc75114de9cda53586433a115d209b9b134f3e2dbcb98c410a9",
+      "callout_texts": [
+        "Delegation active"
+      ]
+    },
+    "official-dlp-restriction-mobile.webp": {
+      "disposition": "annotated",
+      "spec": "s49-mobile-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "97bd8d6934722c9d8454510d3d772628f675152a0020397bf99230046376e74c",
+      "output_sha256": "7e41e8b51e7aac24683715ae7c53ec1f1f83aa6334bde4a1d798d0c902e4d680",
+      "callout_texts": [
+        "Policy blocks access"
+      ]
+    },
+    "official-onenote-windows-capture.webp": {
+      "disposition": "annotated",
+      "spec": "nov-onenote-windows.spec.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 1,
+      "source_sha256": "26821d72bdfa47112eace2a5918ce91886925ccc937c3b0443b58d6fd76a24c5",
+      "output_sha256": "3a976f67e92fd152888fcb88d87eb8d6b97e77f6c060791067a571b4654f75e4",
+      "callout_texts": [
+        "Start a new capture"
+      ]
+    },
+    "official-msagent-cli.webp": {
+      "disposition": "microsoft_artwork",
+      "reason": "Microsoft's unmodified conceptual architecture artwork; it is not a screenshot of a CLI session."
+    },
+    "official-memory-retention-claim.webp": {
+      "disposition": "annotated",
+      "spec": "december-s50-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "e916e3292b1dda2757cc2a6cc3c839811c4aeb0dedbc6b2f5f2689f176490738",
+      "output_sha256": "ea1e2b608d3d5e4a64862fc5d154406e4742434f21e04b1a0ba6e1792c319c0c",
+      "callout_texts": [
+        "Memory location"
+      ]
+    },
+    "official-powerpoint-source-picker.webp": {
+      "disposition": "annotated",
+      "spec": "december-s42-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "7fd1e8870a747cb35674a8e49c457a4edd0fb2436696d7ccec105c6d4b7d0be4",
+      "output_sha256": "9d2daf38b077e6d9c1655e683bfdc10633d9032fb5cd3c0fc319bef6b2ab1980",
+      "callout_texts": [
+        "Channel sources"
+      ]
+    },
+    "official-business-analytics-estimate.webp": {
+      "disposition": "annotated",
+      "spec": "december-s47-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "7f48759cc2835aeff60b73ca83e4354e4852c819e973c34cddc6a0697282737f",
+      "output_sha256": "91b01b37794f689c50f46aafe5510e8dddcd9c80a4a501b4643439e77e2dbe69",
+      "callout_texts": [
+        "Estimated work"
+      ]
+    },
+    "official-canvas-authoring-approval.webp": {
+      "disposition": "annotated",
+      "spec": "december-s45-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "827dc81a87d5a3e086896e2019cb5a8aec519f3dad8db02036d16e585a8fe41b",
+      "output_sha256": "1f21efb926139018dcba3e38b0ae390777e361534cde480b3db63a7fa908b5fa",
+      "callout_texts": [
+        "Review the plan"
+      ]
+    },
+    "official-accounting-catalog-annotated.webp": {
+      "disposition": "annotated",
+      "spec": "december-s19-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "849f695c977d0f383b06ca306254057d16f0b134f6d49de5559ba69840718b43",
+      "output_sha256": "8ee231e641b05c225f85fc908c0559994ad1bdf377f526bcd57b9b80daccbbd8",
+      "callout_texts": [
+        "Example skills"
+      ]
+    },
+    "official-grok-annotated.webp": {
+      "disposition": "annotated",
+      "spec": "december-s03-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "d5048f5b47dc2479cc90d8dbc631f27fc0bd62e069f88838a171b9dd424d680a",
+      "output_sha256": "341514e35dbc91a98dce43c716272e4c713c8369c42fcd15121ae4ad7ab965e1",
+      "callout_texts": [
+        "Grok option"
+      ]
+    },
+    "official-mistral-annotated.webp": {
+      "disposition": "annotated",
+      "spec": "december-s02-annotate.json",
+      "scale": 1.0,
+      "callouts": 1,
+      "boxes": 0,
+      "source_sha256": "d5048f5b47dc2479cc90d8dbc631f27fc0bd62e069f88838a171b9dd424d680a",
+      "output_sha256": "279eb355bd9a8b6baa00b57b149d39fd97c6b7f910d381d8902beacb91898bee",
+      "callout_texts": [
+        "Mistral option"
+      ]
+    },
+    "official-vibe-navigation.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn Vibe overview, original PNG https://learn.microsoft.com/en-us/power-apps/vibe/media/overview/left-navigation-pane.png (source SHA-256 6cdb2c3bca72c10c9370c5b220ec5353ff43d7f5266af5328a85abc4d65aeb19). The final image retains Microsoft's red numbers and blurred details; no callout was added.",
+      "spec": "Flatten transparency onto white; encode WebP quality 92; no crop or added annotation.",
+      "source_sha256": "6cdb2c3bca72c10c9370c5b220ec5353ff43d7f5266af5328a85abc4d65aeb19",
+      "output_sha256": "95712c405ba4dcd0d28aa9476e6282cb83f9c247964e49424536d63f8aad5d18"
+    },
+    "official-plugins-cross-apps.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft's cross-app plugins announcement featured PNG https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyMDc2LTBQV2FWOQ?revision=8&image-dimensions=2000x2000&constrain-image=true (source SHA-256 d76b3b6ff6320dd5e78dd0f3706751a4964e2a425788263d80640ba95d7557b0). Official conceptual artwork, not a product screenshot; no callout was added.",
+      "spec": "Flatten onto white; resize 1939x1000 to 1400x722; encode WebP quality 92; no crop or annotation.",
+      "source_sha256": "d76b3b6ff6320dd5e78dd0f3706751a4964e2a425788263d80640ba95d7557b0",
+      "output_sha256": "b667324f3a228664202a747d655e10753258dd922c87c8739ccb0809143bd414"
+    },
+    "official-customer-conversation.webp": {
+      "disposition": "microsoft_artwork",
+      "reason": "Microsoft's December Copilot Studio roundup, original WebP https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2026/12/cch-canvas-1024x475.webp (SHA-256 c0e4c17d0c4ca944d1678b54eb4102d41d9168b46805e0eecf2688f6d267f3df). Copied without modification; Microsoft's own enlarged side panel supplies visual emphasis."
+    },
+    "official-agent-tracker.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn Agent Change Tracker, original PNG https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/media/copilot-studio-kit/agent-tracker-changes.png (source SHA-256 1aa627e7facea3b7322bc62b13f286dd02516663f1e8e374bf658469c7829d10). Four white privacy masks cover the displayed owner and all three author/avatar rows; no explanatory callout was added.",
+      "spec": "Apply four white privacy masks to the owner and three author/avatar rows; encode WebP quality 92. A missed lower-avatar portion was corrected before the final pixels were reviewed.",
+      "source_sha256": "1aa627e7facea3b7322bc62b13f286dd02516663f1e8e374bf658469c7829d10",
+      "output_sha256": "c27fe71d0c16f364d0c12c6d89a668671b894f4e83fb711b398b698dec85ca17"
+    },
+    "official-agent-memory.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn memory management, original PNG https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/media/memory-overview/turn-memory-on.png (source SHA-256 b46ca01c5471b29c89b7c91ecbd54f0ff2f7b76e6ac14bf5f1e7b27ccff5626a). Microsoft's red outline is retained; no new callout was added.",
+      "spec": "Flatten onto white; encode WebP quality 95; no crop or added annotation.",
+      "source_sha256": "b46ca01c5471b29c89b7c91ecbd54f0ff2f7b76e6ac14bf5f1e7b27ccff5626a",
+      "output_sha256": "3f0587650e22a5776651590a2447da52a6b05a965c10ac376567dc71677068c3"
+    },
+    "official-computer-use-setting.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn memory management agent-settings PNG https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/media/memory-overview/turn-memory-on.png (source SHA-256 b46ca01c5471b29c89b7c91ecbd54f0ff2f7b76e6ac14bf5f1e7b27ccff5626a). Crop isolates the Computer use row and excludes the separate memory highlight; no annotation was added.",
+      "spec": "Crop from (0,405) to 404x70; flatten onto white; encode WebP quality 95.",
+      "source_sha256": "b46ca01c5471b29c89b7c91ecbd54f0ff2f7b76e6ac14bf5f1e7b27ccff5626a",
+      "output_sha256": "84cb72ac20b0946021134c211f4bd09159b8c6d17dc075f2f1d567a8bde0ad35"
+    },
+    "official-sharepoint-list-view.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft-hosted live list-view demo https://medius.microsoft.com/Embed/video-nc/9279d2fb-b116-40ed-8083-b831779a12e9, embedded in Microsoft's December SharePoint roundup. The 25-second frame has SHA-256 59ebe5e92ca3cee81d316371d4b7867feb82e4d1574b0489f0873dc3aaccef79; no callout was added.",
+      "spec": "Extract frame at 25 seconds; crop from (102,175) to 1250x700; encode WebP quality 92.",
+      "source_sha256": "59ebe5e92ca3cee81d316371d4b7867feb82e4d1574b0489f0873dc3aaccef79",
+      "output_sha256": "db67ad27bbf358731f7351f09e370bde027cb97da5e82b2de67a602cb6b6a454"
+    },
+    "official-document-form.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn structured document generation, https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-structured-document-generation, original asset sharepointonline/media/structured-document-generation/component-136.png (source SHA-256 305016d640a073ef880c748997fe95799cd85447197e0da2ba5a716e5cba7fb1). The crop shows Microsoft's form options; no annotation was added.",
+      "spec": "Crop from (320,220) to 510x260 to show both form options and exclude names/profile; flatten onto white; encode WebP quality 95.",
+      "source_sha256": "305016d640a073ef880c748997fe95799cd85447197e0da2ba5a716e5cba7fb1",
+      "output_sha256": "1dc89db90689fc746d3fee7220ea2efa906b2af1b6245596b1f49cdf7ec08f9a"
+    },
+    "official-agent-governance-heatmap.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn agent governance access report, https://learn.microsoft.com/en-us/sharepoint/agent-governance-generate-agent-access-report, original PNG sharepointonline/media/agent-governance-generate-agent-access-report/agent-access-heatmap-by-department.png (source SHA-256 6a9375cace69546a5f52820d5904281a480e616c18f671ed583df012a3d3e2d0). No crop or annotation was added.",
+      "spec": "Flatten onto white; encode WebP quality 95; no crop or annotation.",
+      "source_sha256": "6a9375cace69546a5f52820d5904281a480e616c18f671ed583df012a3d3e2d0",
+      "output_sha256": "e75c40048e5a28fe49be499a2c7742c80ea9e0428cb90f37fcb262310fafba6b"
+    },
+    "official-frontier-preferences.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn get started with Frontier, https://learn.microsoft.com/en-us/microsoft-365/change-management/get-started-frontier, original asset media/get-started-frontier/frontier-release-preference.png (source SHA-256 e7e9c229747bbbaebe2d81464701d7fdabfa5da12506d3e7c7879b96163815fc). The All users selection is Microsoft's example; no annotation was added.",
+      "spec": "Flatten onto white; encode WebP quality 95; no crop or annotation.",
+      "source_sha256": "e7e9c229747bbbaebe2d81464701d7fdabfa5da12506d3e7c7879b96163815fc",
+      "output_sha256": "fcdc7228608e07644715b642e61ac6858e75a651ae1ad7cb6e242b9ade8b123b"
+    },
+    "official-profile-data-quality.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn data quality metrics, https://learn.microsoft.com/en-us/microsoft-365-apps/org-data-service/manage/data-quality-metrics, original asset media/data-quality-metrics/manager-hierarchy-health.png (source SHA-256 2df26d9008cf314d57efd120899c3907d7ebc6ff7a65635d048345f475d6d006). The displayed counts are Microsoft's sample; no annotation was added.",
+      "spec": "Flatten onto white; encode WebP quality 95; no crop or annotation.",
+      "source_sha256": "2df26d9008cf314d57efd120899c3907d7ebc6ff7a65635d048345f475d6d006",
+      "output_sha256": "8ffab0c13fcce9abbca66a0c9344af19ce2c79b5a2474840bed1e6158a32ee2c"
+    },
+    "official-researcher-formats.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Message Center notice MC1224569, archived by Modern Workspace Pro at https://mwpro.co.uk/blog/2026/01/30/microsoft-365-copilot-researcher-agent-output-formats-mc1224569/; Microsoft-hosted original https://cxcs.microsoft.net/static/public/messagecenter/neutral/797831be-ecdd-4078-a37e-8b0ffc60eede/9021cd80a1c321b1f73e876b91427af4478112b1.png (source SHA-256 388ab4d5e7fd3ddc1b68f5d335f486715f4cb7817c290289ea318f85d2083ce5). Microsoft's existing red outline is retained; no annotation was added.",
+      "spec": "Crop from (380,795) to 710x145; encode WebP quality 95; no added annotation.",
+      "source_sha256": "388ab4d5e7fd3ddc1b68f5d335f486715f4cb7817c290289ea318f85d2083ce5",
+      "output_sha256": "c145a8749bcda5fc95c88e6d0ef5b5096e6e82ba71c12aa2a6b56d659ae4d012"
+    },
+    "official-outlook-voice.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Support Voice catch-up in Outlook, original JPEG https://support.microsoft.com/en-us/outlook/media/voice-catch-up-location.jpg (source SHA-256 55d89386c4b74d1b30f7d08c0610cc644478747c51ade9bbbb4cda6034e80f77). Shows Microsoft's entry point; no annotation was added.",
+      "spec": "Convert the original JPEG to WebP quality 95; no crop or annotation.",
+      "source_sha256": "55d89386c4b74d1b30f7d08c0610cc644478747c51ade9bbbb4cda6034e80f77",
+      "output_sha256": "0157f218297b8a9d2db9919c514e58a08f8fc0aeed55d5b48e003ea126bc383e"
+    },
+    "official-studio-apps.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn Copilot Studio apps overview, original PNG https://learn.microsoft.com/en-us/microsoft-copilot-studio/apps-experience/media/apps-microsoft-copilot-studio.png (source SHA-256 4eebe9962f0e81dfa3f3e7e5c5edf89d7f0327e89bccc39b743ddb1082866c14). The numbered red highlights are present in Microsoft's original.",
+      "spec": "Flatten onto white; crop from (380,0) to 953x382; encode WebP quality 95; no added annotation.",
+      "source_sha256": "4eebe9962f0e81dfa3f3e7e5c5edf89d7f0327e89bccc39b743ddb1082866c14",
+      "output_sha256": "9b07e85eafcfd643a64b567d2719a6c05a18f4f3cd54dd83974ddd0aff8a44ab"
+    },
+    "official-mcp-app-demo.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft's December Copilot Studio roundup, original GIF https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2026/12/MCP-apps-gif.gif (source SHA-256 36f1a3eebdf037eeb92097929f1a8fbba9bcb05a400727272f307165289fd3ac). The crop isolates the app panel; no annotation was added.",
+      "spec": "Extract frame 43 of 72; crop from (370,40) to 520x440; encode WebP quality 95.",
+      "source_sha256": "36f1a3eebdf037eeb92097929f1a8fbba9bcb05a400727272f307165289fd3ac",
+      "output_sha256": "5e83d1cac6dd975ffcbee204eff379a7691e440556d6dd5f7a79484464759196"
+    },
+    "official-satisfaction-rate.webp": {
+      "disposition": "official_derivative",
+      "reason": "Archived Microsoft Message Center notice MC1248394 at https://mc.merill.net/message/MC1248394; Microsoft-hosted original PNG https://cxcs.microsoft.net/static/public/messagecenter/neutral/b8547fa6-7815-4f81-94d0-e3589469a544/88021d4697c05f93a10c4f87029213e31cc255d7.png (source SHA-256 38f6fef97e3f5b43ab35a120fee98e33aa520763b834f2cbb2419006406ed225). The displayed 62% is Microsoft's sample card; no annotation was added.",
+      "spec": "Flatten onto white; crop from (635,189) to 286x115; encode WebP quality 95; no annotation.",
+      "source_sha256": "38f6fef97e3f5b43ab35a120fee98e33aa520763b834f2cbb2419006406ed225",
+      "output_sha256": "3f532e17eb6fa0a6dc6d0c7c9213b49ce0faf6cfb70297dab7ad8924af579cbc"
+    },
+    "official-sales-data-enrichment.webp": {
+      "disposition": "official_derivative",
+      "reason": "Microsoft Learn review Data Enrichment suggestions, original PNG https://learn.microsoft.com/en-us/dynamics365/sales/media/data-enrichment-pane.png (source SHA-256 8a7a2ea572d3eee202a1b684b0affefec8fec23a5744ee6ce2d72735706927ad). The crop shows the sample suggestions and review controls; no annotation was added.",
+      "spec": "Flatten onto white; crop from (0,0) to 583x489; encode WebP quality 95; no annotation.",
+      "source_sha256": "8a7a2ea572d3eee202a1b684b0affefec8fec23a5744ee6ce2d72735706927ad",
+      "output_sha256": "9cf50fe46995e209716a19b3776efc9f6caa6c3765412f2cadac26cfbc3b5067"
+    }
+  }
+}

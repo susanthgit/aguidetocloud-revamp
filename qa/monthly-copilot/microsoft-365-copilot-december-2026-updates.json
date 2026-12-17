@@ -1,0 +1,982 @@
+{
+ "schema": 2,
+ "slug": "microsoft-365-copilot-december-2026-updates",
+ "tool_version": "1.0.0",
+ "generated_at": "2026-12-17T11:02:25.580057+00:00",
+ "post": {
+  "path": "content/blog/microsoft-365-copilot-december-2026-updates.md",
+  "sha256": "ea7440ee3a2141ce87514dace475c8b4563003dad27300a2b4e25a9b7f70697a",
+  "sections": 64
+ },
+ "roadmap_snapshot": {
+  "path": "static/data/roadmap/latest.json",
+  "generated_at": "2026-12-16T16:13:50.397730+00:00",
+  "item_count": 2444,
+  "sha256": "687ba31ce104b4ea91b3130899050e60c3b77b0c9a39b2bd0997d5c519084ed2"
+ },
+ "sections": [
+  {
+   "section": 1,
+   "title": "Power Apps Vibe and App Builder are retiring",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The bot-maintained M365 roadmap feed generated 2026-12-16T16:13:50Z (2,444 records) returned no matching record for Vibe, App Builder, or retirement. Microsoft Learn's Vibe migration page (https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps) says editing ended 30 Nov 2026 and migration/download runs through 31 Dec; the App Builder page (https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration) gives the same end date and says its one-click migration began rolling out worldwide in November. These are retirement/migration instructions, not a claimed M365 roadmap launch; the draft preserves the Vibe Edit-step contradiction and does not claim that flow was tested."
+  },
+  {
+   "section": 2,
+   "title": "Cowork browser use is moving to on by default",
+   "roadmap_ids": [],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z had no matching result for local browser, browser use, or Cowork browser. The current MC1585902 archive (https://mc.merill.net/message/MC1585902) says Frontier rollout starts 15 Dec and worldwide rollout is planned from 21 Jan 2027; it also says prior admin choices are preserved. Microsoft Learn's local-browser requirements (https://learn.microsoft.com/en-us/copilot/cowork/cowork-local-browser) and policy guide (https://learn.microsoft.com/en-us/copilot/cowork/cowork-manage-local-browser) provide Edge 152/158 and policy qualifications. The draft reports a staged default change, not completed availability; the archive's desktop-app wording conflicts with the Learn user guide and remains disclosed."
+  },
+  {
+   "section": 3,
+   "title": "Grok expands beyond Frontier under a different arrangement",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no match for Grok or SpaceXSI. Microsoft's 15 Dec announcement (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112) says Grok is rolling out beyond Frontier in the named Copilot experiences; the Learn subprocessor page (https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor) distinguishes this Microsoft-subprocessor setting from independent-processor assignments and states the eligible-customer rollout/default timing. The section describes rollout and configuration, not universal tenant receipt."
+  },
+  {
+   "section": 4,
+   "title": "Mistral Large 4 comes to Cowork in Frontier",
+   "roadmap_ids": [],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no match for Mistral or Mistral Large 4. Microsoft's 15 Dec announcement (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112) says Mistral Large 4 starts rolling out in Cowork for Frontier. The Learn model page (https://learn.microsoft.com/en-us/copilot/implement/mistral-ai-large) dates availability from 14 Dec, says the model is off by default, and identifies it as an independent processor; the Cowork model guide (https://learn.microsoft.com/en-us/copilot/cowork/cowork-models) says it is not selected by Auto. No general-availability or tenant-completion date is inferred."
+  },
+  {
+   "section": 5,
+   "title": "Frontier now spans more Microsoft 365 previews",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Roadmap 578225 is present in the 2026-12-16T16:13:50Z feed as Launched, GA November 2026 (modified 6 Nov); its title is Frontier expansion to public previews in Teams, Outlook, OneDrive, and SharePoint. Microsoft's 26 Oct announcement (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/frontier-expands-to-more-microsoft-365-public-previews/4567243) says the expansion starts in November, and the 15 Dec release notes (https://learn.microsoft.com/en-us/copilot/improve/release-notes#december-15-2026) list the same eligible previews. The current wording says it started in November and does not claim every tenant has received it."
+  },
+  {
+   "section": 6,
+   "title": "New Copilot DLP controls are planned for preview",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no match for Copilot DLP, DLP prompts, or DLP Cowork. Microsoft's 8 Dec security announcement (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096) describes the additional grounding, prompt-attachment/link, and policy-tip capabilities as planned for public preview in January 2027. The disposition records that announced preview timing, not a released or enforced status."
+  },
+  {
+   "section": 7,
+   "title": "Copilot memory retention guidance still conflicts",
+   "roadmap_ids": [
+    "569612"
+   ],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "569612": "Launched"
+   }
+  },
+  {
+   "section": 8,
+   "title": "Bring Trello cards and Zendesk tickets into search",
+   "roadmap_ids": [],
+   "source_urls": 3,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "The feed contains Trello connector roadmap 515176 and Zendesk Tickets connector roadmap 515157; both are Launched with GA December 2025. The 15 Dec 2026 release notes (https://learn.microsoft.com/en-us/copilot/improve/release-notes#december-15-2026) include these connectors in a later batch, while the current section explicitly says that batch date does not establish first availability. The Trello deployment guide (https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-connector) documents Everyone as the default access setting; the Zendesk Ticket guide (https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/zendesk-ticket-deployment) documents source-access-only as its default. This is a dated listing, not a new December launch claim."
+  },
+  {
+   "section": 9,
+   "title": "Permission updates can reach connector content sooner",
+   "roadmap_ids": [],
+   "source_urls": 4,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Roadmap 503570 is Launched, GA July 2026, and describes permission sync missed in incremental crawls. The Dec 15 release notes (https://learn.microsoft.com/en-us/copilot/improve/release-notes#december-15-2026) separately give the ServiceNow Knowledge connector's more frequent permission updates, around 2\u20133 hours depending on crawl frequency and ACL-change volume. The currently cited setup page (https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#set-up-rest-api-for-incremental-identity-sync; updated 12 Oct) confirms that `user_changes` identity sync requires Advanced flow and ServiceNow auditing. Salesforce guidance (https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview) says relevant group-access updates wait for full crawls. The section keeps connector-specific limits and does not promise a universal delay."
+  },
+  {
+   "section": 10,
+   "title": "Edit more settings on existing ServiceNow connections",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "The current December release-note entry (https://learn.microsoft.com/en-us/copilot/improve/release-notes#december-15-2026) describes URL-property/default-URL edits on existing ServiceNow connections and role-based permissions for selected ServiceNow Tickets tables. The nearby roadmap records are earlier, distinct changes: 503590 is Launched, GA March 2026, for editing user mappings/query filters; 503587 is Launched, GA April 2026, for nested permissions. The section distinguishes the December settings from those prior capabilities and does not date the December release-note batch as first launch."
+  },
+  {
+   "section": 11,
+   "title": "Cowork becomes available in GCC",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Roadmap 571637 identifies Copilot Cowork for GCC as Launched, GA November 2026 (modified 9 Dec). Microsoft's public-sector announcement of 18 Nov (https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-cowork-is-now-generally-available-in-gcc-delegate-multi-step-work-inside/4574184) says Cowork is available in GCC, uses Azure Government-hosted OpenAI models rather than Anthropic, and that GCC High will follow. The current section is limited to GCC and does not assert GCC High availability."
+  },
+  {
+   "section": 12,
+   "title": "Salesforce CRM connector supports custom fields",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft\u2019s 15 December release notes identify Salesforce CRM custom-field support; the Microsoft Learn Salesforce CRM overview, updated 20 November, documents custom and standard field selection and the opt-in field-level-security limitation. The section describes the December note, not a December launch date."
+  },
+  {
+   "section": 13,
+   "title": "Copilot is available without a Microsoft 365 subscription",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 0,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no matching record for Copilot without a Microsoft 365 subscription, Copilot subscription, or standalone Copilot. The nearby record 557175 is about standalone consumption of prepaid capacity-pack credits (In development, estimated GA April 2026), not purchasing Copilot without an M365 subscription. Microsoft's 1 Dec announcement (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077) says the purchase option is available from 1 Dec and distinguishes it from the additional Work IQ/full-suite context with an M365 licence. The section does not claim the plans are equivalent."
+  },
+  {
+   "section": 14,
+   "title": "Copilot Home moves beyond Frontier",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no matching Copilot-app Home or Office-in-Copilot feature for the searches Copilot Home, Home in Copilot, and Office in Copilot; the Home matches were unrelated PowerPoint Home records 560536 and 560694. Microsoft's 17 Nov Ignite announcement (https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/) says Home and Office in the Copilot app reached general availability. The disposition records that direct announcement; it does not infer a tenant-specific rollout."
+  },
+  {
+   "section": 15,
+   "title": "Copilot Code is rolling out beyond Frontier",
+   "roadmap_ids": [
+    "571887"
+   ],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "571887": "Rolling out"
+   }
+  },
+  {
+   "section": 16,
+   "title": "The plugin registry reaches more apps",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's 15 Dec announcement (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076) says the shared registry is GA in Word, Excel, Teams, SharePoint, Copilot, and Cowork; PowerPoint rollout has started with end-December completion targeted. The nearest roadmap record, 570669, is the separate Copilot Studio integration for discovering/using shared plugins (In development, estimated GA November 2026); it is not a status record for the six cross-app surfaces or PowerPoint. The section preserves that staged PowerPoint timing."
+  },
+  {
+   "section": 17,
+   "title": "Workspaces can suggest where to pick up work",
+   "roadmap_ids": [
+    "579889",
+    "580869"
+   ],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "579889": "In development",
+    "580869": "In development"
+   }
+  },
+  {
+   "section": 18,
+   "title": "Cowork Auto can split complex work across models",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no match for Cowork Auto, Cowork subagents, or parallel models. Microsoft's November roundup (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395) says Auto can split complex work among parallel subagents and adjust reasoning effort, and describes recommendations rolling out to Frontier in November. The Cowork model guide (https://learn.microsoft.com/en-us/copilot/cowork/cowork-models) documents Auto/model settings and usage implications but is not evidence that every user or request receives every model. The section limits status to the roundup and organisation settings."
+  },
+  {
+   "section": 19,
+   "title": "Teams Interpreter adds turn-by-turn interpretation",
+   "roadmap_ids": [
+    "557180"
+   ],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "557180": "Launched"
+   }
+  },
+  {
+   "section": 20,
+   "title": "Teams adds intelligent call delegation",
+   "roadmap_ids": [
+    "565216"
+   ],
+   "source_urls": 4,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "565216": "Rolling out"
+   }
+  },
+  {
+   "section": 21,
+   "title": "Planner status reports reach basic plans",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft\u2019s 15 December release notes state status reports are now available for basic plans; prior issues covered status reports and basic-plan chat separately. The section attributes the update to the release-note window without asserting tenant completion."
+  },
+  {
+   "section": 22,
+   "title": "Catch up on Outlook email by voice",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Roadmap 516575 is the matching Outlook mobile Copilot voice triage feature: Preview November 2025, Launched/GA April 2026. The current December release-note entry (https://learn.microsoft.com/en-us/copilot/improve/release-notes#december-15-2026) includes Voice catch-up in its 2\u201315 Dec batch; Microsoft Support (https://support.microsoft.com/en-us/outlook/catch-up-on-your-inbox-with-copilot-voice-in-outlook) specifies Outlook mobile version 5.2645.0 or later and Android/iOS. The section explicitly treats the December mention as a batch listing, not proof of first launch or receipt by every customer."
+  },
+  {
+   "section": 23,
+   "title": "Windows Capture has a new rollout status",
+   "roadmap_ids": [
+    "566322"
+   ],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "566322": "Rolling out"
+   }
+  },
+  {
+   "section": 24,
+   "title": "Share Researcher reports in more formats",
+   "roadmap_ids": [
+    "546246"
+   ],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "546246": "Launched"
+   }
+  },
+  {
+   "section": 25,
+   "title": "Add a search result to a Workspace",
+   "roadmap_ids": [
+    "510100"
+   ],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "510100": "Launched"
+   }
+  },
+  {
+   "section": 26,
+   "title": "Word on mobile gets more help with edits and comments",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft\u2019s 15 December release notes describe iOS comment operations and task-oriented Word for Android authoring; the section distinguishes earlier mobile editing coverage and does not claim all mobile editing began in December."
+  },
+  {
+   "section": 27,
+   "title": "Turn OneNote notes into Office files",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Roadmap 573446 describes Copilot Chat in OneNote creating/editing content and Office files; it lists Preview November 2026, General Availability January 2027, and status In development in the 2026-12-16 feed. Microsoft's November roundup (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395#community-4576395-OneNote) says the capability rolled out to Frontier in November, and the Office at Ignite announcement (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226) identifies the Word/Excel/PowerPoint output. These sources describe preview rollout, not GA completion."
+  },
+  {
+   "section": 28,
+   "title": "Cowork updates image generation and explains where it runs",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no matching Cowork image-generation record for image generation, Cowork image, or ChatGPT Images 2.6. Microsoft Learn's December Cowork release notes (https://learn.microsoft.com/en-us/copilot/cowork/whats-new) say the service now uses ChatGPT Images 2.6. The responsible-AI FAQ (https://learn.microsoft.com/en-us/copilot/cowork/responsible-ai/cowork-responsible-ai-faq#how-does-cowork-generate-images) says worldwide hosting depends on the OpenAI-subprocessor setting and neither hosting option provides Japan in-country processing. The sources give no separate roadmap launch date, so none is inferred."
+  },
+  {
+   "section": 29,
+   "title": "Accounting for Cowork moves beyond Frontier",
+   "roadmap_ids": [],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no matching Cowork Accounting record for accounting, accounting Cowork, or Accounting for Cowork. Microsoft's December Cowork release notes (https://learn.microsoft.com/en-us/copilot/cowork/whats-new) call Accounting for Cowork GA and say it gained skills. The archived MC1536053 notice (https://mstracker.changepilot.cloud/message-center/MC1536053) says worldwide rollout began 13 Nov and was expected to finish in late December; as of the 17 Dec research cut-off that is an expected completion, not proof of tenant completion. Microsoft Learn's plugin page (https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins#accounting-for-cowork) says output requires professional verification and is not a replacement for approval."
+  },
+  {
+   "section": 30,
+   "title": "Educators can provide a Copilot starter prompt",
+   "roadmap_ids": [
+    "577173"
+   ],
+   "source_urls": 3,
+   "images": 0,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "577173": "Launched"
+   }
+  },
+  {
+   "section": 31,
+   "title": "Building apps in Copilot Studio reaches general availability",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "no_roadmap_row",
+   "reason": "The roadmap snapshot generated 2026-12-16T16:13:50Z returned no exact Copilot Studio app-authoring GA row in searches for Copilot Studio app, app creation in Copilot Studio, and natural-language app. Nearby records 570433 (MCP Apps interactive UI in agents), 569474 (app-/intent-first agent creation), and 566999 (express mode for agent/app flows) describe different capabilities; none is treated as the Apps authoring status. Microsoft's November Copilot Studio release history (https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new) labels app creation generally available, while the Apps overview (https://learn.microsoft.com/en-us/microsoft-copilot-studio/apps-experience/apps-overview) describes the create/refine/publish flow and Copilot Credits use."
+  },
+  {
+   "section": 32,
+   "title": "Managed Runtime reaches general availability",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft's Managed Runtime GA announcement (https://techcommunity.microsoft.com/blog/copilot-managed-runtime-blog/copilot-managed-runtime-is-now-generally-available-with-additional-new-preview-f/4571846) says the runtime is generally available and beginning to roll out to tenants; it describes Fabric integration separately as Frontier public preview. The section preserves that GA-versus-preview distinction and does not imply rollout completion."
+  },
+  {
+   "section": 33,
+   "title": "Customer Conversation harness reaches general availability",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's December Copilot Studio roundup (https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/) explicitly calls the Customer Conversation harness generally available. Microsoft Learn (https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation) documents its voice/chat scope and Copilot Credits; the section reports GA without claiming tenant-specific enablement."
+  },
+  {
+   "section": 34,
+   "title": "Agent memory is rolling out to general availability",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft Learn's memory overview (https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview) says memory is rolling out to general availability and may remain in preview in some regions. The agent-account guidance (https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account#memory) separately describes shared memory and its preview limitations; the section keeps those states distinct."
+  },
+  {
+   "section": 35,
+   "title": "Check what changed in a Studio agent",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "not_applicable",
+   "reason": "Microsoft Learn's Agent Change Tracker guidance (https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/kit-agent-change-tracker) describes the Copilot Agent Kit feature, supported tracked changes and 30-day history. This section is guidance on an existing tracker and its limits, not a dated rollout claim."
+  },
+  {
+   "section": 36,
+   "title": "Computer use reaches the Microsoft Copilot harness in preview",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft Learn's computer-use overview (https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/computer-use-overview) labels computer use on the Microsoft Copilot harness as preview and limits it to allowed public HTTPS sites without sign-in. It distinguishes this from standard-harness computer use; the section preserves that separate status."
+  },
+  {
+   "section": 37,
+   "title": "An agent can work as a step in a workflow",
+   "roadmap_ids": [
+    "562222"
+   ],
+   "source_urls": 3,
+   "images": 0,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "562222": "Launched"
+   }
+  },
+  {
+   "section": 38,
+   "title": "Give a workflow agent success criteria",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft Learn's success-criteria guidance (https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/agent-success-criteria) labels the capability preview for inline workflow agents in early-release environments and notes possible Copilot Credit use. The section keeps the preview and post-run evaluation scope."
+  },
+  {
+   "section": 39,
+   "title": "Task agents can help a Studio agent with focused work",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft Learn's task-agent guidance (https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/task-agents-overview) says task agents are available only in early-release environments and warns that delegation can increase consumption. The section states those limits rather than implying general availability."
+  },
+  {
+   "section": 40,
+   "title": "Use MCP tools in Copilot Studio workflows",
+   "roadmap_ids": [
+    "562221"
+   ],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "562221": "Launched"
+   }
+  },
+  {
+   "section": 41,
+   "title": "MCP apps bring interactive tools into agent conversations",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's December Studio roundup and MCP apps guidance (https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/mcp-apps) describe MCP apps as preview and identify Microsoft Copilot and Copilot Studio preview chat as supported hosts, not Teams or web chat. The section preserves both the preview status and host limitation."
+  },
+  {
+   "section": 42,
+   "title": "A command line for Copilot Studio agents",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's December Studio roundup and the msagent command reference (https://learn.microsoft.com/en-us/copilot/managed-runtime/developer/agents/cli/command-reference) identify the CLI as preview. The section describes its terminal workflows without presenting it as generally available."
+  },
+  {
+   "section": 43,
+   "title": "Teams Phone Agent can hand off to a custom voice agent",
+   "roadmap_ids": [],
+   "source_urls": 3,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft's Copilot Studio release history (https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new) lists Teams Phone Agent integration with supported voice agents as generally available. The standard-harness guidance (https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-teams-phone-agent) limits it to basic voice agents and requires No authentication and classic orchestration; the section preserves these prerequisites."
+  },
+  {
+   "section": 44,
+   "title": "An authoring agent helps build Power Apps canvas apps",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft Learn's canvas authoring-agent guidance (https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/canvas-authoring-agent) labels the feature preview, limited to the United States and English, with admin enablement and a connected GitHub account billed by GitHub. The section retains those preview and billing conditions."
+  },
+  {
+   "section": 45,
+   "title": "SharePoint tools in Work IQ enter public preview",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's SharePoint tools in Work IQ announcement (https://techcommunity.microsoft.com/blog/spblog/introducing-sharepoint-tools-in-work-iq/4569917), dated 3 November, calls the tools public preview. It describes delegated permissions, WorkIQ.Read and WorkIQ.Act, tenant enablement/consent and Copilot Credits; the section does not claim general availability."
+  },
+  {
+   "section": 46,
+   "title": "Save a live dashboard as a list view",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's December SharePoint roundup (https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424) describes saving an interactive HTML dashboard as a live list or library view and says the creator needs a Microsoft 365 Copilot licence. The cited passage does not give a tenant-wide rollout stage, and the section does not claim GA or completed rollout."
+  },
+  {
+   "section": 47,
+   "title": "Use interactive forms for SharePoint processes",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft\u2019s 3 December SharePoint roundup describes interactive forms and says they can be saved as a skill or a list button; an independent 5 December tenant test reported a limitation for its specific list-button scenario. The section discloses the difference and does not infer a general rollout state or universal limitation."
+  },
+  {
+   "section": 48,
+   "title": "SharePoint personal skills appear in the December release notes",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft\u2019s 15 December release notes list personal skills; the SharePoint skills guide confirms OneDrive storage and permission boundaries. The section labels this as a follow-up to the earlier planned rollout and does not claim worldwide completion."
+  },
+  {
+   "section": 49,
+   "title": "Generate documents from a SharePoint template",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft Learn's structured document generation guidance (https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-structured-document-generation) documents the template-to-form capability, creator licence/Edit requirements and conditional-section limitation; the December SharePoint roundup also covers it. The reviewed passages do not state a tenant-wide rollout stage, and the section makes no GA or completion claim."
+  },
+  {
+   "section": 50,
+   "title": "Create or convert a PDF in SharePoint chat",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft's December SharePoint roundup (https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424) has separate entries for creating a PDF and converting Office documents to PDF in chat. The cited entries do not specify a tenant-wide rollout stage; the section appropriately says rollout and access apply rather than asserting GA."
+  },
+  {
+   "section": 51,
+   "title": "SharePoint reports can use richer visual components",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's December SharePoint roundup (https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424) lists the hosted visual libraries and says they run in a secure SharePoint sandbox; the separate HTML-page guidance (https://support.microsoft.com/en-us/sharepoint/create-edit-publish-html-pages) concerns the earlier page capability. The roundup passage does not state a tenant-wide rollout stage, and the section does not claim one."
+  },
+  {
+   "section": 52,
+   "title": "A closer look at where agents use SharePoint content",
+   "roadmap_ids": [
+    "565027"
+   ],
+   "source_urls": 2,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "565027": "Launched"
+   }
+  },
+  {
+   "section": 53,
+   "title": "Sales Agent can use Dataverse business skills",
+   "roadmap_ids": [
+    "571394"
+   ],
+   "source_urls": 2,
+   "images": 2,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "571394": "Launched"
+   }
+  },
+  {
+   "section": 54,
+   "title": "Salesforce in Copilot enters public preview",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's 17 November Salesforce announcement (https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/) calls Salesforce in Copilot a public preview and describes 38+ prebuilt sales skills and confirmation for supported CRM writebacks. The section keeps the preview status and confirmation qualifier."
+  },
+  {
+   "section": 55,
+   "title": "Sales skills reach PowerPoint and Cowork",
+   "roadmap_ids": [],
+   "source_urls": 4,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's November Copilot roundup (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395) says the sales skills rolled out in November; the Office at Ignite post (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226) describes the sales solution as Frontier public. These are the announced rollout stages, not confirmation of completion in every tenant."
+  },
+  {
+   "section": 56,
+   "title": "Opportunity Research highlights deal changes and next steps",
+   "roadmap_ids": [],
+   "source_urls": 4,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft\u2019s 15 December notes describe redesigned Opportunity Research and conversational follow-up. Microsoft\u2019s archived release plan dates delta-first guidance July 2026; the section identifies the older date and avoids a new December launch claim."
+  },
+  {
+   "section": 57,
+   "title": "Review sales record suggestions from conversations",
+   "roadmap_ids": [],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "The 15 December Microsoft 365 Copilot release notes (https://learn.microsoft.com/en-us/copilot/improve/release-notes#december-15-2026) highlight Data Enrichment; Microsoft Learn's overview and setup guidance (https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-overview and https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure) describe record-specific behavior, configuration and permissions. The reviewed passages do not declare a GA or completed rollout, and the section limits its claims to configured use."
+  },
+  {
+   "section": 58,
+   "title": "Customer Service skills help prepare case work in Cowork",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "Microsoft\u2019s 15 December notes describe service workflows in Cowork; Microsoft Learn\u2019s Customer Service skills guide documents access, case-context workflows and approval checkpoints. Earlier coverage named the plugin, and the section expressly avoids calling it a new December launch."
+  },
+  {
+   "section": 59,
+   "title": "Agent 365 Business Analytics connects spend and usage",
+   "roadmap_ids": [],
+   "source_urls": 1,
+   "images": 1,
+   "disposition": "date_explained",
+   "reason": "Microsoft's Agent 365 Business Analytics announcement (https://techcommunity.microsoft.com/blog/ai-finops-blog/introducing-microsoft-agent-365-business-analytics-turn-ai-investment-into-busin/4574149) describes a Frontier rollout, an initial 50-Microsoft-365-Copilot-licence threshold for Microsoft services, and a planned expansion to one or more licences by mid-December. The source states a plan, not proof that the expansion completed; the section preserves that distinction and tells readers to check tenant availability."
+  },
+  {
+   "section": 60,
+   "title": "Copilot reports get more detailed prompt categories",
+   "roadmap_ids": [
+    "581736"
+   ],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "581736": "Rolling out"
+   }
+  },
+  {
+   "section": 61,
+   "title": "Check the people data behind organisational answers",
+   "roadmap_ids": [
+    "568937"
+   ],
+   "source_urls": 3,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "568937": "Launched"
+   }
+  },
+  {
+   "section": 62,
+   "title": "See how people rate Copilot responses",
+   "roadmap_ids": [
+    "496655"
+   ],
+   "source_urls": 4,
+   "images": 1,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "496655": "Launched"
+   }
+  },
+  {
+   "section": 63,
+   "title": "Fresher Copilot metrics in custom people queries",
+   "roadmap_ids": [],
+   "source_urls": 2,
+   "images": 0,
+   "disposition": "date_explained",
+   "reason": "The 15 December Microsoft 365 Copilot release notes (https://learn.microsoft.com/en-us/copilot/improve/release-notes#december-15-2026) describe fresher metrics for new day-level custom person queries; Microsoft Learn's person-query guidance (https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/person-query) specifies data is typically two to three days behind and excludes Copilot for Sales. The reviewed passages do not state rollout completion, and the section describes the freshness window rather than a live feed."
+  },
+  {
+   "section": 64,
+   "title": "Leaders receive Copilot Dashboard onboarding emails",
+   "roadmap_ids": [
+    "511801"
+   ],
+   "source_urls": 3,
+   "images": 0,
+   "disposition": "roadmap_id",
+   "roadmap_status": {
+    "511801": "Launched"
+   }
+  }
+ ],
+ "images": [
+  {
+   "section": 1,
+   "src": "/images/blog/copilot-december-2026/official-vibe-navigation.webp",
+   "alt": "Microsoft's Power Apps Vibe navigation example, with Home, Apps and the profile area numbered and outlined in red. The profile details are blurred in the source image.",
+   "exists": true,
+   "sha256": "95712c405ba4dcd0d28aa9476e6282cb83f9c247964e49424536d63f8aad5d18",
+   "observed": true
+  },
+  {
+   "section": 2,
+   "src": "/images/blog/copilot-december-2026/official-cowork-browser-example.webp",
+   "alt": "In Microsoft's Cowork example, red boxes mark a message saying receipts were added and a browser sign-in card asking the user to enter their credentials.",
+   "exists": true,
+   "sha256": "3ade08b8d3382de164cd0d7490c453d8575220afef850b12bf55bc7b46820bfe",
+   "observed": true
+  },
+  {
+   "section": 3,
+   "src": "/images/blog/copilot-december-2026/official-grok-annotated.webp",
+   "alt": "Microsoft's Copilot Cowork model menu lists Grok 4.7 from SpaceXSI below Mistral Large 4; a callout reading Grok option points to the Grok row.",
+   "exists": true,
+   "sha256": "341514e35dbc91a98dce43c716272e4c713c8369c42fcd15121ae4ad7ab965e1",
+   "observed": true
+  },
+  {
+   "section": 4,
+   "src": "/images/blog/copilot-december-2026/official-mistral-annotated.webp",
+   "alt": "Microsoft's Copilot Cowork model menu lists Auto, GPT, Claude, Mistral Large 4 and Grok 4.7; a callout reading Mistral option points to the highlighted Mistral Large 4 row.",
+   "exists": true,
+   "sha256": "279eb355bd9a8b6baa00b57b149d39fd97c6b7f910d381d8902beacb91898bee",
+   "observed": true
+  },
+  {
+   "section": 5,
+   "src": "/images/blog/copilot-december-2026/official-frontier-preferences.webp",
+   "alt": "Microsoft's release preferences example shows Frontier turned on, a notice about expanded previews, and choices for all users or specific users and groups.",
+   "exists": true,
+   "sha256": "fcdc7228608e07644715b642e61ac6858e75a651ae1ad7cb6e242b9ade8b123b",
+   "observed": true
+  },
+  {
+   "section": 6,
+   "src": "/images/blog/copilot-december-2026/official-dlp-restriction-mobile.webp",
+   "alt": "Microsoft's example says requested files or resources are unavailable because of the organisation's policies. A callout points to the message and says Policy blocks access.",
+   "exists": true,
+   "sha256": "7e41e8b51e7aac24683715ae7c53ec1f1f83aa6334bde4a1d798d0c902e4d680",
+   "observed": true
+  },
+  {
+   "section": 7,
+   "src": "/images/blog/copilot-december-2026/official-memory-retention-claim.webp",
+   "alt": "Microsoft's example shows the Microsoft Copilot memory location switched on. A callout says Memory location.",
+   "exists": true,
+   "sha256": "ea1e2b608d3d5e4a64862fc5d154406e4742434f21e04b1a0ba6e1792c319c0c",
+   "observed": true
+  },
+  {
+   "section": 16,
+   "src": "/images/blog/copilot-december-2026/official-plugins-cross-apps.webp",
+   "alt": "Microsoft illustration of the Copilot logo above Excel, PowerPoint and Word icons.",
+   "exists": true,
+   "sha256": "b667324f3a228664202a747d655e10753258dd922c87c8739ccb0809143bd414",
+   "observed": true
+  },
+  {
+   "section": 17,
+   "src": "/images/blog/copilot-december-2026/official-workspace-next-step.webp",
+   "alt": "Microsoft's Workspace example shows a What's next card suggesting a session lineup be finalised, with related documents and a Finalize button. A callout says Suggested next step.",
+   "exists": true,
+   "sha256": "6165e63bfa8018c5282efbd4e77c7804c342e130c4479c6845e606523c1bae4a",
+   "observed": true
+  },
+  {
+   "section": 18,
+   "src": "/images/blog/copilot-december-2026/official-cowork-auto-tasks.webp",
+   "alt": "Microsoft's Cowork example lists four background tasks with different model labels and durations. A callout says Background tasks.",
+   "exists": true,
+   "sha256": "2231dad04f213f84d3fec640b0073330d8943e6c8b4602e37c87ebe8e4d3dbab",
+   "observed": true
+  },
+  {
+   "section": 19,
+   "src": "/images/blog/copilot-december-2026/official-teams-consecutive.webp",
+   "alt": "Microsoft's Teams example shows Consecutive interpretation selected with two language selectors. A callout says After each speaker.",
+   "exists": true,
+   "sha256": "647329819ee98a7770cb577188fdc70eb57c387d144d29474984fedba3589ef0",
+   "observed": true
+  },
+  {
+   "section": 20,
+   "src": "/images/blog/copilot-december-2026/official-call-delegation-insights.webp",
+   "alt": "Microsoft's Teams example shows intelligent call delegation active, with cards for follow-ups, screened calls and a missed call. A callout says Delegation active.",
+   "exists": true,
+   "sha256": "7fdde8db4712cfc75114de9cda53586433a115d209b9b134f3e2dbcb98c410a9",
+   "observed": true
+  },
+  {
+   "section": 22,
+   "src": "/images/blog/copilot-december-2026/official-outlook-voice.webp",
+   "alt": "Microsoft's Outlook mobile Copilot screen shows a Voice catch-up option above the Ask Copilot field.",
+   "exists": true,
+   "sha256": "0157f218297b8a9d2db9919c514e58a08f8fc0aeed55d5b48e003ea126bc383e",
+   "observed": true
+  },
+  {
+   "section": 23,
+   "src": "/images/blog/copilot-november-2026/official-onenote-windows-capture.webp",
+   "alt": "Microsoft's OneNote system-tray menu shows New Capture, highlighted with a red callout saying Start a new capture.",
+   "exists": true,
+   "sha256": "3a976f67e92fd152888fcb88d87eb8d6b97e77f6c060791067a571b4654f75e4",
+   "observed": true
+  },
+  {
+   "section": 24,
+   "src": "/images/blog/copilot-december-2026/official-researcher-formats.webp",
+   "alt": "Microsoft's Researcher example shows Convert to options for Word, PowerPoint, PDF, Infographic and Audio Overview, inside a red outline.",
+   "exists": true,
+   "sha256": "c145a8749bcda5fc95c88e6d0ef5b5096e6e82ba71c12aa2a6b56d659ae4d012",
+   "observed": true
+  },
+  {
+   "section": 28,
+   "src": "/images/blog/copilot-august-2026/june-27-cowork-visual-creation-annotated.webp",
+   "alt": "An earlier Microsoft Cowork example shows a red box around a request for a product mockup, followed by an image of brightly coloured fabric.",
+   "exists": true,
+   "sha256": "fe5d48dafc4b95981b399c26cf438f48e228348d08290301bb2903b29a9b04f3",
+   "observed": true
+  },
+  {
+   "section": 29,
+   "src": "/images/blog/copilot-december-2026/official-accounting-catalog-annotated.webp",
+   "alt": "Microsoft's Accounting for Cowork plugin catalog page lists sample skills including financial statements. A callout reading Example skills points to that row.",
+   "exists": true,
+   "sha256": "8ee231e641b05c225f85fc908c0559994ad1bdf377f526bcd57b9b80daccbbd8",
+   "observed": true
+  },
+  {
+   "section": 31,
+   "src": "/images/blog/copilot-december-2026/official-studio-apps.webp",
+   "alt": "Microsoft's Copilot Studio example shows an event registration app, preview and code controls, and a Publish button, with numbered red highlights.",
+   "exists": true,
+   "sha256": "9b07e85eafcfd643a64b567d2719a6c05a18f4f3cd54dd83974ddd0aff8a44ab",
+   "observed": true
+  },
+  {
+   "section": 33,
+   "src": "/images/blog/copilot-december-2026/official-customer-conversation.webp",
+   "alt": "Microsoft's Contoso Telecom customer-service agent canvas shows a primary agent linked to specialist sub-agents; a close-up lists skills, human transfer and 10 sub-agents.",
+   "exists": true,
+   "sha256": "c0e4c17d0c4ca944d1678b54eb4102d41d9168b46805e0eecf2688f6d267f3df",
+   "observed": true
+  },
+  {
+   "section": 34,
+   "src": "/images/blog/copilot-december-2026/official-agent-memory.webp",
+   "alt": "Microsoft's agent configuration panel shows the Memory toggle enabled and outlined in red.",
+   "exists": true,
+   "sha256": "3f0587650e22a5776651590a2447da52a6b05a965c10ac376567dc71677068c3",
+   "observed": true
+  },
+  {
+   "section": 35,
+   "src": "/images/blog/copilot-december-2026/official-agent-tracker.webp",
+   "alt": "Microsoft's Agent Change Tracker example shows a tracked agent and change-history cards for instructions, an icon and a model; names and avatars are masked.",
+   "exists": true,
+   "sha256": "c27fe71d0c16f364d0c12c6d89a668671b894f4e83fb711b398b698dec85ca17",
+   "observed": true
+  },
+  {
+   "section": 36,
+   "src": "/images/blog/copilot-december-2026/official-computer-use-setting.webp",
+   "alt": "The Computer use row in Microsoft's agent settings says the agent can interact with websites using a cloud browser; the setting is Off.",
+   "exists": true,
+   "sha256": "84cb72ac20b0946021134c211f4bd09159b8c6d17dc075f2f1d567a8bde0ad35",
+   "observed": true
+  },
+  {
+   "section": 40,
+   "src": "/images/blog/copilot-december-2026/official-workflow-add-tools.webp",
+   "alt": "Microsoft's workflow agent settings show Microsoft IQ, Tools and Knowledge. An Add tools callout points to the plus beside Tools.",
+   "exists": true,
+   "sha256": "10839981c931a93c1b8ce4e87383e07a9583db8b819a64b6462fa0e9052ad989",
+   "observed": true
+  },
+  {
+   "section": 41,
+   "src": "/images/blog/copilot-december-2026/official-mcp-app-demo.webp",
+   "alt": "A frame from Microsoft's MCP app demonstration shows a launch schedule with a calendar and coloured milestones.",
+   "exists": true,
+   "sha256": "5e83d1cac6dd975ffcbee204eff379a7691e440556d6dd5f7a79484464759196",
+   "observed": true
+  },
+  {
+   "section": 42,
+   "src": "/images/blog/copilot-december-2026/official-msagent-cli.webp",
+   "alt": "Microsoft's illustration connects Copilot Studio, a terminal and IDE, and GitHub with a shared agent source repository.",
+   "exists": true,
+   "sha256": "3362bbc673032bfae308ec9231ffca2d7148f16521c12c7e7749df41e70d31b5",
+   "observed": true
+  },
+  {
+   "section": 44,
+   "src": "/images/blog/copilot-december-2026/official-canvas-authoring-approval.webp",
+   "alt": "Microsoft's canvas authoring example asks for plan approval, with options to continue or suggest changes. A callout says Review the plan.",
+   "exists": true,
+   "sha256": "1f21efb926139018dcba3e38b0ae390777e361534cde480b3db63a7fa908b5fa",
+   "observed": true
+  },
+  {
+   "section": 45,
+   "src": "/images/blog/copilot-december-2026/official-sharepoint-workiq.png",
+   "alt": "Microsoft's diagram connects Copilot agents and your agents through Work IQ MCP endpoints to SharePoint AI capabilities labelled Understand and Act.",
+   "exists": true,
+   "sha256": "db33014e18fccc82b13d6838d46a57a1e2b3be76d46d514bdd38c010e51fa452",
+   "observed": true
+  },
+  {
+   "section": 46,
+   "src": "/images/blog/copilot-december-2026/official-sharepoint-list-view.webp",
+   "alt": "Microsoft's Aurora Launch Tracker example shows a selected Milestone Status view and a live dashboard with counts for work items, completed items, at-risk items and milestones.",
+   "exists": true,
+   "sha256": "db67ad27bbf358731f7351f09e370bde027cb97da5e82b2de67a602cb6b6a454",
+   "observed": true
+  },
+  {
+   "section": 49,
+   "src": "/images/blog/copilot-december-2026/official-document-form.webp",
+   "alt": "Microsoft's SharePoint Forms menu shows File upload Form and Document Generation Form, which creates documents from a Word file.",
+   "exists": true,
+   "sha256": "1dc89db90689fc746d3fee7220ea2efa906b2af1b6245596b1f49cdf7ec08f9a",
+   "observed": true
+  },
+  {
+   "section": 51,
+   "src": "/images/blog/copilot-december-2026/official-sharepoint-rich-report.webp",
+   "alt": "Microsoft's SharePoint HTML preview shows part of a contract approval flowchart, alongside a prompt asking for a Mermaid diagram of the approval process.",
+   "exists": true,
+   "sha256": "2216590e6823224f37e1dc39008cca06b56c28f2c1be7cbcddb28c28554bb720",
+   "observed": true
+  },
+  {
+   "section": 52,
+   "src": "/images/blog/copilot-december-2026/official-agent-governance-heatmap.webp",
+   "alt": "Microsoft's example agent access heatmap groups resource counts by agent platform and department, with darker blue cells representing more resources.",
+   "exists": true,
+   "sha256": "e75c40048e5a28fe49be499a2c7742c80ea9e0428cb90f37fcb262310fafba6b",
+   "observed": true
+  },
+  {
+   "section": 53,
+   "src": "/images/blog/copilot-december-2026/official-sales-workiq-detail.webp",
+   "alt": "Microsoft's example shows the Turn on Business Applications in Work IQ checkbox selected.",
+   "exists": true,
+   "sha256": "9eebd6683437b6ad7ed94ea9c3fb5295a7c20bf2d57f5127386e8f6058d3ec6b",
+   "observed": true
+  },
+  {
+   "section": 53,
+   "src": "/images/blog/copilot-december-2026/official-sales-mcp-detail.webp",
+   "alt": "Microsoft's example shows the Allow MCP clients to interact with Dataverse MCP server GA version checkbox selected inside an existing red outline.",
+   "exists": true,
+   "sha256": "93c3968037bff816ca7935a45fe2fd01eb89707cce821bfc565f75bbab03f49f",
+   "observed": true
+  },
+  {
+   "section": 54,
+   "src": "/images/blog/copilot-december-2026/official-salesforce-beta.webp",
+   "alt": "Microsoft's Connectors gallery example highlights a Salesforce Beta card with an Add button.",
+   "exists": true,
+   "sha256": "3ba9f6c758ac8b382bb1349e08bf5b35cb32f9b9904f74456fc6609129e3ade8",
+   "observed": true
+  },
+  {
+   "section": 55,
+   "src": "/images/blog/copilot-december-2026/official-powerpoint-source-picker.webp",
+   "alt": "Microsoft's source-picker example shows tabs for people, files, meetings, emails, chats and channels, with Channels selected. A callout says Channel sources.",
+   "exists": true,
+   "sha256": "9d2daf38b077e6d9c1655e683bfdc10633d9032fb5cd3c0fc319bef6b2ab1980",
+   "observed": true
+  },
+  {
+   "section": 57,
+   "src": "/images/blog/copilot-december-2026/official-sales-data-enrichment.webp",
+   "alt": "Microsoft's sample Data Enrichment pane shows suggested fields, a source described as an Outlook email, and accept or reject controls.",
+   "exists": true,
+   "sha256": "9cf50fe46995e209716a19b3776efc9f6caa6c3765412f2cadac26cfbc3b5067",
+   "observed": true
+  },
+  {
+   "section": 59,
+   "src": "/images/blog/copilot-december-2026/official-business-analytics-estimate.webp",
+   "alt": "Microsoft's example Research and Discovery card shows sample sessions, cost, active users, AI value and assisted hours. A callout says Estimated work.",
+   "exists": true,
+   "sha256": "91b01b37794f689c50f46aafe5510e8dddcd9c80a4a501b4643439e77e2dbe69",
+   "observed": true
+  },
+  {
+   "section": 61,
+   "src": "/images/blog/copilot-december-2026/official-profile-data-quality.webp",
+   "alt": "Microsoft's manager hierarchy health example shows a completeness bar and counts for missing managers, unresolved managers and reporting loops.",
+   "exists": true,
+   "sha256": "8ffab0c13fcce9abbca66a0c9344af19ce2c79b5a2474840bed1e6158a32ee2c",
+   "observed": true
+  },
+  {
+   "section": 62,
+   "src": "/images/blog/copilot-december-2026/official-satisfaction-rate.webp",
+   "alt": "Microsoft's sample Satisfaction rate card shows 62 percent, based on 120 likes from 193 user reactions.",
+   "exists": true,
+   "sha256": "3f532e17eb6fa0a6dc6d0c7c9213b49ce0faf6cfb70297dab7ad8924af579cbc",
+   "observed": true
+  }
+ ],
+ "unresolved_sections": [],
+ "unobserved_images": [],
+ "state": "pass"
+}
