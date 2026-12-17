@@ -5,8 +5,17 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:09:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:19:33 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Intune] Users may not have access to multiple features in Microsoft Intune</title>
+      <link>https://www.aguidetocloud.com/service-health/#IT1596419</link>
+      <description>[Microsoft Intune] Users may not have access to multiple features in Microsoft Intune.</description>
+      <category>Microsoft Intune</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">IT1596419</guid>
+      <pubDate>Thu, 17 Dec 2026 00:35:22 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft 365 suite] Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps</title>
       <link>https://www.aguidetocloud.com/service-health/#MO1594722</link>
@@ -64,12 +73,11 @@ Impacted services included, but w</description>
     </item>
     <item>
       <title>[Azure] Azure incident — December 1, 2026</title>
-      <link>https://www.aguidetocloud.com/service-health/#AZ-20261201-2</link>
-      <description>[Azure] Between approximately 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure regions experienced failures that resulted in some storage resources becoming unavailable. Affected customers experienced failed storage operations, increased latency, and intermittent availability. Other Azure services that depend on the impacted storage infrastructure, including virtual machines and database services, also experienced disruption.
-The </description>
+      <link>https://www.aguidetocloud.com/service-health/#AZ-YG6T-SK8</link>
+      <description>[Azure] Between 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure public cloud regions experienced failures that made some storage resources unavailable. Customers whose data was served by the affected servers may have seen failed storage operations, increased latency, or intermittent availability. By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored, and the remaining storage resources were restored by</description>
       <category>Azure</category>
       <category>postIncidentReviewPublished</category>
-      <guid isPermaLink="false">AZ-20261201-2</guid>
+      <guid isPermaLink="false">AZ-YG6T-SK8</guid>
       <pubDate>Mon, 14 Dec 2026 04:30:00 +0000</pubDate>
     </item>
     <item>
@@ -449,15 +457,6 @@ The </description>
       <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">CR1550885</guid>
       <pubDate>Thu, 12 Nov 2026 17:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Users may be unable to connect to multiple Microsoft 365 services</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1550821</link>
-      <description>[Microsoft 365 suite] Users may have been unable to connect to multiple Microsoft 365 services. </description>
-      <category>Microsoft 365 suite</category>
-      <category>postIncidentReviewPublished</category>
-      <guid isPermaLink="false">MO1550821</guid>
-      <pubDate>Thu, 12 Nov 2026 16:20:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
