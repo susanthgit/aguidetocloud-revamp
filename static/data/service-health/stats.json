@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-17T02:19:32.504888+00:00",
+  "generated_at": "2026-12-17T10:54:40.961176+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
       "icon": "📦",
-      "total_incidents": 17,
-      "active_incidents": 3,
+      "total_incidents": 18,
+      "active_incidents": 4,
       "avg_duration_minutes": 7426,
-      "last_incident": "2026-12-15T19:43:23.850000+00:00",
+      "last_incident": "2026-12-17T08:18:50.573000+00:00",
       "classifications": {
-        "advisory": 12,
-        "incident": 5
+        "incident": 6,
+        "advisory": 12
       }
     },
     {
@@ -67,19 +67,6 @@
       }
     },
     {
-      "service": "Microsoft 365 Copilot Chat",
-      "short_name": "Copilot Chat",
-      "icon": "💭",
-      "total_incidents": 5,
-      "active_incidents": 0,
-      "avg_duration_minutes": 1568,
-      "last_incident": "2026-12-12T01:36:00+00:00",
-      "classifications": {
-        "incident": 2,
-        "advisory": 3
-      }
-    },
-    {
       "service": "SharePoint Online",
       "short_name": "SharePoint",
       "icon": "📄",
@@ -102,6 +89,19 @@
       "last_incident": "2026-12-14T16:00:00+00:00",
       "classifications": {
         "incident": 4
+      }
+    },
+    {
+      "service": "Microsoft 365 Copilot Chat",
+      "short_name": "Copilot Chat",
+      "icon": "💭",
+      "total_incidents": 4,
+      "active_incidents": 0,
+      "avg_duration_minutes": 1937,
+      "last_incident": "2026-12-12T01:36:00+00:00",
+      "classifications": {
+        "incident": 2,
+        "advisory": 2
       }
     },
     {
@@ -244,7 +244,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 34,
+      "incident_count": 35,
       "services_affected": 13
     },
     {
@@ -254,8 +254,8 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 28,
-      "services_affected": 10
+      "incident_count": 27,
+      "services_affected": 9
     },
     {
       "month": "2026-09",
