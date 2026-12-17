@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:54:40.961176+00:00",
+  "generated_at": "2026-12-17T17:53:21.129634+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -7,38 +7,38 @@
       "short_name": "M365 Suite",
       "icon": "📦",
       "total_incidents": 18,
-      "active_incidents": 4,
-      "avg_duration_minutes": 7426,
-      "last_incident": "2026-12-17T08:18:50.573000+00:00",
+      "active_incidents": 3,
+      "avg_duration_minutes": 6937,
+      "last_incident": "2026-12-17T07:02:00+00:00",
       "classifications": {
-        "incident": 6,
-        "advisory": 12
+        "advisory": 12,
+        "incident": 6
       }
     },
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 17,
+      "total_incidents": 18,
       "active_incidents": 1,
-      "avg_duration_minutes": 8485,
-      "last_incident": "2026-12-15T11:23:52.663000+00:00",
+      "avg_duration_minutes": 7995,
+      "last_incident": "2026-12-17T10:00:00+00:00",
       "classifications": {
         "advisory": 13,
-        "incident": 4
+        "incident": 5
       }
     },
     {
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
-      "total_incidents": 16,
-      "active_incidents": 0,
-      "avg_duration_minutes": 5882,
+      "total_incidents": 15,
+      "active_incidents": 1,
+      "avg_duration_minutes": 6533,
       "last_incident": "2026-12-12T04:46:00+00:00",
       "classifications": {
         "advisory": 11,
-        "incident": 5
+        "incident": 4
       }
     },
     {
@@ -61,7 +61,7 @@
       "total_incidents": 8,
       "active_incidents": 1,
       "avg_duration_minutes": 8638,
-      "last_incident": "2026-12-17T00:35:22.667000+00:00",
+      "last_incident": "2026-12-16T23:38:00+00:00",
       "classifications": {
         "advisory": 8
       }
@@ -244,7 +244,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 35,
+      "incident_count": 37,
       "services_affected": 13
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 27,
+      "incident_count": 25,
       "services_affected": 9
     },
     {
