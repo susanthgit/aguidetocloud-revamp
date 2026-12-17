@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-17T17:53:21.129634+00:00",
+  "generated_at": "2026-12-17T21:59:22.437055+00:00",
   "total_incidents_tracked": 104,
   "services": [
+    {
+      "service": "Microsoft Teams",
+      "short_name": "Teams",
+      "icon": "💬",
+      "total_incidents": 19,
+      "active_incidents": 2,
+      "avg_duration_minutes": 7995,
+      "last_incident": "2026-12-17T20:36:32+00:00",
+      "classifications": {
+        "incident": 6,
+        "advisory": 13
+      }
+    },
     {
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
@@ -13,19 +26,6 @@
       "classifications": {
         "advisory": 12,
         "incident": 6
-      }
-    },
-    {
-      "service": "Microsoft Teams",
-      "short_name": "Teams",
-      "icon": "💬",
-      "total_incidents": 18,
-      "active_incidents": 1,
-      "avg_duration_minutes": 7995,
-      "last_incident": "2026-12-17T10:00:00+00:00",
-      "classifications": {
-        "advisory": 13,
-        "incident": 5
       }
     },
     {
@@ -67,19 +67,6 @@
       }
     },
     {
-      "service": "SharePoint Online",
-      "short_name": "SharePoint",
-      "icon": "📄",
-      "total_incidents": 4,
-      "active_incidents": 1,
-      "avg_duration_minutes": 7286,
-      "last_incident": "2026-12-09T13:20:20.683000+00:00",
-      "classifications": {
-        "incident": 2,
-        "advisory": 2
-      }
-    },
-    {
       "service": "Azure",
       "short_name": "Azure",
       "icon": "☁️",
@@ -114,6 +101,19 @@
       "last_incident": "2026-12-10T21:49:04.070000+00:00",
       "classifications": {
         "advisory": 4
+      }
+    },
+    {
+      "service": "SharePoint Online",
+      "short_name": "SharePoint",
+      "icon": "📄",
+      "total_incidents": 3,
+      "active_incidents": 0,
+      "avg_duration_minutes": 10544,
+      "last_incident": "2026-12-09T13:20:20.683000+00:00",
+      "classifications": {
+        "incident": 1,
+        "advisory": 2
       }
     },
     {
@@ -244,7 +244,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 37,
+      "incident_count": 38,
       "services_affected": 13
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 25,
+      "incident_count": 24,
       "services_affected": 9
     },
     {
