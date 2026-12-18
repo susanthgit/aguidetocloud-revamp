@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:59:22.437055+00:00",
+  "generated_at": "2026-12-18T01:27:23.659477+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -7,12 +7,12 @@
       "short_name": "Teams",
       "icon": "💬",
       "total_incidents": 19,
-      "active_incidents": 2,
-      "avg_duration_minutes": 7995,
+      "active_incidents": 1,
+      "avg_duration_minutes": 7559,
       "last_incident": "2026-12-17T20:36:32+00:00",
       "classifications": {
-        "incident": 6,
-        "advisory": 13
+        "advisory": 13,
+        "incident": 6
       }
     },
     {
