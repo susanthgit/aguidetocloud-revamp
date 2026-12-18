@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:27:23.659477+00:00",
+  "generated_at": "2026-12-18T08:06:04.385355+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -59,8 +59,8 @@
       "short_name": "Intune",
       "icon": "📱",
       "total_incidents": 8,
-      "active_incidents": 1,
-      "avg_duration_minutes": 8638,
+      "active_incidents": 0,
+      "avg_duration_minutes": 7765,
       "last_incident": "2026-12-16T23:38:00+00:00",
       "classifications": {
         "advisory": 8
