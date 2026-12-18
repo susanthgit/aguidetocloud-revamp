@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T14:57:16.725427+00:00",
+  "generated_at": "2026-12-18T20:28:57.460685+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 19,
-      "active_incidents": 1,
-      "avg_duration_minutes": 7559,
-      "last_incident": "2026-12-17T20:36:32+00:00",
+      "total_incidents": 20,
+      "active_incidents": 3,
+      "avg_duration_minutes": 7928,
+      "last_incident": "2026-12-18T20:15:40.537000+00:00",
       "classifications": {
-        "advisory": 13,
-        "incident": 6
+        "advisory": 15,
+        "incident": 5
       }
     },
     {
@@ -117,19 +117,6 @@
       }
     },
     {
-      "service": "Microsoft Viva",
-      "short_name": "Viva",
-      "icon": "🌱",
-      "total_incidents": 3,
-      "active_incidents": 0,
-      "avg_duration_minutes": 751,
-      "last_incident": "2026-10-26T14:45:04.210000+00:00",
-      "classifications": {
-        "incident": 1,
-        "advisory": 2
-      }
-    },
-    {
       "service": "Windows 365",
       "short_name": "Windows 365",
       "icon": "⚙️",
@@ -178,6 +165,19 @@
       "classifications": {
         "advisory": 1,
         "incident": 1
+      }
+    },
+    {
+      "service": "Microsoft Viva",
+      "short_name": "Viva",
+      "icon": "🌱",
+      "total_incidents": 2,
+      "active_incidents": 0,
+      "avg_duration_minutes": 1044,
+      "last_incident": "2026-10-26T14:45:04.210000+00:00",
+      "classifications": {
+        "incident": 1,
+        "advisory": 1
       }
     },
     {
@@ -244,7 +244,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 38,
+      "incident_count": 40,
       "services_affected": 13
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 24,
+      "incident_count": 22,
       "services_affected": 9
     },
     {

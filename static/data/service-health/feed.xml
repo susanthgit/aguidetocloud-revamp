@@ -5,8 +5,17 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:57:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:28:57 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Teams] Admins may be unable to access the bot policy controls in the Microsoft Teams admin center</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1598752</link>
+      <description>[Microsoft Teams] Admins may be unable to access the bot policy controls in the Microsoft Teams admin center.</description>
+      <category>Microsoft Teams</category>
+      <category>investigating</category>
+      <guid isPermaLink="false">TM1598752</guid>
+      <pubDate>Fri, 18 Dec 2026 20:15:40 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft Teams] Skype for Business users may not be able to instant message Microsoft Teams users</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1597452</link>
@@ -97,6 +106,15 @@ Impacted services included, but w</description>
       <category>serviceRestored</category>
       <guid isPermaLink="false">IT1591859</guid>
       <pubDate>Mon, 14 Dec 2026 10:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Teams] Admins' change notifications for call records may take up to 12 hours to propagate </title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1598497</link>
+      <description>[Microsoft Teams] Admins' change notifications for call records may take up to 12 hours to propagate.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">TM1598497</guid>
+      <pubDate>Mon, 14 Dec 2026 08:57:00 +0000</pubDate>
     </item>
     <item>
       <title>[Azure] Azure incident — December 1, 2026</title>
@@ -439,24 +457,6 @@ Impacted services included, but w</description>
       <category>serviceRestored</category>
       <guid isPermaLink="false">CW1558072</guid>
       <pubDate>Tue, 17 Nov 2026 23:41:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Copilot (Microsoft 365)]  Some users aren't able to upload new skills in Microsoft 365 Copilot</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1558065</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users weren't able to upload new skills in Microsoft 365 Copilot.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">CP1558065</guid>
-      <pubDate>Tue, 17 Nov 2026 23:26:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Some users may be unable to view organization information in multiple Microsoft 365 services</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1557494</link>
-      <description>[Microsoft 365 suite] Users may be unable to view organization information in multiple Microsoft 365 services.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">MO1557494</guid>
-      <pubDate>Tue, 17 Nov 2026 15:45:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
