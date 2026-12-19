@@ -5,14 +5,32 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:13:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:48:02 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Windows 365] Some users may experience temporary disconnections from their Windows 365 Cloud PCs</title>
+      <link>https://www.aguidetocloud.com/service-health/#WP1599005</link>
+      <description>[Windows 365] Users may experience temporary disconnections from their Windows 365 Cloud PCs.</description>
+      <category>Windows 365</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">WP1599005</guid>
+      <pubDate>Sat, 19 Dec 2026 02:22:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Exchange Online] Admins may be unable to perform tenant-to-tenant migrations in Exchange Online</title>
+      <link>https://www.aguidetocloud.com/service-health/#EX1598977</link>
+      <description>[Exchange Online] Admins may be unable to perform tenant-to-tenant migrations in Exchange Online.</description>
+      <category>Exchange Online</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">EX1598977</guid>
+      <pubDate>Sat, 19 Dec 2026 00:58:15 +0000</pubDate>
+    </item>
     <item>
       <title>[Microsoft Teams] Admins may be unable to access the bot policy controls in the Microsoft Teams admin center</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1598752</link>
-      <description>[Microsoft Teams] Admins may be unable to access the bot policy controls in the Microsoft Teams admin center.</description>
+      <description>[Microsoft Teams] Admins may have been unable to access the bot policy controls in the Microsoft Teams admin center.</description>
       <category>Microsoft Teams</category>
-      <category>investigating</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">TM1598752</guid>
       <pubDate>Fri, 18 Dec 2026 20:15:40 +0000</pubDate>
     </item>
@@ -439,24 +457,6 @@ Impacted services included, but w</description>
       <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">EX1561765</guid>
       <pubDate>Thu, 19 Nov 2026 20:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Some users may be unable to sign in using Windows Hello after installing a December Windows update</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1587500</link>
-      <description>[Microsoft 365 suite] Users may have been unable to sign in using Windows Hello after installing a December Windows update.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1587500</guid>
-      <pubDate>Thu, 19 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 Copilot Chat] Some users aren't able to upload new skills in Microsoft 365 Copilot Chat</title>
-      <link>https://www.aguidetocloud.com/service-health/#CW1558072</link>
-      <description>[Microsoft 365 Copilot Chat] Users weren't able to upload new skills in Microsoft 365 Copilot Chat</description>
-      <category>Microsoft 365 Copilot Chat</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">CW1558072</guid>
-      <pubDate>Tue, 17 Nov 2026 23:41:01 +0000</pubDate>
     </item>
   </channel>
 </rss>

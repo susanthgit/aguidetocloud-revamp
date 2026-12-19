@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:13:39.481247+00:00",
+  "generated_at": "2026-12-19T07:48:02.234631+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -7,8 +7,8 @@
       "short_name": "Teams",
       "icon": "💬",
       "total_incidents": 20,
-      "active_incidents": 3,
-      "avg_duration_minutes": 7928,
+      "active_incidents": 2,
+      "avg_duration_minutes": 7514,
       "last_incident": "2026-12-18T20:15:40.537000+00:00",
       "classifications": {
         "advisory": 15,
@@ -45,12 +45,12 @@
       "service": "Exchange Online",
       "short_name": "Exchange",
       "icon": "📧",
-      "total_incidents": 13,
-      "active_incidents": 1,
+      "total_incidents": 14,
+      "active_incidents": 2,
       "avg_duration_minutes": 5537,
-      "last_incident": "2026-12-14T15:13:19.613000+00:00",
+      "last_incident": "2026-12-19T00:58:15.553000+00:00",
       "classifications": {
-        "advisory": 7,
+        "advisory": 8,
         "incident": 6
       }
     },
@@ -92,15 +92,27 @@
       }
     },
     {
+      "service": "Windows 365",
+      "short_name": "Windows 365",
+      "icon": "⚙️",
+      "total_incidents": 3,
+      "active_incidents": 1,
+      "avg_duration_minutes": 2071,
+      "last_incident": "2026-12-19T02:22:47.110000+00:00",
+      "classifications": {
+        "advisory": 3
+      }
+    },
+    {
       "service": "Microsoft Defender XDR",
       "short_name": "Defender",
       "icon": "🛡️",
-      "total_incidents": 4,
+      "total_incidents": 3,
       "active_incidents": 0,
-      "avg_duration_minutes": 2548,
+      "avg_duration_minutes": 3082,
       "last_incident": "2026-12-10T21:49:04.070000+00:00",
       "classifications": {
-        "advisory": 4
+        "advisory": 3
       }
     },
     {
@@ -113,18 +125,6 @@
       "last_incident": "2026-12-09T13:20:20.683000+00:00",
       "classifications": {
         "incident": 1,
-        "advisory": 2
-      }
-    },
-    {
-      "service": "Windows 365",
-      "short_name": "Windows 365",
-      "icon": "⚙️",
-      "total_incidents": 2,
-      "active_incidents": 0,
-      "avg_duration_minutes": 2071,
-      "last_incident": "2026-12-13T05:27:50.420000+00:00",
-      "classifications": {
         "advisory": 2
       }
     },
@@ -165,19 +165,6 @@
       "classifications": {
         "advisory": 1,
         "incident": 1
-      }
-    },
-    {
-      "service": "Microsoft Viva",
-      "short_name": "Viva",
-      "icon": "🌱",
-      "total_incidents": 2,
-      "active_incidents": 0,
-      "avg_duration_minutes": 1044,
-      "last_incident": "2026-10-26T14:45:04.210000+00:00",
-      "classifications": {
-        "incident": 1,
-        "advisory": 1
       }
     },
     {
@@ -239,12 +226,24 @@
       "classifications": {
         "advisory": 1
       }
+    },
+    {
+      "service": "Microsoft Viva",
+      "short_name": "Viva",
+      "icon": "🌱",
+      "total_incidents": 1,
+      "active_incidents": 0,
+      "avg_duration_minutes": 116,
+      "last_incident": "2026-10-26T14:45:04.210000+00:00",
+      "classifications": {
+        "incident": 1
+      }
     }
   ],
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 40,
+      "incident_count": 42,
       "services_affected": 13
     },
     {
@@ -254,7 +253,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 22,
+      "incident_count": 20,
       "services_affected": 9
     },
     {
