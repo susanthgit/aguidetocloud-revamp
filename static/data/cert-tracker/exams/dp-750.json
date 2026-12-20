@@ -10,8 +10,8 @@
   ],
   "category": "Data",
   "status": "beta",
-  "updated_at": "2026-11-30 22:40:00+00:00",
-  "skills_date": "March 11, 2026",
+  "updated_at": "2026-12-15 21:17:00+00:00",
+  "skills_date": "January 14, 2027",
   "skills_at_a_glance": [
     {
       "area": "Set up and configure an Azure Databricks environment",
@@ -47,7 +47,7 @@
         "Create tables, views, and materialized views",
         "Implement a foreign catalog by configuring connections",
         "Implement data definition language (DDL) operations on managed and external tables",
-        "Configure AI/BI Genie instructions for data discovery"
+        "Configure Genie One instructions for data discovery"
       ]
     },
     "Secure and govern Unity Catalog objects (15–20%)": {
@@ -78,8 +78,8 @@
         "Choose a slowly changing dimension (SCD) type",
         "Choose granularity on a column or table based on requirements",
         "Design and implement a temporal (history) table to record changes over time",
-        "Design and implement a clustering strategy, including liquid clustering, Z-ordering, and deletion vectors",
-        "Choose between managed and unmanaged tables"
+        "Design and implement a clustering strategy, including liquid clustering and Z-ordering",
+        "Choose between managed and external tables"
       ],
       "Ingest data into Unity Catalog": [
         "Ingest data by using Lakeflow Connect, including batch and streaming",
@@ -126,8 +126,8 @@
         "Apply version control best practices using Git",
         "Manage branching, pull requests, and conflict resolution",
         "Implement a testing strategy, including unit tests, integration tests, end-to-end tests, and user acceptance testing (UAT)",
-        "Configure and package Databricks Asset Bundles",
-        "Deploy a bundle by using the Azure Databricks command-line interface (CLI)",
+        "Configure and package Declarative Automation Bundles",
+        "Deploy a bundle by using the Databricks CLI",
         "Deploy a bundle by using REST APIs"
       ],
       "Monitor, troubleshoot, and optimize workloads in Azure Databricks": [
