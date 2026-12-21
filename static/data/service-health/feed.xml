@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:46:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:47:32 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Windows 365] Some users may experience temporary disconnections from their Windows 365 Cloud PCs</title>
@@ -14,7 +14,7 @@
       <category>Windows 365</category>
       <category>serviceDegradation</category>
       <guid isPermaLink="false">WP1599005</guid>
-      <pubDate>Sat, 19 Dec 2026 02:22:47 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Exchange Online] Admins may be unable to perform tenant-to-tenant migrations in Exchange Online</title>
@@ -57,9 +57,9 @@
       <link>https://www.aguidetocloud.com/service-health/#MO1596765</link>
       <description>[Microsoft 365 suite] Users may have experienced sign-in prompts or HTTP 503 errors when attempting to access Microsoft 365 applications.</description>
       <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
+      <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">MO1596765</guid>
-      <pubDate>Thu, 17 Dec 2026 07:02:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Intune] Users may not have access to multiple features in Microsoft Intune</title>
@@ -114,7 +114,7 @@ Impacted services included, but w</description>
       <category>Microsoft 365 suite</category>
       <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">MO1591835</guid>
-      <pubDate>Mon, 14 Dec 2026 11:05:00 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 10:55:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Intune] Some users experienced delays receiving policies on their Microsoft Intune devices</title>
@@ -126,11 +126,11 @@ Impacted services included, but w</description>
       <pubDate>Mon, 14 Dec 2026 10:47:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Teams] Admins' change notifications for call records may take up to 12 hours to propagate </title>
+      <title>[Microsoft Teams] Admins' change notifications for call records may have taken up to 12 hours to propagate </title>
       <link>https://www.aguidetocloud.com/service-health/#TM1598497</link>
-      <description>[Microsoft Teams] Admins' change notifications for call records may take up to 12 hours to propagate.</description>
+      <description>[Microsoft Teams] Admins' change notifications for call records may have taken up to 12 hours to propagate.</description>
       <category>Microsoft Teams</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">TM1598497</guid>
       <pubDate>Mon, 14 Dec 2026 08:57:00 +0000</pubDate>
     </item>
@@ -342,15 +342,6 @@ Impacted services included, but w</description>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Some users' scheduled tasks may not retrieve specific data in Microsoft 365 Copilot</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1597191</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users' scheduled tasks may not retrieve current Outlook emails, Microsoft Teams chats, or Work IQ data in Copilot.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">CP1597191</guid>
-      <pubDate>Fri, 04 Dec 2026 08:11:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[Microsoft 365 suite] Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels </title>
       <link>https://www.aguidetocloud.com/service-health/#MO1583035</link>
       <description>[Microsoft 365 suite] Users may have seen a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels.</description>
@@ -430,6 +421,15 @@ Impacted services included, but w</description>
       <category>serviceRestored</category>
       <guid isPermaLink="false">MO1592114</guid>
       <pubDate>Tue, 24 Nov 2026 07:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Copilot (Microsoft 365)] Some users' scheduled tasks may not retrieve specific data in Microsoft 365 Copilot</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1597191</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users' scheduled tasks may not have retrieved current Outlook emails, Microsoft Teams chats, or Work IQ data in Copilot.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CP1597191</guid>
+      <pubDate>Mon, 23 Nov 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 suite] Admins may notice delays with certain reports in the Microsoft 365 and Microsoft Teams admin centers</title>
