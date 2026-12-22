@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:47:31.873399+00:00",
+  "generated_at": "2026-12-22T02:04:49.793099+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -19,12 +19,25 @@
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
       "icon": "📦",
-      "total_incidents": 18,
+      "total_incidents": 17,
       "active_incidents": 3,
-      "avg_duration_minutes": 6938,
+      "avg_duration_minutes": 6725,
       "last_incident": "2026-12-17T07:00:00+00:00",
       "classifications": {
-        "advisory": 12,
+        "advisory": 11,
+        "incident": 6
+      }
+    },
+    {
+      "service": "Exchange Online",
+      "short_name": "Exchange",
+      "icon": "📧",
+      "total_incidents": 15,
+      "active_incidents": 3,
+      "avg_duration_minutes": 5537,
+      "last_incident": "2026-12-21T14:02:01.033000+00:00",
+      "classifications": {
+        "advisory": 9,
         "incident": 6
       }
     },
@@ -39,19 +52,6 @@
       "classifications": {
         "advisory": 11,
         "incident": 4
-      }
-    },
-    {
-      "service": "Exchange Online",
-      "short_name": "Exchange",
-      "icon": "📧",
-      "total_incidents": 14,
-      "active_incidents": 2,
-      "avg_duration_minutes": 5537,
-      "last_incident": "2026-12-19T00:58:15.553000+00:00",
-      "classifications": {
-        "advisory": 8,
-        "incident": 6
       }
     },
     {
@@ -96,8 +96,8 @@
       "short_name": "Windows 365",
       "icon": "⚙️",
       "total_incidents": 3,
-      "active_incidents": 1,
-      "avg_duration_minutes": 2071,
+      "active_incidents": 0,
+      "avg_duration_minutes": 2731,
       "last_incident": "2026-12-19T02:00:00+00:00",
       "classifications": {
         "advisory": 3
@@ -243,7 +243,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 41,
+      "incident_count": 42,
       "services_affected": 13
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 20,
+      "incident_count": 19,
       "services_affected": 9
     },
     {
