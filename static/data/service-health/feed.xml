@@ -5,16 +5,25 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:30:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:58:36 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[Exchange Online] Users may not be able to open email file attachments or see the "Open" option in the new Outlook desktop app ​‌</title>
+      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to analyze uploaded files using the Analyst agent in Microsoft 365 Copilot</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1603059</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users may be unable to analyze uploaded files using the Analyst agent in Copilot.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">CP1603059</guid>
+      <pubDate>Tue, 22 Dec 2026 14:35:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Exchange Online] Users may be unable to open email file attachments or see the "Open" option in the new Outlook desktop app ​‌</title>
       <link>https://www.aguidetocloud.com/service-health/#EX1601679</link>
-      <description>[Exchange Online] Users may not be able to open email file attachments or see the "Open" option in the new Outlook desktop app. </description>
+      <description>[Exchange Online] Users may be unable to open email file attachments or see the "Open" option in the new Outlook desktop app. </description>
       <category>Exchange Online</category>
       <category>serviceDegradation</category>
       <guid isPermaLink="false">EX1601679</guid>
-      <pubDate>Mon, 21 Dec 2026 14:02:01 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[Windows 365] Some users may experience temporary disconnections from their Windows 365 Cloud PCs</title>
@@ -107,13 +116,13 @@
       <pubDate>Tue, 15 Dec 2026 11:23:52 +0000</pubDate>
     </item>
     <item>
-      <title>[Azure] Azure incident affecting North Europe, West Europe</title>
-      <link>https://www.aguidetocloud.com/service-health/#AZ-20261201-1</link>
-      <description>[Azure] Between 10:55 and 16:00 UTC on 14 December 2026, a subset of customers using Azure DNS, including Azure Private DNS zones, experienced intermittent DNS resolution failures and timeouts, primarily in the West Europe region. Some DNS queries timed out, while retried queries may have succeeded. Because multiple Azure services rely on DNS name resolution, customers may also have experienced connection failures, or increased latency when accessing dependent services.
-Impacted services included, but w</description>
+      <title>[Azure] Azure incident affecting West Europe</title>
+      <link>https://www.aguidetocloud.com/service-health/#AZ-JR7S-M18</link>
+      <description>[Azure] Between 10:55 UTC and 16:00 UTC on 14 December 2026, an internal Azure DNS recursive resolver service in the West Europe region experienced intermittent failures, resulting in DNS resolution failures and timeouts for multiple dependent services and, in some cases, for Azure Private DNS customers.
+This resolver is primarily used internally by dependent Microsoft services for DNS name resolution, and it sits in the Azure Private DNS resolution path only when the 'fallback to internet' feature is e</description>
       <category>Azure</category>
       <category>postIncidentReviewPublished</category>
-      <guid isPermaLink="false">AZ-20261201-1</guid>
+      <guid isPermaLink="false">AZ-JR7S-M18</guid>
       <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
@@ -448,15 +457,6 @@ Impacted services included, but w</description>
       <category>serviceRestored</category>
       <guid isPermaLink="false">MO1565800</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Exchange Online] Admins' mail-enabled security groups created through the admin center UI may be provisioned incorrectly</title>
-      <link>https://www.aguidetocloud.com/service-health/#EX1558755</link>
-      <description>[Exchange Online] Admins' mail-enabled security groups created through the admin center UI may have been provisioned incorrectly.</description>
-      <category>Exchange Online</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">EX1558755</guid>
-      <pubDate>Thu, 19 Nov 2026 22:47:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
