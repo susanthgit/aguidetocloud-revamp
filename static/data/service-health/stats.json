@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T02:04:49.793099+00:00",
+  "generated_at": "2026-12-22T08:46:39.233402+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 20,
+      "total_incidents": 19,
       "active_incidents": 1,
-      "avg_duration_minutes": 7472,
+      "avg_duration_minutes": 6665,
       "last_incident": "2026-12-18T20:15:40.537000+00:00",
       "classifications": {
-        "advisory": 15,
+        "advisory": 14,
         "incident": 5
       }
     },
@@ -19,12 +19,12 @@
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
       "icon": "📦",
-      "total_incidents": 17,
-      "active_incidents": 3,
+      "total_incidents": 18,
+      "active_incidents": 4,
       "avg_duration_minutes": 6725,
-      "last_incident": "2026-12-17T07:00:00+00:00",
+      "last_incident": "2026-12-17T16:34:00+00:00",
       "classifications": {
-        "advisory": 11,
+        "advisory": 12,
         "incident": 6
       }
     },
@@ -243,7 +243,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 42,
+      "incident_count": 43,
       "services_affected": 13
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 19,
+      "incident_count": 18,
       "services_affected": 9
     },
     {
