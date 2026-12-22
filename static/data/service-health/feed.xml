@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:46:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:30:43 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Exchange Online] Users may not be able to open email file attachments or see the "Open" option in the new Outlook desktop app ​‌</title>
@@ -53,11 +53,11 @@
       <pubDate>Thu, 17 Dec 2026 20:36:32 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft 365 suite] Users may not see PowerPoint Live slides in Cloud Video Interlop (CVI) notifications from Microsoft Teams meetings</title>
+      <title>[Microsoft 365 suite] Users may not have seen PowerPoint Live slides in Cloud Video Interlop (CVI) notifications from Microsoft Teams meetings</title>
       <link>https://www.aguidetocloud.com/service-health/#MO1602473</link>
-      <description>[Microsoft 365 suite] Users may not see PowerPoint Live slides in CVI notifications from Teams meetings.</description>
+      <description>[Microsoft 365 suite] Users may not have seen PowerPoint Live slides in CVI notifications from Teams meetings.</description>
       <category>Microsoft 365 suite</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">MO1602473</guid>
       <pubDate>Thu, 17 Dec 2026 16:34:00 +0000</pubDate>
     </item>
@@ -261,15 +261,6 @@ Impacted services included, but w</description>
       <pubDate>Sat, 12 Dec 2026 01:36:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1588495</link>
-      <description>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">MO1588495</guid>
-      <pubDate>Fri, 11 Dec 2026 19:04:10 +0000</pubDate>
-    </item>
-    <item>
       <title>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs</title>
       <link>https://www.aguidetocloud.com/service-health/#WP1588978</link>
       <description>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs.</description>
@@ -457,6 +448,15 @@ Impacted services included, but w</description>
       <category>serviceRestored</category>
       <guid isPermaLink="false">MO1565800</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Exchange Online] Admins' mail-enabled security groups created through the admin center UI may be provisioned incorrectly</title>
+      <link>https://www.aguidetocloud.com/service-health/#EX1558755</link>
+      <description>[Exchange Online] Admins' mail-enabled security groups created through the admin center UI may have been provisioned incorrectly.</description>
+      <category>Exchange Online</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">EX1558755</guid>
+      <pubDate>Thu, 19 Nov 2026 22:47:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
