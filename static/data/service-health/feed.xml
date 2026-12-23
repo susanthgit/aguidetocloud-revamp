@@ -5,16 +5,16 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:58:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:51:59 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to analyze uploaded files using the Analyst agent in Microsoft 365 Copilot</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1603059</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users may be unable to analyze uploaded files using the Analyst agent in Copilot.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
+      <title>[SharePoint Online] Users may be unable to complete searches in SharePoint Online and see the results page stuck in a loading state</title>
+      <link>https://www.aguidetocloud.com/service-health/#SP1603643</link>
+      <description>[SharePoint Online] Users may be unable to complete searches in SharePoint Online and see the results page stuck in a loading state.</description>
+      <category>SharePoint Online</category>
       <category>serviceDegradation</category>
-      <guid isPermaLink="false">CP1603059</guid>
-      <pubDate>Tue, 22 Dec 2026 14:35:08 +0000</pubDate>
+      <guid isPermaLink="false">SP1603643</guid>
+      <pubDate>Tue, 22 Dec 2026 23:53:09 +0000</pubDate>
     </item>
     <item>
       <title>[Exchange Online] Users may be unable to open email file attachments or see the "Open" option in the new Outlook desktop app ​‌</title>
@@ -87,6 +87,15 @@
       <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">MO1596765</guid>
       <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to analyze uploaded files using the Analyst agent in Microsoft 365 Copilot</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1603059</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users may have been unable to analyze uploaded files using the Analyst agent in Copilot.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CP1603059</guid>
+      <pubDate>Thu, 17 Dec 2026 00:07:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Intune] Users may not have access to multiple features in Microsoft Intune</title>
@@ -448,15 +457,6 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <category>serviceRestored</category>
       <guid isPermaLink="false">CP1597191</guid>
       <pubDate>Mon, 23 Nov 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Admins may notice delays with certain reports in the Microsoft 365 and Microsoft Teams admin centers</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1565800</link>
-      <description>[Microsoft 365 suite] Admins may have noticed delays with certain reports in the Microsoft 365 and Microsoft Teams admin centers.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1565800</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

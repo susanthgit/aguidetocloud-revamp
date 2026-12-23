@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:58:36.216803+00:00",
+  "generated_at": "2026-12-23T05:51:58.925271+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -33,9 +33,9 @@
       "short_name": "Copilot",
       "icon": "🤖",
       "total_incidents": 16,
-      "active_incidents": 1,
-      "avg_duration_minutes": 8854,
-      "last_incident": "2026-12-22T14:35:08.673000+00:00",
+      "active_incidents": 0,
+      "avg_duration_minutes": 8835,
+      "last_incident": "2026-12-17T00:07:00+00:00",
       "classifications": {
         "incident": 5,
         "advisory": 11
@@ -64,6 +64,19 @@
       "last_incident": "2026-12-16T23:38:00+00:00",
       "classifications": {
         "advisory": 8
+      }
+    },
+    {
+      "service": "SharePoint Online",
+      "short_name": "SharePoint",
+      "icon": "📄",
+      "total_incidents": 4,
+      "active_incidents": 1,
+      "avg_duration_minutes": 10544,
+      "last_incident": "2026-12-22T23:53:09+00:00",
+      "classifications": {
+        "incident": 2,
+        "advisory": 2
       }
     },
     {
@@ -113,19 +126,6 @@
       "last_incident": "2026-12-10T21:49:04.070000+00:00",
       "classifications": {
         "advisory": 3
-      }
-    },
-    {
-      "service": "SharePoint Online",
-      "short_name": "SharePoint",
-      "icon": "📄",
-      "total_incidents": 3,
-      "active_incidents": 0,
-      "avg_duration_minutes": 10544,
-      "last_incident": "2026-12-09T13:20:20.683000+00:00",
-      "classifications": {
-        "incident": 1,
-        "advisory": 2
       }
     },
     {
@@ -226,24 +226,12 @@
       "classifications": {
         "advisory": 1
       }
-    },
-    {
-      "service": "Microsoft Viva",
-      "short_name": "Viva",
-      "icon": "🌱",
-      "total_incidents": 1,
-      "active_incidents": 0,
-      "avg_duration_minutes": 116,
-      "last_incident": "2026-10-26T14:45:04.210000+00:00",
-      "classifications": {
-        "incident": 1
-      }
     }
   ],
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 43,
+      "incident_count": 44,
       "services_affected": 13
     },
     {
@@ -253,8 +241,8 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 18,
-      "services_affected": 9
+      "incident_count": 17,
+      "services_affected": 8
     },
     {
       "month": "2026-09",
