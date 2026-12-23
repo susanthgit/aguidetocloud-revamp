@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T05:51:58.925271+00:00",
+  "generated_at": "2026-12-23T13:37:17.802827+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 19,
+      "total_incidents": 18,
       "active_incidents": 1,
-      "avg_duration_minutes": 6665,
+      "avg_duration_minutes": 7055,
       "last_incident": "2026-12-18T20:15:40.537000+00:00",
       "classifications": {
         "advisory": 14,
-        "incident": 5
+        "incident": 4
       }
     },
     {
@@ -29,6 +29,19 @@
       }
     },
     {
+      "service": "Exchange Online",
+      "short_name": "Exchange",
+      "icon": "📧",
+      "total_incidents": 16,
+      "active_incidents": 4,
+      "avg_duration_minutes": 5537,
+      "last_incident": "2026-12-23T02:33:10+00:00",
+      "classifications": {
+        "incident": 7,
+        "advisory": 9
+      }
+    },
+    {
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
@@ -39,19 +52,6 @@
       "classifications": {
         "incident": 5,
         "advisory": 11
-      }
-    },
-    {
-      "service": "Exchange Online",
-      "short_name": "Exchange",
-      "icon": "📧",
-      "total_incidents": 15,
-      "active_incidents": 3,
-      "avg_duration_minutes": 5537,
-      "last_incident": "2026-12-21T08:30:00+00:00",
-      "classifications": {
-        "advisory": 9,
-        "incident": 6
       }
     },
     {
@@ -231,7 +231,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 44,
+      "incident_count": 45,
       "services_affected": 13
     },
     {
@@ -241,7 +241,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 17,
+      "incident_count": 16,
       "services_affected": 8
     },
     {
