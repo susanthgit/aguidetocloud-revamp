@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:42:38.011605+00:00",
+  "generated_at": "2026-12-24T19:56:24.389347+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -46,8 +46,8 @@
       "short_name": "Exchange",
       "icon": "📧",
       "total_incidents": 15,
-      "active_incidents": 3,
-      "avg_duration_minutes": 4662,
+      "active_incidents": 2,
+      "avg_duration_minutes": 4673,
       "last_incident": "2026-12-23T02:33:10+00:00",
       "classifications": {
         "advisory": 8,

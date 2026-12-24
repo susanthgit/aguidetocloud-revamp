@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:42:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:56:24 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to access the prompt library using the Microsoft 365 Copilot "More prompts" menu</title>
@@ -37,9 +37,9 @@
     <item>
       <title>[Exchange Online] Users may be unable to open email file attachments or see the "Open" option in the new Outlook desktop app ​‌</title>
       <link>https://www.aguidetocloud.com/service-health/#EX1601679</link>
-      <description>[Exchange Online] Users may be unable to open email file attachments or see the "Open" option in the new Outlook desktop app. </description>
+      <description>[Exchange Online] Users may have been unable to open email file attachments or see the "Open" option in the new Outlook desktop app. </description>
       <category>Exchange Online</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">EX1601679</guid>
       <pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
     </item>
