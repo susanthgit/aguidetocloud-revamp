@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:13:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:58:57 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to access the prompt library using the Microsoft 365 Copilot "More prompts" menu</title>
@@ -26,22 +26,13 @@
       <pubDate>Wed, 23 Dec 2026 21:52:17 +0000</pubDate>
     </item>
     <item>
-      <title>[Exchange Online]  Some users in located China intermittently experience a variety of issues in any connection method in Exchange Online</title>
+      <title>[Exchange Online] Some users located in China intermittently experience a variety of issues in any connection method in Exchange Online</title>
       <link>https://www.aguidetocloud.com/service-health/#EX1603698</link>
-      <description>[Exchange Online]  Users in located China intermittently experience a variety of issues in any connection method in Exchange Online.</description>
+      <description>[Exchange Online] Users located in China intermittently experience a variety of issues in any connection method in Exchange Online.</description>
       <category>Exchange Online</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">EX1603698</guid>
       <pubDate>Wed, 23 Dec 2026 02:33:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SharePoint Online] Users may be unable to complete searches in SharePoint Online and see the results page stuck in a loading state</title>
-      <link>https://www.aguidetocloud.com/service-health/#SP1603643</link>
-      <description>[SharePoint Online] Users may be unable to complete searches in SharePoint Online and see the results page stuck in a loading state.</description>
-      <category>SharePoint Online</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">SP1603643</guid>
-      <pubDate>Tue, 22 Dec 2026 23:53:09 +0000</pubDate>
     </item>
     <item>
       <title>[Exchange Online] Users may be unable to open email file attachments or see the "Open" option in the new Outlook desktop app ​‌</title>
@@ -116,6 +107,15 @@
       <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[SharePoint Online] Users may be unable to complete searches in SharePoint Online and see the results page stuck in a loading state</title>
+      <link>https://www.aguidetocloud.com/service-health/#SP1603643</link>
+      <description>[SharePoint Online] Users may have been unable to complete searches in SharePoint Online and saw the results page stuck in a loading state.</description>
+      <category>SharePoint Online</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">SP1603643</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to analyze uploaded files using the Analyst agent in Microsoft 365 Copilot</title>
       <link>https://www.aguidetocloud.com/service-health/#CP1603059</link>
       <description>[Microsoft Copilot (Microsoft 365)] Users may have been unable to analyze uploaded files using the Analyst agent in Copilot.</description>
@@ -171,6 +171,15 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <pubDate>Mon, 14 Dec 2026 15:13:19 +0000</pubDate>
     </item>
     <item>
+      <title>[Azure] Azure incident affecting Australia Central, Australia East, Australia Southeast</title>
+      <link>https://www.aguidetocloud.com/service-health/#AZ-YG6T-SK8</link>
+      <description>[Azure] Between 17:20 UTC on 13 December and 11:55 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure public cloud regions experienced failures that made some storage resources unavailable. Customers whose data was served by the affected servers may have seen failed storage operations, increased latency, or intermittent availability. By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored, and the remaining storage resources were restored by</description>
+      <category>Azure</category>
+      <category>postIncidentReviewPublished</category>
+      <guid isPermaLink="false">AZ-YG6T-SK8</guid>
+      <pubDate>Mon, 14 Dec 2026 11:55:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Microsoft 365 suite] Some users may be unable to access multiple Microsoft 365 services </title>
       <link>https://www.aguidetocloud.com/service-health/#MO1591835</link>
       <description>[Microsoft 365 suite] Users may have been unable to access multiple Microsoft 365 services.</description>
@@ -196,15 +205,6 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <category>serviceRestored</category>
       <guid isPermaLink="false">TM1598497</guid>
       <pubDate>Mon, 14 Dec 2026 08:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Azure] Azure incident — December 1, 2026</title>
-      <link>https://www.aguidetocloud.com/service-health/#AZ-YG6T-SK8</link>
-      <description>[Azure] Between 17:20 UTC on 13 December and 04:30 UTC on 14 December 2026, a subset of Azure Storage infrastructure across multiple Azure public cloud regions experienced failures that made some storage resources unavailable. Customers whose data was served by the affected servers may have seen failed storage operations, increased latency, or intermittent availability. By 04:30 UTC on 14 December, more than 99.9% of affected data access was restored, and the remaining storage resources were restored by</description>
-      <category>Azure</category>
-      <category>postIncidentReviewPublished</category>
-      <guid isPermaLink="false">AZ-YG6T-SK8</guid>
-      <pubDate>Mon, 14 Dec 2026 04:30:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft 365 suite] Users may see failures or delays while using features in multiple Microsoft 365 services</title>
