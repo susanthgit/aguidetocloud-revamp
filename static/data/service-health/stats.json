@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:55:03.926820+00:00",
+  "generated_at": "2026-12-24T00:13:28.545380+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -13,6 +13,19 @@
       "classifications": {
         "advisory": 14,
         "incident": 4
+      }
+    },
+    {
+      "service": "Microsoft Copilot (Microsoft 365)",
+      "short_name": "Copilot",
+      "icon": "🤖",
+      "total_incidents": 17,
+      "active_incidents": 1,
+      "avg_duration_minutes": 8835,
+      "last_incident": "2026-12-23T22:53:07.933000+00:00",
+      "classifications": {
+        "advisory": 12,
+        "incident": 5
       }
     },
     {
@@ -32,26 +45,13 @@
       "service": "Exchange Online",
       "short_name": "Exchange",
       "icon": "📧",
-      "total_incidents": 16,
+      "total_incidents": 15,
       "active_incidents": 4,
-      "avg_duration_minutes": 5537,
+      "avg_duration_minutes": 4948,
       "last_incident": "2026-12-23T02:33:10+00:00",
       "classifications": {
         "incident": 7,
-        "advisory": 9
-      }
-    },
-    {
-      "service": "Microsoft Copilot (Microsoft 365)",
-      "short_name": "Copilot",
-      "icon": "🤖",
-      "total_incidents": 16,
-      "active_incidents": 0,
-      "avg_duration_minutes": 8835,
-      "last_incident": "2026-12-17T00:07:00+00:00",
-      "classifications": {
-        "incident": 5,
-        "advisory": 11
+        "advisory": 8
       }
     },
     {
@@ -64,6 +64,19 @@
       "last_incident": "2026-12-16T23:38:00+00:00",
       "classifications": {
         "advisory": 8
+      }
+    },
+    {
+      "service": "Microsoft 365 Copilot Chat",
+      "short_name": "Copilot Chat",
+      "icon": "💭",
+      "total_incidents": 5,
+      "active_incidents": 1,
+      "avg_duration_minutes": 1937,
+      "last_incident": "2026-12-23T21:52:17.097000+00:00",
+      "classifications": {
+        "advisory": 3,
+        "incident": 2
       }
     },
     {
@@ -92,19 +105,6 @@
       }
     },
     {
-      "service": "Microsoft 365 Copilot Chat",
-      "short_name": "Copilot Chat",
-      "icon": "💭",
-      "total_incidents": 4,
-      "active_incidents": 0,
-      "avg_duration_minutes": 1937,
-      "last_incident": "2026-12-12T01:36:00+00:00",
-      "classifications": {
-        "incident": 2,
-        "advisory": 2
-      }
-    },
-    {
       "service": "Windows 365",
       "short_name": "Windows 365",
       "icon": "⚙️",
@@ -112,18 +112,6 @@
       "active_incidents": 0,
       "avg_duration_minutes": 2731,
       "last_incident": "2026-12-19T02:00:00+00:00",
-      "classifications": {
-        "advisory": 3
-      }
-    },
-    {
-      "service": "Microsoft Defender XDR",
-      "short_name": "Defender",
-      "icon": "🛡️",
-      "total_incidents": 3,
-      "active_incidents": 0,
-      "avg_duration_minutes": 3082,
-      "last_incident": "2026-12-10T21:49:04.070000+00:00",
       "classifications": {
         "advisory": 3
       }
@@ -139,6 +127,18 @@
       "classifications": {
         "incident": 1,
         "advisory": 1
+      }
+    },
+    {
+      "service": "Microsoft Defender XDR",
+      "short_name": "Defender",
+      "icon": "🛡️",
+      "total_incidents": 2,
+      "active_incidents": 0,
+      "avg_duration_minutes": 4482,
+      "last_incident": "2026-12-10T21:49:04.070000+00:00",
+      "classifications": {
+        "advisory": 2
       }
     },
     {
@@ -231,7 +231,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 45,
+      "incident_count": 47,
       "services_affected": 13
     },
     {
@@ -241,8 +241,8 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 16,
-      "services_affected": 8
+      "incident_count": 14,
+      "services_affected": 7
     },
     {
       "month": "2026-09",

@@ -5,8 +5,26 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:55:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:13:28 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to access the prompt library using the Microsoft 365 Copilot "More prompts" menu</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1604730</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users may be unable to access the prompt library using the Copilot "More prompts" menu.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">CP1604730</guid>
+      <pubDate>Wed, 23 Dec 2026 22:53:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 Copilot Chat] Users may be unable to access the prompt library using the Microsoft 365 Copilot Chat "More prompts" menu</title>
+      <link>https://www.aguidetocloud.com/service-health/#CW1604652</link>
+      <description>[Microsoft 365 Copilot Chat] Users may be unable to access the prompt library using the Copilot Chat "More prompts" menu.</description>
+      <category>Microsoft 365 Copilot Chat</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">CW1604652</guid>
+      <pubDate>Wed, 23 Dec 2026 21:52:17 +0000</pubDate>
+    </item>
     <item>
       <title>[Exchange Online]  Some users in located China intermittently experience a variety of issues in any connection method in Exchange Online</title>
       <link>https://www.aguidetocloud.com/service-health/#EX1603698</link>
@@ -439,24 +457,6 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <category>serviceRestored</category>
       <guid isPermaLink="false">IT1575659</guid>
       <pubDate>Fri, 27 Nov 2026 07:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Users without access may be able to view all Agents in Microsoft 365 Copilot</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1578697</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users without access may have been able to view all Agents in Copilot.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">CP1578697</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Admins may be unable to export multiple usage reports from the Microsoft 365 admin center</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1592114</link>
-      <description>[Microsoft 365 suite] Admins may have been unable to export multiple usage reports from the Microsoft 365 admin center. </description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1592114</guid>
-      <pubDate>Tue, 24 Nov 2026 07:25:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
