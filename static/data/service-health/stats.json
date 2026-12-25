@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:56:24.389347+00:00",
+  "generated_at": "2026-12-25T00:07:58.156640+00:00",
   "total_incidents_tracked": 104,
   "services": [
     {
@@ -7,8 +7,8 @@
       "short_name": "Teams",
       "icon": "💬",
       "total_incidents": 18,
-      "active_incidents": 1,
-      "avg_duration_minutes": 7055,
+      "active_incidents": 2,
+      "avg_duration_minutes": 4998,
       "last_incident": "2026-12-18T20:15:40.537000+00:00",
       "classifications": {
         "advisory": 14,
@@ -231,7 +231,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 47,
+      "incident_count": 48,
       "services_affected": 13
     },
     {
@@ -241,7 +241,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 14,
+      "incident_count": 13,
       "services_affected": 7
     },
     {
