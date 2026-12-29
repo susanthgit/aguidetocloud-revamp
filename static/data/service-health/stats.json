@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T17:55:35.195121+00:00",
-  "total_incidents_tracked": 103,
+  "generated_at": "2026-12-29T23:29:44.034126+00:00",
+  "total_incidents_tracked": 102,
   "services": [
     {
       "service": "Microsoft Teams",
@@ -108,12 +108,12 @@
       "service": "Azure",
       "short_name": "Azure",
       "icon": "☁️",
-      "total_incidents": 3,
+      "total_incidents": 2,
       "active_incidents": 0,
-      "avg_duration_minutes": 125,
+      "avg_duration_minutes": 15,
       "last_incident": "2026-12-14T16:00:00+00:00",
       "classifications": {
-        "incident": 3
+        "incident": 2
       }
     },
     {
@@ -243,11 +243,6 @@
       "month": "2026-10",
       "incident_count": 12,
       "services_affected": 7
-    },
-    {
-      "month": "2026-09",
-      "incident_count": 1,
-      "services_affected": 1
     }
   ]
 }
