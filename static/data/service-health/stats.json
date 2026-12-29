@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:24:43.172359+00:00",
+  "generated_at": "2026-12-29T01:47:28.663147+00:00",
   "total_incidents_tracked": 103,
   "services": [
     {
@@ -16,19 +16,6 @@
       }
     },
     {
-      "service": "Microsoft Copilot (Microsoft 365)",
-      "short_name": "Copilot",
-      "icon": "🤖",
-      "total_incidents": 17,
-      "active_incidents": 1,
-      "avg_duration_minutes": 8835,
-      "last_incident": "2026-12-23T22:53:07.933000+00:00",
-      "classifications": {
-        "advisory": 12,
-        "incident": 5
-      }
-    },
-    {
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
       "icon": "📦",
@@ -36,6 +23,19 @@
       "active_incidents": 2,
       "avg_duration_minutes": 6709,
       "last_incident": "2026-12-17T16:34:00+00:00",
+      "classifications": {
+        "advisory": 12,
+        "incident": 5
+      }
+    },
+    {
+      "service": "Microsoft Copilot (Microsoft 365)",
+      "short_name": "Copilot",
+      "icon": "🤖",
+      "total_incidents": 17,
+      "active_incidents": 0,
+      "avg_duration_minutes": 8845,
+      "last_incident": "2026-12-22T03:51:00+00:00",
       "classifications": {
         "advisory": 12,
         "incident": 5
@@ -71,9 +71,9 @@
       "short_name": "Copilot Chat",
       "icon": "💭",
       "total_incidents": 5,
-      "active_incidents": 1,
-      "avg_duration_minutes": 1937,
-      "last_incident": "2026-12-23T21:52:17.097000+00:00",
+      "active_incidents": 0,
+      "avg_duration_minutes": 3351,
+      "last_incident": "2026-12-22T03:51:00+00:00",
       "classifications": {
         "advisory": 3,
         "incident": 2

@@ -5,26 +5,8 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:24:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:47:29 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to access the prompt library using the Microsoft 365 Copilot "More prompts" menu</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1604730</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users may be unable to access the prompt library using the Copilot "More prompts" menu.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">CP1604730</guid>
-      <pubDate>Wed, 23 Dec 2026 22:53:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 Copilot Chat] Users may be unable to access the prompt library using the Microsoft 365 Copilot Chat "More prompts" menu</title>
-      <link>https://www.aguidetocloud.com/service-health/#CW1604652</link>
-      <description>[Microsoft 365 Copilot Chat] Users may be unable to access the prompt library using the Copilot Chat "More prompts" menu.</description>
-      <category>Microsoft 365 Copilot Chat</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">CW1604652</guid>
-      <pubDate>Wed, 23 Dec 2026 21:52:17 +0000</pubDate>
-    </item>
     <item>
       <title>[Exchange Online] Some users located in China intermittently experience a variety of issues in any connection method in Exchange Online</title>
       <link>https://www.aguidetocloud.com/service-health/#EX1603698</link>
@@ -33,6 +15,24 @@
       <category>serviceRestored</category>
       <guid isPermaLink="false">EX1603698</guid>
       <pubDate>Wed, 23 Dec 2026 02:33:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Copilot (Microsoft 365)] Users may be unable to access the prompt library using the Microsoft 365 Copilot "More prompts" menu</title>
+      <link>https://www.aguidetocloud.com/service-health/#CP1604730</link>
+      <description>[Microsoft Copilot (Microsoft 365)] Users may have been unable to access the prompt library using the Copilot "More prompts" menu.</description>
+      <category>Microsoft Copilot (Microsoft 365)</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CP1604730</guid>
+      <pubDate>Tue, 22 Dec 2026 03:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft 365 Copilot Chat] Users may be unable to access the prompt library using the Microsoft 365 Copilot Chat "More prompts" menu</title>
+      <link>https://www.aguidetocloud.com/service-health/#CW1604652</link>
+      <description>[Microsoft 365 Copilot Chat] Users may have been unable to access the prompt library using the Copilot Chat "More prompts" menu.</description>
+      <category>Microsoft 365 Copilot Chat</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">CW1604652</guid>
+      <pubDate>Tue, 22 Dec 2026 03:51:00 +0000</pubDate>
     </item>
     <item>
       <title>[Exchange Online] Users may be unable to open email file attachments or see the "Open" option in the new Outlook desktop app ​‌</title>
@@ -59,7 +59,7 @@
       <category>Exchange Online</category>
       <category>serviceDegradation</category>
       <guid isPermaLink="false">EX1598977</guid>
-      <pubDate>Sat, 19 Dec 2026 00:58:15 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:07:00 +0000</pubDate>
     </item>
     <item>
       <title>[Microsoft Teams] Admins may be unable to access the bot policy controls in the Microsoft Teams admin center</title>
@@ -364,7 +364,7 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <link>https://www.aguidetocloud.com/service-health/#TM1587951</link>
       <description>[Microsoft Teams] Users may have intermittently been unable to retrieve presence information through Microsoft Graph APIs.</description>
       <category>Microsoft Teams</category>
-      <category>serviceRestored</category>
+      <category>postIncidentReviewPublished</category>
       <guid isPermaLink="false">TM1587951</guid>
       <pubDate>Thu, 10 Dec 2026 02:30:00 +0000</pubDate>
     </item>
