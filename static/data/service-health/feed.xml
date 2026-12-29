@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:25:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:55:35 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Exchange Online] Some users located in China intermittently experience a variety of issues in any connection method in Exchange Online</title>
@@ -398,9 +398,9 @@ This resolver is primarily used internally by dependent Microsoft services for D
     <item>
       <title>[Microsoft Purview] Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview</title>
       <link>https://www.aguidetocloud.com/service-health/#MP1579270</link>
-      <description>[Microsoft Purview] Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.</description>
+      <description>[Microsoft Purview] Admins may have seen incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.</description>
       <category>Microsoft Purview</category>
-      <category>serviceDegradation</category>
+      <category>serviceRestored</category>
       <guid isPermaLink="false">MP1579270</guid>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     </item>

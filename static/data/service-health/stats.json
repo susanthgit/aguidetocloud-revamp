@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T09:25:46.996378+00:00",
+  "generated_at": "2026-12-29T17:55:35.195121+00:00",
   "total_incidents_tracked": 103,
   "services": [
     {
       "service": "Microsoft Teams",
       "short_name": "Teams",
       "icon": "💬",
-      "total_incidents": 18,
+      "total_incidents": 19,
       "active_incidents": 1,
-      "avg_duration_minutes": 5390,
+      "avg_duration_minutes": 7976,
       "last_incident": "2026-12-18T20:15:40.537000+00:00",
       "classifications": {
-        "advisory": 14,
+        "advisory": 15,
         "incident": 4
       }
     },
@@ -32,12 +32,12 @@
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
-      "total_incidents": 17,
+      "total_incidents": 16,
       "active_incidents": 0,
-      "avg_duration_minutes": 8845,
+      "avg_duration_minutes": 9164,
       "last_incident": "2026-12-22T03:51:00+00:00",
       "classifications": {
-        "advisory": 12,
+        "advisory": 11,
         "incident": 5
       }
     },
@@ -168,18 +168,6 @@
       }
     },
     {
-      "service": "Microsoft Purview",
-      "short_name": "Purview",
-      "icon": "🔍",
-      "total_incidents": 1,
-      "active_incidents": 1,
-      "avg_duration_minutes": 0,
-      "last_incident": "2026-12-04T09:00:00+00:00",
-      "classifications": {
-        "advisory": 1
-      }
-    },
-    {
       "service": "Planner",
       "short_name": "Planner",
       "icon": "📋",
@@ -187,6 +175,18 @@
       "active_incidents": 0,
       "avg_duration_minutes": 1740,
       "last_incident": "2026-12-12T10:00:00+00:00",
+      "classifications": {
+        "advisory": 1
+      }
+    },
+    {
+      "service": "Microsoft Purview",
+      "short_name": "Purview",
+      "icon": "🔍",
+      "total_incidents": 1,
+      "active_incidents": 0,
+      "avg_duration_minutes": 36420,
+      "last_incident": "2026-12-04T09:00:00+00:00",
       "classifications": {
         "advisory": 1
       }
@@ -236,12 +236,12 @@
     },
     {
       "month": "2026-11",
-      "incident_count": 41,
+      "incident_count": 42,
       "services_affected": 11
     },
     {
       "month": "2026-10",
-      "incident_count": 13,
+      "incident_count": 12,
       "services_affected": 7
     },
     {
