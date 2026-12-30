@@ -5,8 +5,17 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:08:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:44:04 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Microsoft Teams] Admins’ reports may contain stale data in the Microsoft Teams admin center</title>
+      <link>https://www.aguidetocloud.com/service-health/#TM1611196</link>
+      <description>[Microsoft Teams] Admins’ reports may contain stale data in the Microsoft Teams admin center.</description>
+      <category>Microsoft Teams</category>
+      <category>serviceDegradation</category>
+      <guid isPermaLink="false">TM1611196</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Exchange Online] Some users located in China intermittently experience a variety of issues in any connection method in Exchange Online</title>
       <link>https://www.aguidetocloud.com/service-health/#EX1603698</link>
@@ -448,15 +457,6 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <category>serviceRestored</category>
       <guid isPermaLink="false">CP1584528</guid>
       <pubDate>Mon, 30 Nov 2026 20:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft 365 suite] Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal</title>
-      <link>https://www.aguidetocloud.com/service-health/#MO1574193</link>
-      <description>[Microsoft 365 suite] Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal.</description>
-      <category>Microsoft 365 suite</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">MO1574193</guid>
-      <pubDate>Mon, 30 Nov 2026 16:05:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
