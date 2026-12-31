@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:44:04.227622+00:00",
+  "generated_at": "2026-12-31T02:34:20.328891+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -19,25 +19,25 @@
       "service": "Microsoft 365 suite",
       "short_name": "M365 Suite",
       "icon": "📦",
-      "total_incidents": 17,
+      "total_incidents": 18,
       "active_incidents": 2,
-      "avg_duration_minutes": 6709,
+      "avg_duration_minutes": 7888,
       "last_incident": "2026-12-17T16:34:00+00:00",
       "classifications": {
         "advisory": 12,
-        "incident": 5
+        "incident": 6
       }
     },
     {
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
-      "total_incidents": 16,
+      "total_incidents": 15,
       "active_incidents": 0,
-      "avg_duration_minutes": 9164,
+      "avg_duration_minutes": 9006,
       "last_incident": "2026-12-22T03:51:00+00:00",
       "classifications": {
-        "advisory": 11,
+        "advisory": 10,
         "incident": 5
       }
     },
@@ -231,7 +231,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 49,
+      "incident_count": 50,
       "services_affected": 13
     },
     {
@@ -241,7 +241,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 11,
+      "incident_count": 10,
       "services_affected": 7
     }
   ]

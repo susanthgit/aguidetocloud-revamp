@@ -5,7 +5,7 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:44:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:34:20 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Microsoft Teams] Admins’ reports may contain stale data in the Microsoft Teams admin center</title>
@@ -324,6 +324,15 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <pubDate>Sat, 12 Dec 2026 01:36:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Microsoft 365 suite] Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted</title>
+      <link>https://www.aguidetocloud.com/service-health/#MO1588495</link>
+      <description>[Microsoft 365 suite] Users may have been periodically asked to sign-in whenever Microsoft Office apps are restarted.</description>
+      <category>Microsoft 365 suite</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">MO1588495</guid>
+      <pubDate>Fri, 11 Dec 2026 06:01:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs</title>
       <link>https://www.aguidetocloud.com/service-health/#WP1588978</link>
       <description>[Windows 365] Users may have experienced unexpected disconnections from their Windows 365 Cloud PCs.</description>
@@ -448,15 +457,6 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <category>serviceRestored</category>
       <guid isPermaLink="false">IT1583188</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Microsoft Copilot (Microsoft 365)] Some users' agents created in the Microsoft 365 Copilot Agent Builder may not be publishable</title>
-      <link>https://www.aguidetocloud.com/service-health/#CP1584528</link>
-      <description>[Microsoft Copilot (Microsoft 365)] Users' agents created in the Copilot Agent Builder may have not been publishable.</description>
-      <category>Microsoft Copilot (Microsoft 365)</category>
-      <category>serviceRestored</category>
-      <guid isPermaLink="false">CP1584528</guid>
-      <pubDate>Mon, 30 Nov 2026 20:20:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
