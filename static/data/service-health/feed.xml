@@ -5,17 +5,8 @@
     <link>https://www.aguidetocloud.com/service-health/</link>
     <description>Microsoft 365 service health incidents — tracked and searchable</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:12:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:47:18 +0000</lastBuildDate>
     <atom:link href="https://www.aguidetocloud.com/data/service-health/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>[Exchange Online] Some users may be unable to use the Microsoft Teams Meeting Add-in for the classic Outlook desktop client</title>
-      <link>https://www.aguidetocloud.com/service-health/#EX1612188</link>
-      <description>[Exchange Online] Users may be unable to use the Microsoft Teams Meeting Add-in for the classic Outlook desktop client.</description>
-      <category>Exchange Online</category>
-      <category>serviceDegradation</category>
-      <guid isPermaLink="false">EX1612188</guid>
-      <pubDate>Thu, 31 Dec 2026 11:57:31 +0000</pubDate>
-    </item>
     <item>
       <title>[Microsoft Teams] Admins’ reports may contain stale data in the Microsoft Teams admin center</title>
       <link>https://www.aguidetocloud.com/service-health/#TM1611196</link>
@@ -457,6 +448,15 @@ This resolver is primarily used internally by dependent Microsoft services for D
       <category>serviceRestored</category>
       <guid isPermaLink="false">TM1578723</guid>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Microsoft Intune] Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices</title>
+      <link>https://www.aguidetocloud.com/service-health/#IT1583188</link>
+      <description>[Microsoft Intune] Users' Microsoft Intune MAM apps may have crashed if launched on Android 18 Beta 1 devices.</description>
+      <category>Microsoft Intune</category>
+      <category>serviceRestored</category>
+      <guid isPermaLink="false">IT1583188</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
