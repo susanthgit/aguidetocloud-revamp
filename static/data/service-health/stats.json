@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:40:17.809492+00:00",
+  "generated_at": "2027-01-01T18:08:20.626025+00:00",
   "total_incidents_tracked": 102,
   "services": [
     {
@@ -45,13 +45,13 @@
       "service": "Microsoft Copilot (Microsoft 365)",
       "short_name": "Copilot",
       "icon": "🤖",
-      "total_incidents": 14,
+      "total_incidents": 15,
       "active_incidents": 0,
-      "avg_duration_minutes": 9642,
+      "avg_duration_minutes": 9006,
       "last_incident": "2026-12-22T03:51:00+00:00",
       "classifications": {
         "advisory": 10,
-        "incident": 4
+        "incident": 5
       }
     },
     {
@@ -105,19 +105,6 @@
       }
     },
     {
-      "service": "Microsoft 365 apps",
-      "short_name": "M365 Apps",
-      "icon": "💼",
-      "total_incidents": 3,
-      "active_incidents": 0,
-      "avg_duration_minutes": 14567,
-      "last_incident": "2026-12-12T09:45:00+00:00",
-      "classifications": {
-        "incident": 1,
-        "advisory": 2
-      }
-    },
-    {
       "service": "Azure",
       "short_name": "Azure",
       "icon": "☁️",
@@ -127,6 +114,19 @@
       "last_incident": "2026-12-14T16:00:00+00:00",
       "classifications": {
         "incident": 2
+      }
+    },
+    {
+      "service": "Microsoft 365 apps",
+      "short_name": "M365 Apps",
+      "icon": "💼",
+      "total_incidents": 2,
+      "active_incidents": 0,
+      "avg_duration_minutes": 340,
+      "last_incident": "2026-12-12T09:45:00+00:00",
+      "classifications": {
+        "incident": 1,
+        "advisory": 1
       }
     },
     {
@@ -219,7 +219,7 @@
   "monthly": [
     {
       "month": "2026-12",
-      "incident_count": 52,
+      "incident_count": 51,
       "services_affected": 13
     },
     {
@@ -229,7 +229,7 @@
     },
     {
       "month": "2026-10",
-      "incident_count": 8,
+      "incident_count": 9,
       "services_affected": 6
     }
   ]
